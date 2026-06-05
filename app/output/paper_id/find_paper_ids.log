@@ -1,0 +1,1817 @@
+08:22:37 [INFO] Dosen dengan Scholar ID: 259 dari 259
+08:22:44 [INFO] patching driver executable C:\Users\Jessica Chandra\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+08:22:48 [INFO] Total dosen yang akan diproses: 5
+08:22:48 [INFO] [1/5] Adelina Proboyo | ID: s53WPKYAAAAJ
+08:22:48 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=s53WPKYAAAAJ&view_op=list_works&sortby=pubdate
+08:22:59 [INFO]   Total klik show more: 0
+08:22:59 [INFO]   Link paper ditemukan: 15
+08:22:59 [INFO]   → 15 paper_id ditemukan
+08:22:59 [INFO]   Delay 9.7s...
+08:23:09 [INFO] [2/5] Adhityawati Kusumawardhani | ID: uDexHokAAAAJ
+08:23:09 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=uDexHokAAAAJ&view_op=list_works&sortby=pubdate
+08:23:15 [INFO]   Klik 'Show more' #1
+08:23:23 [INFO]   Total klik show more: 1
+08:23:23 [INFO]   Link paper ditemukan: 22
+08:23:23 [INFO]   → 22 paper_id ditemukan
+08:23:23 [INFO]   Delay 10.0s...
+08:23:33 [INFO] [3/5] Adi Santosa | ID: ockS_t8AAAAJ
+08:23:33 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=ockS_t8AAAAJ&view_op=list_works&sortby=pubdate
+08:23:39 [INFO]   Klik 'Show more' #1
+08:23:47 [INFO]   Total klik show more: 1
+08:23:47 [INFO]   Link paper ditemukan: 64
+08:23:47 [INFO]   → 64 paper_id ditemukan
+08:23:47 [INFO]   Delay 8.3s...
+08:23:55 [INFO] [4/5] Adi Wibowo | ID: _Byz_9wAAAAJ
+08:23:55 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=_Byz_9wAAAAJ&view_op=list_works&sortby=pubdate
+08:24:00 [INFO]   Klik 'Show more' #1
+08:24:09 [INFO]   Total klik show more: 1
+08:24:09 [INFO]   Link paper ditemukan: 52
+08:24:09 [INFO]   → 52 paper_id ditemukan
+08:24:09 [INFO]   Delay 9.4s...
+08:24:18 [INFO] [5/5] ADRIANA APRILIA | ID: rIkmcTIAAAAJ
+08:24:18 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=rIkmcTIAAAAJ&view_op=list_works&sortby=pubdate
+08:24:24 [INFO]   Klik 'Show more' #1
+08:24:31 [INFO]   Total klik show more: 1
+08:24:31 [INFO]   Link paper ditemukan: 47
+08:24:31 [INFO]   → 47 paper_id ditemukan
+08:24:31 [INFO]   Delay 14.0s...
+08:24:46 [INFO] 
+=== Selesai ===
+08:24:46 [INFO]   Dosen diproses : 5
+08:24:46 [INFO]   Di-skip        : 0
+08:24:46 [INFO]   Total paper_id : 200
+08:24:46 [INFO]   CSV            : output/paper_ids.csv
+08:24:46 [INFO]   JSON           : output/paper_ids.json
+08:33:51 [INFO] Dosen dengan Scholar ID: 259 dari 259
+08:33:58 [INFO] patching driver executable C:\Users\Jessica Chandra\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+08:34:02 [INFO] Total dosen yang akan diproses: 259
+08:34:02 [INFO] [1/259] SKIP: Adelina Proboyo (s53WPKYAAAAJ)
+08:34:02 [INFO] [2/259] SKIP: Adhityawati Kusumawardhani (uDexHokAAAAJ)
+08:34:02 [INFO] [3/259] SKIP: Adi Santosa (ockS_t8AAAAJ)
+08:34:02 [INFO] [4/259] SKIP: Adi Wibowo (_Byz_9wAAAAJ)
+08:34:02 [INFO] [5/259] SKIP: ADRIANA APRILIA (rIkmcTIAAAAJ)
+08:34:02 [INFO] [6/259] Adwin Surja Atmadja | ID: hkCoO88AAAAJ
+08:34:02 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=hkCoO88AAAAJ&view_op=list_works&sortby=pubdate
+08:34:10 [INFO]   Klik 'Show more' #1
+08:34:18 [INFO]   Total klik show more: 1
+08:34:18 [INFO]   Link paper ditemukan: 29
+08:34:18 [INFO]   → 29 paper_id ditemukan
+08:34:18 [INFO]   Delay 12.8s...
+08:34:31 [INFO] [7/259] Agung Harianto | ID: oLUGrT0AAAAJ
+08:34:31 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=oLUGrT0AAAAJ&view_op=list_works&sortby=pubdate
+08:34:37 [INFO]   Klik 'Show more' #1
+08:34:45 [INFO]   Total klik show more: 1
+08:34:45 [INFO]   Link paper ditemukan: 34
+08:34:45 [INFO]   → 34 paper_id ditemukan
+08:34:45 [INFO]   Delay 14.6s...
+08:35:00 [INFO] [8/259] Agus Arianto Toly | ID: GwClxjoAAAAJ
+08:35:00 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=GwClxjoAAAAJ&view_op=list_works&sortby=pubdate
+08:35:04 [INFO]   Klik 'Show more' #1
+08:35:13 [INFO]   Total klik show more: 1
+08:35:13 [INFO]   Link paper ditemukan: 55
+08:35:13 [INFO]   → 55 paper_id ditemukan
+08:35:13 [INFO]   Delay 11.8s...
+08:35:25 [INFO] [9/259] Agus Dwi Hariyanto | ID: pUvHIJ4AAAAJ
+08:35:25 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=pUvHIJ4AAAAJ&view_op=list_works&sortby=pubdate
+08:35:31 [INFO]   Klik 'Show more' #1
+08:35:35 [INFO]   Klik 'Show more' #2
+08:35:43 [INFO]   Total klik show more: 2
+08:35:43 [INFO]   Link paper ditemukan: 105
+08:35:44 [INFO]   → 105 paper_id ditemukan
+08:35:44 [INFO]   Delay 11.6s...
+08:35:55 [INFO] [10/259] AGUSLY IRAWAN ARITONANG | ID: 3oSTaO4AAAAJ
+08:35:55 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=3oSTaO4AAAAJ&view_op=list_works&sortby=pubdate
+08:35:58 [INFO]   Klik 'Show more' #1
+08:36:07 [INFO]   Total klik show more: 1
+08:36:07 [INFO]   Link paper ditemukan: 56
+08:36:07 [INFO]   → 56 paper_id ditemukan
+08:36:08 [INFO]   Delay 14.6s...
+08:36:22 [INFO] [11/259] Agustinus Noertjahyana | ID: PdkyLoYAAAAJ
+08:36:22 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=PdkyLoYAAAAJ&view_op=list_works&sortby=pubdate
+08:36:29 [INFO]   Klik 'Show more' #1
+08:36:33 [INFO]   Klik 'Show more' #2
+08:36:42 [INFO]   Total klik show more: 2
+08:36:42 [INFO]   Link paper ditemukan: 161
+08:36:43 [INFO]   → 161 paper_id ditemukan
+08:36:43 [INFO]   Delay 9.4s...
+08:36:52 [INFO] [12/259] Alan Darmasaputra | ID: 6Z2HXQEAAAAJ
+08:36:52 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=6Z2HXQEAAAAJ&view_op=list_works&sortby=pubdate
+08:37:03 [INFO]   Total klik show more: 0
+08:37:03 [INFO]   Link paper ditemukan: 10
+08:37:03 [INFO]   → 10 paper_id ditemukan
+08:37:03 [INFO]   Delay 13.8s...
+08:37:17 [INFO] [13/259] Alexander Setiawan | ID: -UEzfB0AAAAJ
+08:37:17 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=-UEzfB0AAAAJ&view_op=list_works&sortby=pubdate
+08:37:25 [INFO]   Klik 'Show more' #1
+08:37:27 [INFO]   Klik 'Show more' #2
+08:37:31 [INFO]   Klik 'Show more' #3
+08:37:40 [INFO]   Total klik show more: 3
+08:37:40 [INFO]   Link paper ditemukan: 265
+08:37:42 [INFO]   → 265 paper_id ditemukan
+08:37:42 [INFO]   Delay 10.7s...
+08:37:52 [INFO] [14/259] Alpin Gadman Markali | ID: qcIy9GQAAAAJ
+08:37:52 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=qcIy9GQAAAAJ&view_op=list_works&sortby=pubdate
+08:38:04 [INFO]   Total klik show more: 0
+08:38:04 [INFO]   Link paper ditemukan: 17
+08:38:04 [INFO]   → 17 paper_id ditemukan
+08:38:04 [INFO]   Delay 9.1s...
+08:38:13 [INFO] [15/259] Altrerosje Asri | ID: 3kKrGgQAAAAJ
+08:38:13 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=3kKrGgQAAAAJ&view_op=list_works&sortby=pubdate
+08:38:22 [INFO]   Total klik show more: 0
+08:38:22 [INFO]   Link paper ditemukan: 15
+08:38:22 [INFO]   → 15 paper_id ditemukan
+08:38:22 [INFO]   Delay 13.0s...
+08:38:35 [INFO] [16/259] Ambrosius Matthew Junius Reynaldo | ID: uXqR_dIAAAAJ
+08:38:35 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=uXqR_dIAAAAJ&view_op=list_works&sortby=pubdate
+08:38:46 [INFO]   Total klik show more: 0
+08:38:46 [INFO]   Link paper ditemukan: 6
+08:38:46 [INFO]   → 6 paper_id ditemukan
+08:38:46 [INFO]   Delay 10.3s...
+08:38:56 [INFO] [17/259] Anang Tri Wahyudi | ID: K4yUi4gAAAAJ
+08:38:56 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=K4yUi4gAAAAJ&view_op=list_works&sortby=pubdate
+08:39:03 [INFO]   Klik 'Show more' #1
+08:39:06 [INFO]   Klik 'Show more' #2
+08:39:14 [INFO]   Total klik show more: 2
+08:39:14 [INFO]   Link paper ditemukan: 160
+08:39:15 [INFO]   → 160 paper_id ditemukan
+08:39:15 [INFO]   Delay 12.1s...
+08:39:27 [INFO] [18/259] Aletheia Threskeia | ID: sj-VORoAAAAJ
+08:39:27 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=sj-VORoAAAAJ&view_op=list_works&sortby=pubdate
+08:39:38 [INFO]   Total klik show more: 0
+08:39:38 [INFO]   Link paper ditemukan: 4
+08:39:38 [INFO]   → 4 paper_id ditemukan
+08:39:38 [INFO]   Delay 10.6s...
+08:39:49 [INFO] [19/259] Andereas Pandu Setiawan | ID: GyIzG5MAAAAJ
+08:39:49 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=GyIzG5MAAAAJ&view_op=list_works&sortby=pubdate
+08:39:54 [INFO]   Klik 'Show more' #1
+08:40:02 [INFO]   Total klik show more: 1
+08:40:02 [INFO]   Link paper ditemukan: 60
+08:40:02 [INFO]   → 60 paper_id ditemukan
+08:40:02 [INFO]   Delay 9.9s...
+08:40:12 [INFO] [20/259] Andreas Handojo | ID: KUbgSxQAAAAJ
+08:40:12 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=KUbgSxQAAAAJ&view_op=list_works&sortby=pubdate
+08:40:16 [INFO]   Klik 'Show more' #1
+08:40:18 [INFO]   Klik 'Show more' #2
+08:40:26 [INFO]   Total klik show more: 2
+08:40:26 [INFO]   Link paper ditemukan: 187
+08:40:28 [INFO]   → 187 paper_id ditemukan
+08:40:28 [INFO]   Delay 8.2s...
+08:40:36 [INFO] [21/259] Andri Suhartono | ID: Gnolt3oAAAAJ
+08:40:36 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=Gnolt3oAAAAJ&view_op=list_works&sortby=pubdate
+08:40:47 [INFO]   Total klik show more: 0
+08:40:47 [INFO]   Link paper ditemukan: 6
+08:40:47 [INFO]   → 6 paper_id ditemukan
+08:40:47 [INFO]   Delay 12.6s...
+08:40:59 [INFO] [22/259] Angela Christysonia Tampubolon | ID: uzMrbfwAAAAJ
+08:40:59 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=uzMrbfwAAAAJ&view_op=list_works&sortby=pubdate
+08:41:03 [INFO]   Klik 'Show more' #1
+08:41:12 [INFO]   Total klik show more: 1
+08:41:12 [INFO]   Link paper ditemukan: 26
+08:41:12 [INFO]   → 26 paper_id ditemukan
+08:41:12 [INFO]   Delay 9.8s...
+08:41:22 [INFO] [23/259] Albert Christianto | ID: F-_Q9m4AAAAJ
+08:41:22 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=F-_Q9m4AAAAJ&view_op=list_works&sortby=pubdate
+08:41:31 [INFO]   Total klik show more: 0
+08:41:31 [INFO]   Link paper ditemukan: 3
+08:41:31 [INFO]   → 3 paper_id ditemukan
+08:41:31 [INFO]   Delay 9.8s...
+08:41:41 [INFO] [24/259] Alvin Nathaniel T | ID: gzSkmAcAAAAJ
+08:41:41 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=gzSkmAcAAAAJ&view_op=list_works&sortby=pubdate
+08:41:50 [INFO]   Total klik show more: 0
+08:41:50 [INFO]   Link paper ditemukan: 16
+08:41:50 [INFO]   → 16 paper_id ditemukan
+08:41:50 [INFO]   Delay 13.9s...
+08:42:04 [INFO] [25/259] Andrian Dektisa H | ID: nYWjG4UAAAAJ
+08:42:04 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=nYWjG4UAAAAJ&view_op=list_works&sortby=pubdate
+08:42:08 [INFO]   Klik 'Show more' #1
+08:42:17 [INFO]   Total klik show more: 1
+08:42:17 [INFO]   Link paper ditemukan: 75
+08:42:17 [INFO]   → 75 paper_id ditemukan
+08:42:17 [INFO]   Delay 13.2s...
+08:42:30 [INFO] [26/259] Angela Jasmine Tanya Tjahyana | ID: 3C5JTLcAAAAJ
+08:42:30 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=3C5JTLcAAAAJ&view_op=list_works&sortby=pubdate
+08:42:40 [INFO]   Total klik show more: 0
+08:42:40 [INFO]   Link paper ditemukan: 8
+08:42:41 [INFO]   → 8 paper_id ditemukan
+08:42:41 [INFO]   Delay 8.6s...
+08:42:49 [INFO] [27/259] Ani Wijayanti Suhartono | ID: yi67k28AAAAJ
+08:42:49 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=yi67k28AAAAJ&view_op=list_works&sortby=pubdate
+08:42:54 [INFO]   Klik 'Show more' #1
+08:43:03 [INFO]   Total klik show more: 1
+08:43:03 [INFO]   Link paper ditemukan: 62
+08:43:03 [INFO]   → 62 paper_id ditemukan
+08:43:03 [INFO]   Delay 8.7s...
+08:43:12 [INFO] [28/259] Aniendya Christianna | ID: ie4hkKIAAAAJ
+08:43:12 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=ie4hkKIAAAAJ&view_op=list_works&sortby=pubdate
+08:43:16 [INFO]   Klik 'Show more' #1
+08:43:23 [INFO]   Total klik show more: 1
+08:43:23 [INFO]   Link paper ditemukan: 89
+08:43:24 [INFO]   → 89 paper_id ditemukan
+08:43:24 [INFO]   Delay 12.6s...
+08:43:36 [INFO] [29/259] Anik Juniwati | ID: ZxLMXwMAAAAJ
+08:43:36 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=ZxLMXwMAAAAJ&view_op=list_works&sortby=pubdate
+08:43:43 [INFO]   Klik 'Show more' #1
+08:43:51 [INFO]   Total klik show more: 1
+08:43:51 [INFO]   Link paper ditemukan: 25
+08:43:51 [INFO]   → 25 paper_id ditemukan
+08:43:51 [INFO]   Delay 9.7s...
+08:44:01 [INFO] [30/259] Antoni | ID: GJ1hgyYAAAAJ
+08:44:01 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=GJ1hgyYAAAAJ&view_op=list_works&sortby=pubdate
+08:44:06 [INFO]   Klik 'Show more' #1
+08:44:10 [INFO]   Klik 'Show more' #2
+08:44:18 [INFO]   Total klik show more: 2
+08:44:18 [INFO]   Link paper ditemukan: 109
+08:44:19 [INFO]   → 109 paper_id ditemukan
+08:44:19 [INFO]   Delay 11.1s...
+08:44:30 [INFO] [31/259] Aris Budhiyanto | ID: _jcTAasAAAAJ
+08:44:30 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=_jcTAasAAAAJ&view_op=list_works&sortby=pubdate
+08:44:42 [INFO]   Total klik show more: 0
+08:44:42 [INFO]   Link paper ditemukan: 19
+08:44:42 [INFO]   → 19 paper_id ditemukan
+08:44:43 [INFO]   Delay 8.8s...
+08:44:51 [INFO] [32/259] Aristarchus Pranayama K | ID: c0JbdsEAAAAJ
+08:44:51 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=c0JbdsEAAAAJ&view_op=list_works&sortby=pubdate
+08:44:57 [INFO]   Klik 'Show more' #1
+08:45:06 [INFO]   Total klik show more: 1
+08:45:06 [INFO]   Link paper ditemukan: 78
+08:45:06 [INFO]   → 78 paper_id ditemukan
+08:45:06 [INFO]   Delay 10.9s...
+08:45:17 [INFO] [33/259] Asthararianty | ID: f5i9DucAAAAJ
+08:45:17 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=f5i9DucAAAAJ&view_op=list_works&sortby=pubdate
+08:45:26 [INFO]   Total klik show more: 0
+08:45:26 [INFO]   Link paper ditemukan: 1
+08:45:26 [INFO]   → 1 paper_id ditemukan
+08:45:26 [INFO]   Delay 9.1s...
+08:45:35 [INFO] [34/259] ASTRI YOGATAMA | ID: h88rlUsAAAAJ
+08:45:35 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=h88rlUsAAAAJ&view_op=list_works&sortby=pubdate
+08:45:42 [INFO]   Klik 'Show more' #1
+08:45:50 [INFO]   Total klik show more: 1
+08:45:50 [INFO]   Link paper ditemukan: 62
+08:45:50 [INFO]   → 62 paper_id ditemukan
+08:45:50 [INFO]   Delay 13.0s...
+08:46:03 [INFO] [35/259] Augustinus Simanjuntak | ID: jsLRwaYAAAAJ
+08:46:03 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=jsLRwaYAAAAJ&view_op=list_works&sortby=pubdate
+08:46:07 [INFO]   Klik 'Show more' #1
+08:46:15 [INFO]   Total klik show more: 1
+08:46:15 [INFO]   Link paper ditemukan: 37
+08:46:15 [INFO]   → 37 paper_id ditemukan
+08:46:15 [INFO]   Delay 8.2s...
+08:46:23 [INFO] [36/259] Benjamin Lumantarna | ID: iNrlHPUAAAAJ
+08:46:23 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=iNrlHPUAAAAJ&view_op=list_works&sortby=pubdate
+08:46:27 [INFO]   Klik 'Show more' #1
+08:46:35 [INFO]   Total klik show more: 1
+08:46:35 [INFO]   Link paper ditemukan: 70
+08:46:36 [INFO]   → 70 paper_id ditemukan
+08:46:36 [INFO]   Delay 10.1s...
+08:46:46 [INFO] [37/259] Bernadeth Vindi Januarisca | ID: EW3_rQsAAAAJ
+08:46:46 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=EW3_rQsAAAAJ&view_op=list_works&sortby=pubdate
+08:46:56 [INFO]   Total klik show more: 0
+08:46:56 [INFO]   Link paper ditemukan: 6
+08:46:56 [INFO]   → 6 paper_id ditemukan
+08:46:56 [INFO]   Delay 11.4s...
+08:47:07 [INFO] [38/259] Bing Bedjo Tanudjaja | ID: 22Tg59IAAAAJ
+08:47:07 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=22Tg59IAAAAJ&view_op=list_works&sortby=pubdate
+08:47:12 [INFO]   Klik 'Show more' #1
+08:47:14 [INFO]   Klik 'Show more' #2
+08:47:22 [INFO]   Total klik show more: 2
+08:47:22 [INFO]   Link paper ditemukan: 109
+08:47:23 [INFO]   → 109 paper_id ditemukan
+08:47:23 [INFO]   Delay 14.3s...
+08:47:37 [INFO] [39/259] Bram Michael Wayne | ID: tsKYZQ4AAAAJ
+08:47:37 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=tsKYZQ4AAAAJ&view_op=list_works&sortby=pubdate
+08:47:46 [INFO]   Total klik show more: 0
+08:47:46 [INFO]   Link paper ditemukan: 5
+08:47:46 [INFO]   → 5 paper_id ditemukan
+08:47:46 [INFO]   Delay 14.4s...
+08:48:01 [INFO] [40/259] Bramasta Putra Redyantanu | ID: 3yEeFKYAAAAJ
+08:48:01 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=3yEeFKYAAAAJ&view_op=list_works&sortby=pubdate
+08:48:06 [INFO]   Klik 'Show more' #1
+08:48:14 [INFO]   Total klik show more: 1
+08:48:14 [INFO]   Link paper ditemukan: 52
+08:48:15 [INFO]   → 52 paper_id ditemukan
+08:48:15 [INFO]   Delay 13.7s...
+08:48:28 [INFO] [41/259] Budi Kurniawan | ID: iMYHmhEAAAAJ
+08:48:28 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=iMYHmhEAAAAJ&view_op=list_works&sortby=pubdate
+08:48:36 [INFO]   Klik 'Show more' #1
+08:48:45 [INFO]   Total klik show more: 1
+08:48:45 [INFO]   Link paper ditemukan: 22
+08:48:45 [INFO]   → 22 paper_id ditemukan
+08:48:45 [INFO]   Delay 12.0s...
+08:48:57 [INFO] [42/259] CHORY ANGELA WIJAYANTI | ID: AeSliaUAAAAJ
+08:48:57 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=AeSliaUAAAAJ&view_op=list_works&sortby=pubdate
+08:49:02 [INFO]   Klik 'Show more' #1
+08:49:10 [INFO]   Total klik show more: 1
+08:49:10 [INFO]   Link paper ditemukan: 94
+08:49:10 [INFO]   → 94 paper_id ditemukan
+08:49:10 [INFO]   Delay 9.1s...
+08:49:20 [INFO] [43/259] Christine Wonoseputro | ID: 1PRl_tUAAAAJ
+08:49:20 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=1PRl_tUAAAAJ&view_op=list_works&sortby=pubdate
+08:49:24 [INFO]   Klik 'Show more' #1
+08:49:33 [INFO]   Total klik show more: 1
+08:49:33 [INFO]   Link paper ditemukan: 21
+08:49:33 [INFO]   → 21 paper_id ditemukan
+08:49:33 [INFO]   Delay 11.1s...
+08:49:44 [INFO] [44/259] Cilcia Kusumastuti | ID: uyzsxGoAAAAJ
+08:49:44 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=uyzsxGoAAAAJ&view_op=list_works&sortby=pubdate
+08:49:52 [INFO]   Klik 'Show more' #1
+08:49:59 [INFO]   Total klik show more: 1
+08:49:59 [INFO]   Link paper ditemukan: 35
+08:49:59 [INFO]   → 35 paper_id ditemukan
+08:49:59 [INFO]   Delay 12.5s...
+08:50:12 [INFO] [45/259] Cindy Muljosumarto | ID: wdBlE4gAAAAJ
+08:50:12 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=wdBlE4gAAAAJ&view_op=list_works&sortby=pubdate
+08:50:15 [INFO]   Klik 'Show more' #1
+08:50:24 [INFO]   Total klik show more: 1
+08:50:24 [INFO]   Link paper ditemukan: 49
+08:50:25 [INFO]   → 49 paper_id ditemukan
+08:50:25 [INFO]   Delay 13.1s...
+08:50:38 [INFO] [46/259] Cyntia Puspa Pitaloka | ID: lUEh4G4AAAAJ
+08:50:38 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=lUEh4G4AAAAJ&view_op=list_works&sortby=pubdate
+08:50:49 [INFO]   Total klik show more: 0
+08:50:49 [INFO]   Link paper ditemukan: 15
+08:50:50 [INFO]   → 15 paper_id ditemukan
+08:50:50 [INFO]   Delay 8.6s...
+08:50:58 [INFO] [47/259] Dani Puspitasari | ID: nKBpad4AAAAJ
+08:50:58 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=nKBpad4AAAAJ&view_op=list_works&sortby=pubdate
+08:51:08 [INFO]   Total klik show more: 0
+08:51:08 [INFO]   Link paper ditemukan: 20
+08:51:08 [INFO]   → 20 paper_id ditemukan
+08:51:08 [INFO]   Delay 11.4s...
+08:51:19 [INFO] [48/259] DANIEL BUDIANA | ID: YCc1kuYAAAAJ
+08:51:19 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=YCc1kuYAAAAJ&view_op=list_works&sortby=pubdate
+08:51:23 [INFO]   Klik 'Show more' #1
+08:51:30 [INFO]   Total klik show more: 1
+08:51:30 [INFO]   Link paper ditemukan: 48
+08:51:30 [INFO]   → 48 paper_id ditemukan
+08:51:30 [INFO]   Delay 13.3s...
+08:51:44 [INFO] [49/259] Daniel Tjandra | ID: io79XMIAAAAJ
+08:51:44 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=io79XMIAAAAJ&view_op=list_works&sortby=pubdate
+08:51:52 [INFO]   Klik 'Show more' #1
+08:52:00 [INFO]   Total klik show more: 1
+08:52:00 [INFO]   Link paper ditemukan: 67
+08:52:01 [INFO]   → 67 paper_id ditemukan
+08:52:01 [INFO]   Delay 13.4s...
+08:52:14 [INFO] [50/259] Danny Santoso Mintorogo | ID: Blf6KCwAAAAJ
+08:52:14 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=Blf6KCwAAAAJ&view_op=list_works&sortby=pubdate
+08:52:18 [INFO]   Klik 'Show more' #1
+08:52:26 [INFO]   Total klik show more: 1
+08:52:26 [INFO]   Link paper ditemukan: 50
+08:52:26 [INFO]   → 50 paper_id ditemukan
+08:52:26 [INFO]   Delay 13.7s...
+08:52:40 [INFO] [51/259] David Christianto | ID: lOdsc90AAAAJ
+08:52:40 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=lOdsc90AAAAJ&view_op=list_works&sortby=pubdate
+08:52:53 [INFO]   Total klik show more: 0
+08:52:53 [INFO]   Link paper ditemukan: 3
+08:52:53 [INFO]   → 3 paper_id ditemukan
+08:52:53 [INFO]   Delay 10.4s...
+08:53:04 [INFO] [52/259] David Kristianto | ID: cj33DRMAAAAJ
+08:53:04 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=cj33DRMAAAAJ&view_op=list_works&sortby=pubdate
+08:53:13 [INFO]   Total klik show more: 0
+08:53:13 [INFO]   Link paper ditemukan: 8
+08:53:13 [INFO]   → 8 paper_id ditemukan
+08:53:13 [INFO]   Delay 8.5s...
+08:53:21 [INFO] [53/259] Debora Anne Yang Aysia | ID: KXrEBfAAAAAJ
+08:53:21 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=KXrEBfAAAAAJ&view_op=list_works&sortby=pubdate
+08:53:27 [INFO]   Klik 'Show more' #1
+08:53:35 [INFO]   Total klik show more: 1
+08:53:35 [INFO]   Link paper ditemukan: 51
+08:53:36 [INFO]   → 51 paper_id ditemukan
+08:53:36 [INFO]   Delay 14.7s...
+08:53:50 [INFO] [54/259] DEBORAH CHRISTINE WIDJAJA | ID: JGQIW34AAAAJ
+08:53:50 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=JGQIW34AAAAJ&view_op=list_works&sortby=pubdate
+08:53:56 [INFO]   Klik 'Show more' #1
+08:54:05 [INFO]   Total klik show more: 1
+08:54:05 [INFO]   Link paper ditemukan: 76
+08:54:06 [INFO]   → 76 paper_id ditemukan
+08:54:06 [INFO]   Delay 14.3s...
+08:54:20 [INFO] [55/259] DESI YOANITA | ID: HbEIEXIAAAAJ
+08:54:20 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=HbEIEXIAAAAJ&view_op=list_works&sortby=pubdate
+08:54:24 [INFO]   Klik 'Show more' #1
+08:54:33 [INFO]   Total klik show more: 1
+08:54:33 [INFO]   Link paper ditemukan: 52
+08:54:33 [INFO]   → 52 paper_id ditemukan
+08:54:33 [INFO]   Delay 8.3s...
+08:54:41 [INFO] [56/259] Devi Destiani Andilas | ID: 7qe_Se4AAAAJ
+08:54:41 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=7qe_Se4AAAAJ&view_op=list_works&sortby=pubdate
+08:54:53 [INFO]   Total klik show more: 0
+08:54:53 [INFO]   Link paper ditemukan: 17
+08:54:53 [INFO]   → 17 paper_id ditemukan
+08:54:53 [INFO]   Delay 10.3s...
+08:55:03 [INFO] [57/259] Devie | ID: ZmPbJo0AAAAJ
+08:55:03 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=ZmPbJo0AAAAJ&view_op=list_works&sortby=pubdate
+08:55:14 [INFO]   Total klik show more: 0
+08:55:14 [INFO]   Link paper ditemukan: 16
+08:55:14 [INFO]   → 16 paper_id ditemukan
+08:55:14 [INFO]   Delay 9.7s...
+08:55:23 [INFO] [58/259] Dewi Pertiwi | ID: UeKwa0MAAAAJ
+08:55:23 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=UeKwa0MAAAAJ&view_op=list_works&sortby=pubdate
+08:55:28 [INFO]   Klik 'Show more' #1
+08:55:32 [INFO]   Klik 'Show more' #2
+08:55:40 [INFO]   Total klik show more: 2
+08:55:40 [INFO]   Link paper ditemukan: 186
+08:55:41 [INFO]   → 186 paper_id ditemukan
+08:55:41 [INFO]   Delay 9.2s...
+08:55:50 [INFO] [59/259] Dhyah Harjanti | ID: FXOKpKIAAAAJ
+08:55:50 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=FXOKpKIAAAAJ&view_op=list_works&sortby=pubdate
+08:55:56 [INFO]   Klik 'Show more' #1
+08:55:58 [INFO]   Klik 'Show more' #2
+08:56:06 [INFO]   Total klik show more: 2
+08:56:06 [INFO]   Link paper ditemukan: 127
+08:56:07 [INFO]   → 127 paper_id ditemukan
+08:56:07 [INFO]   Delay 12.6s...
+08:56:20 [INFO] [60/259] Dibya Adipranata Hody | ID: 5R553ZMAAAAJ
+08:56:20 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=5R553ZMAAAAJ&view_op=list_works&sortby=pubdate
+08:56:30 [INFO]   Total klik show more: 0
+08:56:30 [INFO]   Link paper ditemukan: 3
+08:56:30 [INFO]   → 3 paper_id ditemukan
+08:56:30 [INFO]   Delay 11.3s...
+08:56:41 [INFO] [61/259] Didik Wahjudi | ID: qjkAD34AAAAJ
+08:56:41 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=qjkAD34AAAAJ&view_op=list_works&sortby=pubdate
+08:56:48 [INFO]   Klik 'Show more' #1
+08:56:56 [INFO]   Total klik show more: 1
+08:56:57 [INFO]   Link paper ditemukan: 69
+08:56:57 [INFO]   → 69 paper_id ditemukan
+08:56:57 [INFO]   Delay 9.8s...
+08:57:07 [INFO] [62/259] Djoni Haryadi Setiabudi | ID: K8Ze1_QAAAAJ
+08:57:07 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=K8Ze1_QAAAAJ&view_op=list_works&sortby=pubdate
+08:57:10 [INFO]   Klik 'Show more' #1
+08:57:14 [INFO]   Klik 'Show more' #2
+08:57:22 [INFO]   Total klik show more: 2
+08:57:22 [INFO]   Link paper ditemukan: 118
+08:57:23 [INFO]   → 118 paper_id ditemukan
+08:57:23 [INFO]   Delay 8.0s...
+08:57:31 [INFO] [63/259] Djwantoro Hardjito | ID: ih679EwAAAAJ
+08:57:31 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=ih679EwAAAAJ&view_op=list_works&sortby=pubdate
+08:57:38 [INFO]   Klik 'Show more' #1
+08:57:41 [INFO]   Klik 'Show more' #2
+08:57:49 [INFO]   Total klik show more: 2
+08:57:49 [INFO]   Link paper ditemukan: 187
+08:57:51 [INFO]   → 187 paper_id ditemukan
+08:57:51 [INFO]   Delay 11.9s...
+08:58:03 [INFO] [64/259] Doddy Prayogo | ID: Pon2Rx4AAAAJ
+08:58:03 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=Pon2Rx4AAAAJ&view_op=list_works&sortby=pubdate
+08:58:09 [INFO]   Klik 'Show more' #1
+08:58:12 [INFO]   Klik 'Show more' #2
+08:58:21 [INFO]   Total klik show more: 2
+08:58:21 [INFO]   Link paper ditemukan: 107
+08:58:22 [INFO]   → 107 paper_id ditemukan
+08:58:22 [INFO]   Delay 10.0s...
+08:58:32 [INFO] [65/259] Dr Sienny Thio | ID: DOdDeh8AAAAJ
+08:58:32 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=DOdDeh8AAAAJ&view_op=list_works&sortby=pubdate
+08:58:37 [INFO]   Klik 'Show more' #1
+08:58:45 [INFO]   Total klik show more: 1
+08:58:45 [INFO]   Link paper ditemukan: 58
+08:58:45 [INFO]   → 58 paper_id ditemukan
+08:58:45 [INFO]   Delay 14.8s...
+08:59:00 [INFO] [66/259] Dwi Setiawan | ID: JPrwPfwAAAAJ
+08:59:00 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=JPrwPfwAAAAJ&view_op=list_works&sortby=pubdate
+08:59:03 [INFO]   Klik 'Show more' #1
+08:59:11 [INFO]   Total klik show more: 1
+08:59:11 [INFO]   Link paper ditemukan: 82
+08:59:11 [INFO]   → 82 paper_id ditemukan
+08:59:11 [INFO]   Delay 13.9s...
+08:59:25 [INFO] [67/259] EDWIN JAPARIANTO | ID: v3FXC1cAAAAJ
+08:59:25 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=v3FXC1cAAAAJ&view_op=list_works&sortby=pubdate
+08:59:29 [INFO]   Klik 'Show more' #1
+08:59:37 [INFO]   Total klik show more: 1
+08:59:37 [INFO]   Link paper ditemukan: 46
+08:59:38 [INFO]   → 46 paper_id ditemukan
+08:59:38 [INFO]   Delay 8.3s...
+08:59:46 [INFO] [68/259] Ekadewi Anggraini Handoyo | ID: SXZUyLYAAAAJ
+08:59:46 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=SXZUyLYAAAAJ&view_op=list_works&sortby=pubdate
+08:59:52 [INFO]   Klik 'Show more' #1
+09:00:00 [INFO]   Total klik show more: 1
+09:00:00 [INFO]   Link paper ditemukan: 63
+09:00:01 [INFO]   → 63 paper_id ditemukan
+09:00:01 [INFO]   Delay 10.2s...
+09:00:11 [INFO] [69/259] Elisa Christiana | ID: tJpdq0YAAAAJ
+09:00:11 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=tJpdq0YAAAAJ&view_op=list_works&sortby=pubdate
+09:00:15 [INFO]   Klik 'Show more' #1
+09:00:22 [INFO]   Total klik show more: 1
+09:00:22 [INFO]   Link paper ditemukan: 55
+09:00:23 [INFO]   → 55 paper_id ditemukan
+09:00:23 [INFO]   Delay 14.9s...
+09:00:38 [INFO] [70/259] Elisa Tjondro | ID: nUgsEucAAAAJ
+09:00:38 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=nUgsEucAAAAJ&view_op=list_works&sortby=pubdate
+09:00:44 [INFO]   Klik 'Show more' #1
+09:00:52 [INFO]   Total klik show more: 1
+09:00:52 [INFO]   Link paper ditemukan: 54
+09:00:53 [INFO]   → 54 paper_id ditemukan
+09:00:53 [INFO]   Delay 10.4s...
+09:01:03 [INFO] [71/259] Elisabeth Christine Yuwono | ID: LUt5VIAAAAAJ
+09:01:03 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=LUt5VIAAAAAJ&view_op=list_works&sortby=pubdate
+09:01:07 [INFO]   Klik 'Show more' #1
+09:01:16 [INFO]   Total klik show more: 1
+09:01:16 [INFO]   Link paper ditemukan: 89
+09:01:16 [INFO]   → 89 paper_id ditemukan
+09:01:16 [INFO]   Delay 9.9s...
+09:01:26 [INFO] [72/259] Elvina Wijaya | ID: qn3mA30AAAAJ
+09:01:26 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=qn3mA30AAAAJ&view_op=list_works&sortby=pubdate
+09:01:30 [INFO]   Klik 'Show more' #1
+09:01:38 [INFO]   Total klik show more: 1
+09:01:38 [INFO]   Link paper ditemukan: 27
+09:01:39 [INFO]   → 27 paper_id ditemukan
+09:01:39 [INFO]   Delay 11.3s...
+09:01:50 [INFO] [73/259] Emmy Hosea | ID: dBw1jloAAAAJ
+09:01:50 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=dBw1jloAAAAJ&view_op=list_works&sortby=pubdate
+09:01:56 [INFO]   Klik 'Show more' #1
+09:02:05 [INFO]   Total klik show more: 1
+09:02:05 [INFO]   Link paper ditemukan: 21
+09:02:05 [INFO]   → 21 paper_id ditemukan
+09:02:05 [INFO]   Delay 10.9s...
+09:02:16 [INFO] [74/259] ENDO WIJAYA KARTIKA | ID: -sZJOTUAAAAJ
+09:02:16 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=-sZJOTUAAAAJ&view_op=list_works&sortby=pubdate
+09:02:20 [INFO]   Klik 'Show more' #1
+09:02:27 [INFO]   Total klik show more: 1
+09:02:27 [INFO]   Link paper ditemukan: 60
+09:02:27 [INFO]   → 60 paper_id ditemukan
+09:02:27 [INFO]   Delay 12.5s...
+09:02:40 [INFO] [75/259] Erandaru | ID: hPSabkIAAAAJ
+09:02:40 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=hPSabkIAAAAJ&view_op=list_works&sortby=pubdate
+09:02:45 [INFO]   Klik 'Show more' #1
+09:02:54 [INFO]   Total klik show more: 1
+09:02:54 [INFO]   Link paper ditemukan: 23
+09:02:54 [INFO]   → 23 paper_id ditemukan
+09:02:54 [INFO]   Delay 8.4s...
+09:03:03 [INFO] [76/259] Eric Hartono Tedyanto | ID: TOrhLDkAAAAJ
+09:03:03 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=TOrhLDkAAAAJ&view_op=list_works&sortby=pubdate
+09:03:06 [INFO]   Klik 'Show more' #1
+09:03:15 [INFO]   Total klik show more: 1
+09:03:15 [INFO]   Link paper ditemukan: 31
+09:03:15 [INFO]   → 31 paper_id ditemukan
+09:03:15 [INFO]   Delay 12.5s...
+09:03:28 [INFO] [77/259] Esti Asih Nurdiah | ID: aGmPai4AAAAJ
+09:03:28 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=aGmPai4AAAAJ&view_op=list_works&sortby=pubdate
+09:03:38 [INFO]   Total klik show more: 0
+09:03:38 [INFO]   Link paper ditemukan: 19
+09:03:38 [INFO]   → 19 paper_id ditemukan
+09:03:38 [INFO]   Delay 8.8s...
+09:03:47 [INFO] [78/259] Eunike Kristi Julistiono | ID: kz8wdRgAAAAJ
+09:03:47 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=kz8wdRgAAAAJ&view_op=list_works&sortby=pubdate
+09:03:58 [INFO]   Total klik show more: 0
+09:03:58 [INFO]   Link paper ditemukan: 18
+09:03:58 [INFO]   → 18 paper_id ditemukan
+09:03:58 [INFO]   Delay 13.9s...
+09:04:12 [INFO] [79/259] Evelyn | ID: 1AXwbJUAAAAJ
+09:04:12 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=1AXwbJUAAAAJ&view_op=list_works&sortby=pubdate
+09:04:18 [INFO]   Klik 'Show more' #1
+09:04:26 [INFO]   Total klik show more: 1
+09:04:26 [INFO]   Link paper ditemukan: 33
+09:04:27 [INFO]   → 33 paper_id ditemukan
+09:04:27 [INFO]   Delay 14.6s...
+09:04:41 [INFO] [80/259] Fandi Dwiputra Suprianto | ID: _3hhgiMAAAAJ
+09:04:41 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=_3hhgiMAAAAJ&view_op=list_works&sortby=pubdate
+09:04:47 [INFO]   Klik 'Show more' #1
+09:04:56 [INFO]   Total klik show more: 1
+09:04:56 [INFO]   Link paper ditemukan: 64
+09:04:56 [INFO]   → 64 paper_id ditemukan
+09:04:56 [INFO]   Delay 9.1s...
+09:05:05 [INFO] [81/259] FANNY LESMANA | ID: qzg0kdAAAAAJ
+09:05:05 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=qzg0kdAAAAAJ&view_op=list_works&sortby=pubdate
+09:05:09 [INFO]   Klik 'Show more' #1
+09:05:17 [INFO]   Total klik show more: 1
+09:05:17 [INFO]   Link paper ditemukan: 74
+09:05:18 [INFO]   → 74 paper_id ditemukan
+09:05:18 [INFO]   Delay 8.6s...
+09:05:26 [INFO] [82/259] Felecia | ID: DWHa6hQAAAAJ
+09:05:26 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=DWHa6hQAAAAJ&view_op=list_works&sortby=pubdate
+09:05:32 [INFO]   Klik 'Show more' #1
+09:05:39 [INFO]   Total klik show more: 1
+09:05:40 [INFO]   Link paper ditemukan: 50
+09:05:40 [INFO]   → 50 paper_id ditemukan
+09:05:40 [INFO]   Delay 11.7s...
+09:05:52 [INFO] [83/259] FELICIA GOENAWAN | ID: DDtVCLIAAAAJ
+09:05:52 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=DDtVCLIAAAAJ&view_op=list_works&sortby=pubdate
+09:05:56 [INFO]   Klik 'Show more' #1
+09:06:04 [INFO]   Total klik show more: 1
+09:06:04 [INFO]   Link paper ditemukan: 78
+09:06:04 [INFO]   → 78 paper_id ditemukan
+09:06:04 [INFO]   Delay 14.5s...
+09:06:19 [INFO] [84/259] Felix Pasila | ID: tZbumnkAAAAJ
+09:06:19 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=tZbumnkAAAAJ&view_op=list_works&sortby=pubdate
+09:06:23 [INFO]   Klik 'Show more' #1
+09:06:32 [INFO]   Total klik show more: 1
+09:06:32 [INFO]   Link paper ditemukan: 90
+09:06:33 [INFO]   → 90 paper_id ditemukan
+09:06:33 [INFO]   Delay 12.7s...
+09:06:45 [INFO] [85/259] Feny Elsiana | ID: 5MZiQNoAAAAJ
+09:06:45 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=5MZiQNoAAAAJ&view_op=list_works&sortby=pubdate
+09:06:50 [INFO]   Klik 'Show more' #1
+09:06:59 [INFO]   Total klik show more: 1
+09:06:59 [INFO]   Link paper ditemukan: 27
+09:07:00 [INFO]   → 27 paper_id ditemukan
+09:07:00 [INFO]   Delay 8.0s...
+09:07:08 [INFO] [86/259] Ferdinand Hadinata | ID: yjMeetoAAAAJ
+09:07:08 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=yjMeetoAAAAJ&view_op=list_works&sortby=pubdate
+09:07:16 [INFO]   Total klik show more: 0
+09:07:16 [INFO]   Link paper ditemukan: 4
+09:07:16 [INFO]   → 4 paper_id ditemukan
+09:07:16 [INFO]   Delay 13.6s...
+09:07:30 [INFO] [87/259] Ferry Jaolis | ID: 1fywYmAAAAAJ
+09:07:30 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=1fywYmAAAAAJ&view_op=list_works&sortby=pubdate
+09:07:33 [INFO]   Klik 'Show more' #1
+09:07:41 [INFO]   Total klik show more: 1
+09:07:41 [INFO]   Link paper ditemukan: 36
+09:07:41 [INFO]   → 36 paper_id ditemukan
+09:07:41 [INFO]   Delay 9.3s...
+09:07:50 [INFO] [88/259] FLORA DEBORA FLORIS | ID: fylFCeEAAAAJ
+09:07:50 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=fylFCeEAAAAJ&view_op=list_works&sortby=pubdate
+09:07:58 [INFO]   Klik 'Show more' #1
+09:08:07 [INFO]   Total klik show more: 1
+09:08:07 [INFO]   Link paper ditemukan: 70
+09:08:08 [INFO]   → 70 paper_id ditemukan
+09:08:08 [INFO]   Delay 8.1s...
+09:08:16 [INFO] [89/259] Foedjiawati | ID: UQpBQPkAAAAJ
+09:08:16 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=UQpBQPkAAAAJ&view_op=list_works&sortby=pubdate
+09:08:26 [INFO]   Total klik show more: 0
+09:08:26 [INFO]   Link paper ditemukan: 17
+09:08:27 [INFO]   → 17 paper_id ditemukan
+09:08:27 [INFO]   Delay 9.0s...
+09:08:36 [INFO] [90/259] Franky Boentolo | ID: 978U-DUAAAAJ
+09:08:36 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=978U-DUAAAAJ&view_op=list_works&sortby=pubdate
+09:08:46 [INFO]   Total klik show more: 0
+09:08:46 [INFO]   Link paper ditemukan: 8
+09:08:46 [INFO]   → 8 paper_id ditemukan
+09:08:46 [INFO]   Delay 10.5s...
+09:08:57 [INFO] [91/259] FRANSISCA ANDREANI | ID: W4IDJvMAAAAJ
+09:08:57 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=W4IDJvMAAAAJ&view_op=list_works&sortby=pubdate
+09:09:02 [INFO]   Klik 'Show more' #1
+09:09:05 [INFO]   Klik 'Show more' #2
+09:09:13 [INFO]   Total klik show more: 2
+09:09:13 [INFO]   Link paper ditemukan: 102
+09:09:14 [INFO]   → 102 paper_id ditemukan
+09:09:14 [INFO]   Delay 10.0s...
+09:09:24 [INFO] [92/259] Grace Mulyono | ID: uB-e3l4AAAAJ
+09:09:24 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=uB-e3l4AAAAJ&view_op=list_works&sortby=pubdate
+09:09:29 [INFO]   Klik 'Show more' #1
+09:09:36 [INFO]   Total klik show more: 1
+09:09:36 [INFO]   Link paper ditemukan: 58
+09:09:37 [INFO]   → 58 paper_id ditemukan
+09:09:37 [INFO]   Delay 12.0s...
+09:09:49 [INFO] [93/259] Gregorius Satia Budhi | ID: a6-Tvz8AAAAJ
+09:09:49 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=a6-Tvz8AAAAJ&view_op=list_works&sortby=pubdate
+09:09:54 [INFO]   Klik 'Show more' #1
+09:09:58 [INFO]   Klik 'Show more' #2
+09:10:06 [INFO]   Total klik show more: 2
+09:10:06 [INFO]   Link paper ditemukan: 175
+09:10:07 [INFO]   → 175 paper_id ditemukan
+09:10:07 [INFO]   Delay 14.0s...
+09:10:21 [INFO] [94/259] Gunawan Tanuwidjaja | ID: z4lHZPYAAAAJ
+09:10:21 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=z4lHZPYAAAAJ&view_op=list_works&sortby=pubdate
+09:10:26 [INFO]   Klik 'Show more' #1
+09:10:28 [INFO]   Klik 'Show more' #2
+09:10:37 [INFO]   Total klik show more: 2
+09:10:37 [INFO]   Link paper ditemukan: 101
+09:10:37 [INFO]   → 101 paper_id ditemukan
+09:10:37 [INFO]   Delay 13.1s...
+09:10:50 [INFO] [95/259] Handry Khoswanto | ID: bsDdD84AAAAJ
+09:10:50 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=bsDdD84AAAAJ&view_op=list_works&sortby=pubdate
+09:10:54 [INFO]   Klik 'Show more' #1
+09:11:02 [INFO]   Total klik show more: 1
+09:11:02 [INFO]   Link paper ditemukan: 80
+09:11:02 [INFO]   → 80 paper_id ditemukan
+09:11:03 [INFO]   Delay 10.3s...
+09:11:13 [INFO] [96/259] Handy Wicaksono | ID: Z9-D_dkAAAAJ
+09:11:13 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=Z9-D_dkAAAAJ&view_op=list_works&sortby=pubdate
+09:11:18 [INFO]   Klik 'Show more' #1
+09:11:26 [INFO]   Total klik show more: 1
+09:11:26 [INFO]   Link paper ditemukan: 72
+09:11:26 [INFO]   → 72 paper_id ditemukan
+09:11:26 [INFO]   Delay 8.3s...
+09:11:35 [INFO] [97/259] Hanjaya Siaputra | ID: WCyXuA8AAAAJ
+09:11:35 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=WCyXuA8AAAAJ&view_op=list_works&sortby=pubdate
+09:11:45 [INFO]   Total klik show more: 0
+09:11:45 [INFO]   Link paper ditemukan: 14
+09:11:45 [INFO]   → 14 paper_id ditemukan
+09:11:45 [INFO]   Delay 14.2s...
+09:11:59 [INFO] [98/259] Hanny Hosiana Tumbelaka | ID: DI2qCPgAAAAJ
+09:11:59 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=DI2qCPgAAAAJ&view_op=list_works&sortby=pubdate
+09:12:05 [INFO]   Klik 'Show more' #1
+09:12:14 [INFO]   Total klik show more: 1
+09:12:14 [INFO]   Link paper ditemukan: 58
+09:12:14 [INFO]   → 58 paper_id ditemukan
+09:12:14 [INFO]   Delay 10.3s...
+09:12:25 [INFO] [99/259] Hans Juwiantho | ID: ai27V-kAAAAJ
+09:12:25 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=ai27V-kAAAAJ&view_op=list_works&sortby=pubdate
+09:12:34 [INFO]   Total klik show more: 0
+09:12:34 [INFO]   Link paper ditemukan: 14
+09:12:34 [INFO]   → 14 paper_id ditemukan
+09:12:34 [INFO]   Delay 9.7s...
+09:12:44 [INFO] [100/259] Hariyo Priambudi Setyo Pratomo | ID: np-1H-8AAAAJ
+09:12:44 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=np-1H-8AAAAJ&view_op=list_works&sortby=pubdate
+09:12:54 [INFO]   Total klik show more: 0
+09:12:54 [INFO]   Link paper ditemukan: 17
+09:12:54 [INFO]   → 17 paper_id ditemukan
+09:12:54 [INFO]   Delay 11.2s...
+09:13:06 [INFO] [101/259] Hatane Semuel | ID: uSA4vUUAAAAJ
+09:13:06 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=uSA4vUUAAAAJ&view_op=list_works&sortby=pubdate
+09:13:12 [INFO]   Klik 'Show more' #1
+09:13:15 [INFO]   Klik 'Show more' #2
+09:13:24 [INFO]   Total klik show more: 2
+09:13:24 [INFO]   Link paper ditemukan: 128
+09:13:25 [INFO]   → 128 paper_id ditemukan
+09:13:25 [INFO]   Delay 10.8s...
+09:13:36 [INFO] [102/259] Hedy Constancia Indrani | ID: IVP5KZwAAAAJ
+09:13:36 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=IVP5KZwAAAAJ&view_op=list_works&sortby=pubdate
+09:13:41 [INFO]   Klik 'Show more' #1
+09:13:49 [INFO]   Total klik show more: 1
+09:13:49 [INFO]   Link paper ditemukan: 53
+09:13:50 [INFO]   → 53 paper_id ditemukan
+09:13:50 [INFO]   Delay 12.8s...
+09:14:03 [INFO] [103/259] Hen Dian Yudani | ID: VKghoOUAAAAJ
+09:14:03 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=VKghoOUAAAAJ&view_op=list_works&sortby=pubdate
+09:14:08 [INFO]   Klik 'Show more' #1
+09:14:15 [INFO]   Total klik show more: 1
+09:14:16 [INFO]   Link paper ditemukan: 64
+09:14:16 [INFO]   → 64 paper_id ditemukan
+09:14:16 [INFO]   Delay 12.1s...
+09:14:28 [INFO] [104/259] HENDRI KWISTIANUS | ID: YDTHPu0AAAAJ
+09:14:28 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=YDTHPu0AAAAJ&view_op=list_works&sortby=pubdate
+09:14:34 [INFO]   Klik 'Show more' #1
+09:14:43 [INFO]   Total klik show more: 1
+09:14:43 [INFO]   Link paper ditemukan: 28
+09:14:43 [INFO]   → 28 paper_id ditemukan
+09:14:43 [INFO]   Delay 10.2s...
+09:14:53 [INFO] [105/259] HENNY PUTRI SAKING WIJAYA | ID: k925b70AAAAJ
+09:14:53 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=k925b70AAAAJ&view_op=list_works&sortby=pubdate
+09:15:00 [INFO]   Klik 'Show more' #1
+09:15:08 [INFO]   Total klik show more: 1
+09:15:08 [INFO]   Link paper ditemukan: 37
+09:15:08 [INFO]   → 37 paper_id ditemukan
+09:15:08 [INFO]   Delay 9.8s...
+09:15:18 [INFO] [106/259] Henry Novianus Palit | ID: _OJyrKoAAAAJ
+09:15:18 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=_OJyrKoAAAAJ&view_op=list_works&sortby=pubdate
+09:15:22 [INFO]   Klik 'Show more' #1
+09:15:25 [INFO]   Klik 'Show more' #2
+09:15:33 [INFO]   Total klik show more: 2
+09:15:33 [INFO]   Link paper ditemukan: 122
+09:15:34 [INFO]   → 122 paper_id ditemukan
+09:15:34 [INFO]   Delay 8.1s...
+09:15:42 [INFO] [107/259] Heri Saptono Warpindyasmoro | ID: 11ge99UAAAAJ
+09:15:42 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=11ge99UAAAAJ&view_op=list_works&sortby=pubdate
+09:15:52 [INFO]   Total klik show more: 0
+09:15:52 [INFO]   Link paper ditemukan: 10
+09:15:52 [INFO]   → 10 paper_id ditemukan
+09:15:52 [INFO]   Delay 12.0s...
+09:16:04 [INFO] [108/259] Herri Christian Palit | ID: k4S3phcAAAAJ
+09:16:04 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=k4S3phcAAAAJ&view_op=list_works&sortby=pubdate
+09:16:07 [INFO]   Klik 'Show more' #1
+09:16:11 [INFO]   Klik 'Show more' #2
+09:16:20 [INFO]   Total klik show more: 2
+09:16:20 [INFO]   Link paper ditemukan: 102
+09:16:21 [INFO]   → 102 paper_id ditemukan
+09:16:21 [INFO]   Delay 10.2s...
+09:16:31 [INFO] [109/259] SKIP: Herry Christian Palit (k4S3phcAAAAJ)
+09:16:31 [INFO] [110/259] Heru Dwi Waluyanto | ID: mz8FBZkAAAAJ
+09:16:31 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=mz8FBZkAAAAJ&view_op=list_works&sortby=pubdate
+09:16:34 [INFO]   Klik 'Show more' #1
+09:16:42 [INFO]   Total klik show more: 1
+09:16:42 [INFO]   Link paper ditemukan: 98
+09:16:43 [INFO]   → 98 paper_id ditemukan
+09:16:43 [INFO]   Delay 13.3s...
+09:16:56 [INFO] [111/259] HERWINDY MARIA TEDJAATMADJA | ID: U9CAW70AAAAJ
+09:16:56 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=U9CAW70AAAAJ&view_op=list_works&sortby=pubdate
+09:17:01 [INFO]   Klik 'Show more' #1
+09:17:08 [INFO]   Total klik show more: 1
+09:17:08 [INFO]   Link paper ditemukan: 38
+09:17:08 [INFO]   → 38 paper_id ditemukan
+09:17:08 [INFO]   Delay 14.5s...
+09:17:23 [INFO] [112/259] Hotlan Siagian | ID: 9kiTNVMAAAAJ
+09:17:23 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=9kiTNVMAAAAJ&view_op=list_works&sortby=pubdate
+09:17:28 [INFO]   Klik 'Show more' #1
+09:17:31 [INFO]   Klik 'Show more' #2
+09:17:40 [INFO]   Total klik show more: 2
+09:17:40 [INFO]   Link paper ditemukan: 116
+09:17:41 [INFO]   → 116 paper_id ditemukan
+09:17:41 [INFO]   Delay 13.1s...
+09:17:54 [INFO] [113/259] I Gede Agus Widyadana | ID: LlXFxcgAAAAJ
+09:17:54 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=LlXFxcgAAAAJ&view_op=list_works&sortby=pubdate
+09:17:59 [INFO]   Klik 'Show more' #1
+09:18:07 [INFO]   Total klik show more: 1
+09:18:07 [INFO]   Link paper ditemukan: 44
+09:18:08 [INFO]   → 44 paper_id ditemukan
+09:18:08 [INFO]   Delay 13.7s...
+09:18:21 [INFO] [114/259] I Nyoman Sutapa | ID: 7BLiRzsAAAAJ
+09:18:21 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=7BLiRzsAAAAJ&view_op=list_works&sortby=pubdate
+09:18:25 [INFO]   Klik 'Show more' #1
+09:18:28 [INFO]   Klik 'Show more' #2
+09:18:36 [INFO]   Total klik show more: 2
+09:18:36 [INFO]   Link paper ditemukan: 200
+09:18:37 [INFO]   → 200 paper_id ditemukan
+09:18:37 [INFO]   Delay 12.4s...
+09:18:50 [INFO] [115/259] Ian Hardianto Siahaan | ID: HZChaaIAAAAJ
+09:18:50 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=HZChaaIAAAAJ&view_op=list_works&sortby=pubdate
+09:18:55 [INFO]   Klik 'Show more' #1
+09:19:04 [INFO]   Total klik show more: 1
+09:19:04 [INFO]   Link paper ditemukan: 90
+09:19:05 [INFO]   → 90 paper_id ditemukan
+09:19:05 [INFO]   Delay 9.9s...
+09:19:14 [INFO] [116/259] IDO PRIJANA HADI | ID: SKfSCq0AAAAJ
+09:19:14 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=SKfSCq0AAAAJ&view_op=list_works&sortby=pubdate
+09:19:18 [INFO]   Klik 'Show more' #1
+09:19:22 [INFO]   Klik 'Show more' #2
+09:19:30 [INFO]   Total klik show more: 2
+09:19:30 [INFO]   Link paper ditemukan: 101
+09:19:31 [INFO]   → 101 paper_id ditemukan
+09:19:31 [INFO]   Delay 13.7s...
+09:19:45 [INFO] [117/259] Iman Subekti | ID: SgvD7cgAAAAJ
+09:19:45 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=SgvD7cgAAAAJ&view_op=list_works&sortby=pubdate
+09:19:50 [INFO]   Klik 'Show more' #1
+09:19:58 [INFO]   Total klik show more: 1
+09:19:58 [INFO]   Link paper ditemukan: 23
+09:19:58 [INFO]   → 23 paper_id ditemukan
+09:19:58 [INFO]   Delay 8.9s...
+09:20:07 [INFO] [118/259] Imme Kris Wicaksono | ID: UNxIf48AAAAJ
+09:20:07 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=UNxIf48AAAAJ&view_op=list_works&sortby=pubdate
+09:20:15 [INFO]   Total klik show more: 0
+09:20:15 [INFO]   Link paper ditemukan: 5
+09:20:15 [INFO]   → 5 paper_id ditemukan
+09:20:15 [INFO]   Delay 14.2s...
+09:20:29 [INFO] [119/259] Indriati Njoto Bisono | ID: LLeGoDQAAAAJ
+09:20:29 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=LLeGoDQAAAAJ&view_op=list_works&sortby=pubdate
+09:20:34 [INFO]   Klik 'Show more' #1
+09:20:43 [INFO]   Total klik show more: 1
+09:20:43 [INFO]   Link paper ditemukan: 31
+09:20:43 [INFO]   → 31 paper_id ditemukan
+09:20:43 [INFO]   Delay 13.4s...
+09:20:57 [INFO] [120/259] Ing. Indar Sugiarto | ID: nQr4VywAAAAJ
+09:20:57 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=nQr4VywAAAAJ&view_op=list_works&sortby=pubdate
+09:21:04 [INFO]   Klik 'Show more' #1
+09:21:13 [INFO]   Total klik show more: 1
+09:21:13 [INFO]   Link paper ditemukan: 99
+09:21:13 [INFO]   → 99 paper_id ditemukan
+09:21:13 [INFO]   Delay 12.8s...
+09:21:26 [INFO] [121/259] INRI INGGRIT INDRAYANI | ID: 1yQCqi4AAAAJ
+09:21:26 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=1yQCqi4AAAAJ&view_op=list_works&sortby=pubdate
+09:21:29 [INFO]   Klik 'Show more' #1
+09:21:38 [INFO]   Total klik show more: 1
+09:21:38 [INFO]   Link paper ditemukan: 66
+09:21:38 [INFO]   → 66 paper_id ditemukan
+09:21:38 [INFO]   Delay 13.7s...
+09:21:52 [INFO] [122/259] Ivan Bagus Kurniawan | ID: CZnj2YcAAAAJ
+09:21:52 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=CZnj2YcAAAAJ&view_op=list_works&sortby=pubdate
+09:21:57 [INFO]   Klik 'Show more' #1
+09:22:05 [INFO]   Total klik show more: 1
+09:22:05 [INFO]   Link paper ditemukan: 85
+09:22:05 [INFO]   → 85 paper_id ditemukan
+09:22:05 [INFO]   Delay 11.5s...
+09:22:17 [INFO] [123/259] Ivan Christian Hernando | ID: Jr565KIAAAAJ
+09:22:17 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=Jr565KIAAAAJ&view_op=list_works&sortby=pubdate
+09:22:27 [INFO]   Total klik show more: 0
+09:22:27 [INFO]   Link paper ditemukan: 20
+09:22:27 [INFO]   → 20 paper_id ditemukan
+09:22:27 [INFO]   Delay 13.5s...
+09:22:40 [INFO] [124/259] Ivan Setiawan Djuarsa | ID: d5clyaQAAAAJ
+09:22:40 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=d5clyaQAAAAJ&view_op=list_works&sortby=pubdate
+09:22:53 [INFO]   Total klik show more: 0
+09:22:53 [INFO]   Link paper ditemukan: 2
+09:22:53 [INFO]   → 2 paper_id ditemukan
+09:22:53 [INFO]   Delay 9.1s...
+09:23:02 [INFO] [125/259] IVONNE M HARSONO | ID: UNajjYkAAAAJ
+09:23:02 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=UNajjYkAAAAJ&view_op=list_works&sortby=pubdate
+09:23:12 [INFO]   Total klik show more: 0
+09:23:12 [INFO]   Link paper ditemukan: 9
+09:23:12 [INFO]   → 9 paper_id ditemukan
+09:23:12 [INFO]   Delay 10.9s...
+09:23:23 [INFO] [126/259] Iwan Halim Sahputra | ID: UzB9-pgAAAAJ
+09:23:23 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=UzB9-pgAAAAJ&view_op=list_works&sortby=pubdate
+09:23:27 [INFO]   Klik 'Show more' #1
+09:23:36 [INFO]   Total klik show more: 1
+09:23:36 [INFO]   Link paper ditemukan: 55
+09:23:37 [INFO]   → 55 paper_id ditemukan
+09:23:37 [INFO]   Delay 13.0s...
+09:23:50 [INFO] [127/259] Iwan Handoyo Putro | ID: D6-QWk0AAAAJ
+09:23:50 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=D6-QWk0AAAAJ&view_op=list_works&sortby=pubdate
+09:23:55 [INFO]   Klik 'Show more' #1
+09:24:04 [INFO]   Total klik show more: 1
+09:24:04 [INFO]   Link paper ditemukan: 43
+09:24:04 [INFO]   → 43 paper_id ditemukan
+09:24:04 [INFO]   Delay 11.9s...
+09:24:16 [INFO] [128/259] Jandy Edipson Luik | ID: Z2nTDq8AAAAJ
+09:24:16 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=Z2nTDq8AAAAJ&view_op=list_works&sortby=pubdate
+09:24:20 [INFO]   Klik 'Show more' #1
+09:24:28 [INFO]   Total klik show more: 1
+09:24:28 [INFO]   Link paper ditemukan: 57
+09:24:29 [INFO]   → 57 paper_id ditemukan
+09:24:29 [INFO]   Delay 12.3s...
+09:24:41 [INFO] [129/259] Jani Rahardjo | ID: FAPOP8oAAAAJ
+09:24:41 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=FAPOP8oAAAAJ&view_op=list_works&sortby=pubdate
+09:24:45 [INFO]   Klik 'Show more' #1
+09:24:49 [INFO]   Klik 'Show more' #2
+09:24:56 [INFO]   Total klik show more: 2
+09:24:56 [INFO]   Link paper ditemukan: 175
+09:24:58 [INFO]   → 175 paper_id ditemukan
+09:24:58 [INFO]   Delay 14.2s...
+09:25:12 [INFO] [130/259] Jenny Mochtar | ID: nnER9EYAAAAJ
+09:25:12 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=nnER9EYAAAAJ&view_op=list_works&sortby=pubdate
+09:25:15 [INFO]   Klik 'Show more' #1
+09:25:24 [INFO]   Total klik show more: 1
+09:25:24 [INFO]   Link paper ditemukan: 57
+09:25:24 [INFO]   → 57 paper_id ditemukan
+09:25:24 [INFO]   Delay 11.9s...
+09:25:36 [INFO] [131/259] Jimmy Chandra | ID: acwyioMAAAAJ
+09:25:36 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=acwyioMAAAAJ&view_op=list_works&sortby=pubdate
+09:25:40 [INFO]   Klik 'Show more' #1
+09:25:48 [INFO]   Total klik show more: 1
+09:25:48 [INFO]   Link paper ditemukan: 35
+09:25:48 [INFO]   → 35 paper_id ditemukan
+09:25:48 [INFO]   Delay 14.4s...
+09:26:03 [INFO] [132/259] Joko Purnomo | ID: fZkiLdAAAAAJ
+09:26:03 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=fZkiLdAAAAAJ&view_op=list_works&sortby=pubdate
+09:26:10 [INFO]   Klik 'Show more' #1
+09:26:18 [INFO]   Total klik show more: 1
+09:26:18 [INFO]   Link paper ditemukan: 27
+09:26:18 [INFO]   → 27 paper_id ditemukan
+09:26:18 [INFO]   Delay 9.7s...
+09:26:28 [INFO] [133/259] Joni Dewanto | ID: P2ONHaQAAAAJ
+09:26:28 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=P2ONHaQAAAAJ&view_op=list_works&sortby=pubdate
+09:26:33 [INFO]   Klik 'Show more' #1
+09:26:41 [INFO]   Total klik show more: 1
+09:26:41 [INFO]   Link paper ditemukan: 40
+09:26:41 [INFO]   → 40 paper_id ditemukan
+09:26:41 [INFO]   Delay 10.2s...
+09:26:52 [INFO] [134/259] Josua Tarigan | ID: -KoeN4wAAAAJ
+09:26:52 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=-KoeN4wAAAAJ&view_op=list_works&sortby=pubdate
+09:26:58 [INFO]   Klik 'Show more' #1
+09:27:06 [INFO]   Total klik show more: 1
+09:27:06 [INFO]   Link paper ditemukan: 84
+09:27:06 [INFO]   → 84 paper_id ditemukan
+09:27:06 [INFO]   Delay 12.9s...
+09:27:19 [INFO] [135/259] Joyce Marcella Laurens | ID: NMmVJDcAAAAJ
+09:27:19 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=NMmVJDcAAAAJ&view_op=list_works&sortby=pubdate
+09:27:24 [INFO]   Klik 'Show more' #1
+09:27:32 [INFO]   Total klik show more: 1
+09:27:32 [INFO]   Link paper ditemukan: 28
+09:27:32 [INFO]   → 28 paper_id ditemukan
+09:27:32 [INFO]   Delay 9.8s...
+09:27:42 [INFO] [136/259] Julia Eka Rini | ID: sSDNI5MAAAAJ
+09:27:42 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=sSDNI5MAAAAJ&view_op=list_works&sortby=pubdate
+09:27:47 [INFO]   Klik 'Show more' #1
+09:27:55 [INFO]   Total klik show more: 1
+09:27:56 [INFO]   Link paper ditemukan: 22
+09:27:56 [INFO]   → 22 paper_id ditemukan
+09:27:56 [INFO]   Delay 13.4s...
+09:28:09 [INFO] [137/259] Juliana Anggono | ID: PQF8OD4AAAAJ
+09:28:09 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=PQF8OD4AAAAJ&view_op=list_works&sortby=pubdate
+09:28:15 [INFO]   Klik 'Show more' #1
+09:28:23 [INFO]   Total klik show more: 1
+09:28:23 [INFO]   Link paper ditemukan: 85
+09:28:24 [INFO]   → 85 paper_id ditemukan
+09:28:24 [INFO]   Delay 14.1s...
+09:28:38 [INFO] [138/259] Juliana Caesaria Tandung | ID: xlsviykAAAAJ
+09:28:38 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=xlsviykAAAAJ&view_op=list_works&sortby=pubdate
+09:28:46 [INFO]   Total klik show more: 0
+09:28:46 [INFO]   Link paper ditemukan: 3
+09:28:46 [INFO]   → 3 paper_id ditemukan
+09:28:46 [INFO]   Delay 11.2s...
+09:28:58 [INFO] [139/259] Juniarti | ID: -30OXPwAAAAJ
+09:28:58 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=-30OXPwAAAAJ&view_op=list_works&sortby=pubdate
+09:29:04 [INFO]   Klik 'Show more' #1
+09:29:12 [INFO]   Total klik show more: 1
+09:29:12 [INFO]   Link paper ditemukan: 74
+09:29:12 [INFO]   → 74 paper_id ditemukan
+09:29:12 [INFO]   Delay 10.7s...
+09:29:23 [INFO] [140/259] Justinus Andjarwirawan | ID: WBIAGksAAAAJ
+09:29:23 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=WBIAGksAAAAJ&view_op=list_works&sortby=pubdate
+09:29:29 [INFO]   Klik 'Show more' #1
+09:29:33 [INFO]   Klik 'Show more' #2
+09:29:42 [INFO]   Total klik show more: 2
+09:29:42 [INFO]   Link paper ditemukan: 139
+09:29:43 [INFO]   → 139 paper_id ditemukan
+09:29:43 [INFO]   Delay 12.0s...
+09:29:55 [INFO] [141/259] Kardi Teknomo | ID: lxaxSq8AAAAJ
+09:29:55 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=lxaxSq8AAAAJ&view_op=list_works&sortby=pubdate
+09:30:03 [INFO]   Klik 'Show more' #1
+09:30:07 [INFO]   Klik 'Show more' #2
+09:30:14 [INFO]   Total klik show more: 2
+09:30:14 [INFO]   Link paper ditemukan: 146
+09:30:15 [INFO]   → 146 paper_id ditemukan
+09:30:15 [INFO]   Delay 10.7s...
+09:30:25 [INFO] [142/259] Karina Agustin | ID: d31d0R4AAAAJ
+09:30:25 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=d31d0R4AAAAJ&view_op=list_works&sortby=pubdate
+09:30:28 [INFO]   Klik 'Show more' #1
+09:30:37 [INFO]   Total klik show more: 1
+09:30:37 [INFO]   Link paper ditemukan: 28
+09:30:37 [INFO]   → 28 paper_id ditemukan
+09:30:37 [INFO]   Delay 9.3s...
+09:30:47 [INFO] [143/259] KRISWANTO WIDIAWAN | ID: kd4vOZMAAAAJ
+09:30:47 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=kd4vOZMAAAAJ&view_op=list_works&sortby=pubdate
+09:30:53 [INFO]   Klik 'Show more' #1
+09:31:02 [INFO]   Total klik show more: 1
+09:31:02 [INFO]   Link paper ditemukan: 60
+09:31:03 [INFO]   → 60 paper_id ditemukan
+09:31:03 [INFO]   Delay 12.5s...
+09:31:15 [INFO] [144/259] LADY JOANNE TJAHYANA | ID: WQjY83oAAAAJ
+09:31:15 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=WQjY83oAAAAJ&view_op=list_works&sortby=pubdate
+09:31:20 [INFO]   Klik 'Show more' #1
+09:31:28 [INFO]   Total klik show more: 1
+09:31:28 [INFO]   Link paper ditemukan: 66
+09:31:28 [INFO]   → 66 paper_id ditemukan
+09:31:28 [INFO]   Delay 9.3s...
+09:31:37 [INFO] [145/259] Laksmi Kusuma Wardani | ID: X9HFzXYAAAAJ
+09:31:37 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=X9HFzXYAAAAJ&view_op=list_works&sortby=pubdate
+09:31:41 [INFO]   Klik 'Show more' #1
+09:31:50 [INFO]   Total klik show more: 1
+09:31:50 [INFO]   Link paper ditemukan: 80
+09:31:50 [INFO]   → 80 paper_id ditemukan
+09:31:50 [INFO]   Delay 10.5s...
+09:32:01 [INFO] [146/259] Leenawaty Limantara | ID: 9pzw1gcAAAAJ
+09:32:01 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=9pzw1gcAAAAJ&view_op=list_works&sortby=pubdate
+09:32:08 [INFO]   Klik 'Show more' #1
+09:32:11 [INFO]   Klik 'Show more' #2
+09:32:19 [INFO]   Total klik show more: 2
+09:32:19 [INFO]   Link paper ditemukan: 196
+09:32:21 [INFO]   → 196 paper_id ditemukan
+09:32:21 [INFO]   Delay 14.7s...
+09:32:35 [INFO] [147/259] Leo Willyanto Santoso | ID: D_IVIJMAAAAJ
+09:32:35 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=D_IVIJMAAAAJ&view_op=list_works&sortby=pubdate
+09:32:40 [INFO]   Klik 'Show more' #1
+09:32:44 [INFO]   Klik 'Show more' #2
+09:32:51 [INFO]   Total klik show more: 2
+09:32:51 [INFO]   Link paper ditemukan: 181
+09:32:53 [INFO]   → 181 paper_id ditemukan
+09:32:53 [INFO]   Delay 10.6s...
+09:33:03 [INFO] [148/259] Liauw Toong Tjiek | ID: 7Qrh3IkAAAAJ
+09:33:03 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=7Qrh3IkAAAAJ&view_op=list_works&sortby=pubdate
+09:33:08 [INFO]   Klik 'Show more' #1
+09:33:16 [INFO]   Total klik show more: 1
+09:33:16 [INFO]   Link paper ditemukan: 29
+09:33:16 [INFO]   → 29 paper_id ditemukan
+09:33:16 [INFO]   Delay 8.7s...
+09:33:25 [INFO] [149/259] Liem Pei Fun | ID: iMzzdyIAAAAJ
+09:33:25 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=iMzzdyIAAAAJ&view_op=list_works&sortby=pubdate
+09:33:35 [INFO]   Total klik show more: 0
+09:33:35 [INFO]   Link paper ditemukan: 9
+09:33:35 [INFO]   → 9 paper_id ditemukan
+09:33:35 [INFO]   Delay 13.2s...
+09:33:48 [INFO] [150/259] Liem Satya Limanta | ID: ZnvliG0AAAAJ
+09:33:48 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=ZnvliG0AAAAJ&view_op=list_works&sortby=pubdate
+09:33:54 [INFO]   Klik 'Show more' #1
+09:34:03 [INFO]   Total klik show more: 1
+09:34:03 [INFO]   Link paper ditemukan: 48
+09:34:03 [INFO]   → 48 paper_id ditemukan
+09:34:03 [INFO]   Delay 9.5s...
+09:34:12 [INFO] [151/259] Lili Soetjipto | ID: ApogzUUAAAAJ
+09:34:12 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=ApogzUUAAAAJ&view_op=list_works&sortby=pubdate
+09:34:23 [INFO]   Total klik show more: 0
+09:34:23 [INFO]   Link paper ditemukan: 1
+09:34:23 [INFO]   → 1 paper_id ditemukan
+09:34:23 [INFO]   Delay 13.8s...
+09:34:37 [INFO] [152/259] Lilianny Sigit Arifin | ID: cxtPPV4AAAAJ
+09:34:37 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=cxtPPV4AAAAJ&view_op=list_works&sortby=pubdate
+09:34:41 [INFO]   Klik 'Show more' #1
+09:34:49 [INFO]   Total klik show more: 1
+09:34:50 [INFO]   Link paper ditemukan: 77
+09:34:50 [INFO]   → 77 paper_id ditemukan
+09:34:50 [INFO]   Delay 13.5s...
+09:35:04 [INFO] [153/259] Lilik Suciwati | ID: X9zZ4KEAAAAJ
+09:35:04 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=X9zZ4KEAAAAJ&view_op=list_works&sortby=pubdate
+09:35:13 [INFO]   Total klik show more: 0
+09:35:13 [INFO]   Link paper ditemukan: 4
+09:35:13 [INFO]   → 4 paper_id ditemukan
+09:35:13 [INFO]   Delay 10.3s...
+09:35:23 [INFO] [154/259] LILY EKA SARI | ID: mW_kMUAAAAAJ
+09:35:23 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=mW_kMUAAAAAJ&view_op=list_works&sortby=pubdate
+09:35:35 [INFO]   Total klik show more: 0
+09:35:35 [INFO]   Link paper ditemukan: 11
+09:35:35 [INFO]   → 11 paper_id ditemukan
+09:35:35 [INFO]   Delay 11.5s...
+09:35:46 [INFO] [155/259] Lily Puspa Dewi | ID: fCacnq4AAAAJ
+09:35:46 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=fCacnq4AAAAJ&view_op=list_works&sortby=pubdate
+09:35:52 [INFO]   Klik 'Show more' #1
+09:35:54 [INFO]   Klik 'Show more' #2
+09:36:02 [INFO]   Total klik show more: 2
+09:36:02 [INFO]   Link paper ditemukan: 149
+09:36:03 [INFO]   → 149 paper_id ditemukan
+09:36:03 [INFO]   Delay 8.3s...
+09:36:11 [INFO] [156/259] Lintu Tulistyantoro | ID: 379BLAUAAAAJ
+09:36:11 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=379BLAUAAAAJ&view_op=list_works&sortby=pubdate
+09:36:16 [INFO]   Klik 'Show more' #1
+09:36:25 [INFO]   Total klik show more: 1
+09:36:25 [INFO]   Link paper ditemukan: 58
+09:36:25 [INFO]   → 58 paper_id ditemukan
+09:36:25 [INFO]   Delay 13.1s...
+09:36:39 [INFO] [157/259] Listia Natadjaja | ID: t6a9ulQAAAAJ
+09:36:39 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=t6a9ulQAAAAJ&view_op=list_works&sortby=pubdate
+09:36:43 [INFO]   Klik 'Show more' #1
+09:36:46 [INFO]   Klik 'Show more' #2
+09:36:55 [INFO]   Total klik show more: 2
+09:36:55 [INFO]   Link paper ditemukan: 107
+09:36:56 [INFO]   → 107 paper_id ditemukan
+09:36:56 [INFO]   Delay 14.1s...
+09:37:10 [INFO] [158/259] Lucia Pudyastuti Retnaningtyas | ID: Gs6FPb4AAAAJ
+09:37:10 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=Gs6FPb4AAAAJ&view_op=list_works&sortby=pubdate
+09:37:22 [INFO]   Total klik show more: 0
+09:37:22 [INFO]   Link paper ditemukan: 19
+09:37:22 [INFO]   → 19 paper_id ditemukan
+09:37:22 [INFO]   Delay 11.6s...
+09:37:34 [INFO] [159/259] Luciana Kristanto | ID: A6ye4GMAAAAJ
+09:37:34 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=A6ye4GMAAAAJ&view_op=list_works&sortby=pubdate
+09:37:38 [INFO]   Klik 'Show more' #1
+09:37:46 [INFO]   Total klik show more: 1
+09:37:46 [INFO]   Link paper ditemukan: 49
+09:37:47 [INFO]   → 49 paper_id ditemukan
+09:37:47 [INFO]   Delay 8.1s...
+09:37:55 [INFO] [160/259] Luri Renaningtyas | ID: S5ONZX0AAAAJ
+09:37:55 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=S5ONZX0AAAAJ&view_op=list_works&sortby=pubdate
+09:38:00 [INFO]   Klik 'Show more' #1
+09:38:08 [INFO]   Total klik show more: 1
+09:38:08 [INFO]   Link paper ditemukan: 83
+09:38:08 [INFO]   → 83 paper_id ditemukan
+09:38:08 [INFO]   Delay 14.8s...
+09:38:23 [INFO] [161/259] Magdalena Pranata Santoso | ID: mge9TJgAAAAJ
+09:38:23 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=mge9TJgAAAAJ&view_op=list_works&sortby=pubdate
+09:38:29 [INFO]   Klik 'Show more' #1
+09:38:38 [INFO]   Total klik show more: 1
+09:38:38 [INFO]   Link paper ditemukan: 43
+09:38:38 [INFO]   → 43 paper_id ditemukan
+09:38:39 [INFO]   Delay 11.6s...
+09:38:50 [INFO] [162/259] MARCUS REMIASA | ID: jAuw4rcAAAAJ
+09:38:50 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=jAuw4rcAAAAJ&view_op=list_works&sortby=pubdate
+09:38:53 [INFO]   Klik 'Show more' #1
+09:39:02 [INFO]   Total klik show more: 1
+09:39:02 [INFO]   Link paper ditemukan: 38
+09:39:02 [INFO]   → 38 paper_id ditemukan
+09:39:02 [INFO]   Delay 14.7s...
+09:39:17 [INFO] [163/259] Maria Nala Damayanti | ID: 5S54s3oAAAAJ
+09:39:17 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=5S54s3oAAAAJ&view_op=list_works&sortby=pubdate
+09:39:22 [INFO]   Klik 'Show more' #1
+09:39:30 [INFO]   Total klik show more: 1
+09:39:30 [INFO]   Link paper ditemukan: 69
+09:39:30 [INFO]   → 69 paper_id ditemukan
+09:39:30 [INFO]   Delay 13.7s...
+09:39:44 [INFO] [164/259] Maria Praptiningsih | ID: XVYlsuUAAAAJ
+09:39:44 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=XVYlsuUAAAAJ&view_op=list_works&sortby=pubdate
+09:39:47 [INFO]   Klik 'Show more' #1
+09:39:56 [INFO]   Total klik show more: 1
+09:39:56 [INFO]   Link paper ditemukan: 27
+09:39:56 [INFO]   → 27 paper_id ditemukan
+09:39:56 [INFO]   Delay 13.6s...
+09:40:10 [INFO] [165/259] Mariana Ing Malelak | ID: teIqQJYAAAAJ
+09:40:10 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=teIqQJYAAAAJ&view_op=list_works&sortby=pubdate
+09:40:15 [INFO]   Klik 'Show more' #1
+09:40:23 [INFO]   Total klik show more: 1
+09:40:23 [INFO]   Link paper ditemukan: 70
+09:40:23 [INFO]   → 70 paper_id ditemukan
+09:40:23 [INFO]   Delay 13.7s...
+09:40:37 [INFO] [166/259] Mariana Wibowo | ID: yqHS8foAAAAJ
+09:40:37 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=yqHS8foAAAAJ&view_op=list_works&sortby=pubdate
+09:40:42 [INFO]   Klik 'Show more' #1
+09:40:50 [INFO]   Total klik show more: 1
+09:40:50 [INFO]   Link paper ditemukan: 84
+09:40:50 [INFO]   → 84 paper_id ditemukan
+09:40:50 [INFO]   Delay 14.7s...
+09:41:05 [INFO] [167/259] Mega Ekklesia Putrihadi | ID: _H89hc8AAAAJ
+09:41:05 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=_H89hc8AAAAJ&view_op=list_works&sortby=pubdate
+09:41:16 [INFO]   Total klik show more: 0
+09:41:16 [INFO]   Link paper ditemukan: 1
+09:41:16 [INFO]   → 1 paper_id ditemukan
+09:41:16 [INFO]   Delay 8.5s...
+09:41:24 [INFO] [168/259] MEILINDA | ID: 1HIX0BsAAAAJ
+09:41:24 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=1HIX0BsAAAAJ&view_op=list_works&sortby=pubdate
+09:41:28 [INFO]   Klik 'Show more' #1
+09:41:37 [INFO]   Total klik show more: 1
+09:41:37 [INFO]   Link paper ditemukan: 34
+09:41:37 [INFO]   → 34 paper_id ditemukan
+09:41:37 [INFO]   Delay 13.2s...
+09:41:51 [INFO] [169/259] Mendy H. Malkisedek | ID: w_oMCNkAAAAJ
+09:41:51 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=w_oMCNkAAAAJ&view_op=list_works&sortby=pubdate
+09:41:57 [INFO]   Klik 'Show more' #1
+09:42:06 [INFO]   Total klik show more: 1
+09:42:06 [INFO]   Link paper ditemukan: 36
+09:42:06 [INFO]   → 36 paper_id ditemukan
+09:42:06 [INFO]   Delay 9.2s...
+09:42:15 [INFO] [170/259] MONIKA KRISTANTI | ID: 2HdYEogAAAAJ
+09:42:15 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=2HdYEogAAAAJ&view_op=list_works&sortby=pubdate
+09:42:19 [INFO]   Klik 'Show more' #1
+09:42:28 [INFO]   Total klik show more: 1
+09:42:28 [INFO]   Link paper ditemukan: 67
+09:42:28 [INFO]   → 67 paper_id ditemukan
+09:42:28 [INFO]   Delay 14.8s...
+09:42:43 [INFO] [171/259] Nanik Linawati | ID: wDx5HhcAAAAJ
+09:42:43 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=wDx5HhcAAAAJ&view_op=list_works&sortby=pubdate
+09:42:46 [INFO]   Klik 'Show more' #1
+09:42:55 [INFO]   Total klik show more: 1
+09:42:55 [INFO]   Link paper ditemukan: 92
+09:42:56 [INFO]   → 92 paper_id ditemukan
+09:42:56 [INFO]   Delay 9.6s...
+09:43:05 [INFO] [172/259] Ninuk Jonoadji | ID: N_jqJcwAAAAJ
+09:43:05 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=N_jqJcwAAAAJ&view_op=list_works&sortby=pubdate
+09:43:11 [INFO]   Klik 'Show more' #1
+09:43:19 [INFO]   Total klik show more: 1
+09:43:19 [INFO]   Link paper ditemukan: 42
+09:43:20 [INFO]   → 42 paper_id ditemukan
+09:43:20 [INFO]   Delay 12.1s...
+09:43:32 [INFO] [173/259] Njo Anastasia | ID: Kf2J1igAAAAJ
+09:43:32 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=Kf2J1igAAAAJ&view_op=list_works&sortby=pubdate
+09:43:37 [INFO]   Klik 'Show more' #1
+09:43:40 [INFO]   Klik 'Show more' #2
+09:43:48 [INFO]   Total klik show more: 2
+09:43:48 [INFO]   Link paper ditemukan: 127
+09:43:49 [INFO]   → 127 paper_id ditemukan
+09:43:49 [INFO]   Delay 9.1s...
+09:43:58 [INFO] [174/259] Nony Kezia Marchyta | ID: pdz411sAAAAJ
+09:43:58 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=pdz411sAAAAJ&view_op=list_works&sortby=pubdate
+09:44:06 [INFO]   Klik 'Show more' #1
+09:44:15 [INFO]   Total klik show more: 1
+09:44:15 [INFO]   Link paper ditemukan: 40
+09:44:15 [INFO]   → 40 paper_id ditemukan
+09:44:15 [INFO]   Delay 13.1s...
+09:44:28 [INFO] [175/259] Obed Bima Wicandra | ID: RLZBnDkAAAAJ
+09:44:28 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=RLZBnDkAAAAJ&view_op=list_works&sortby=pubdate
+09:44:32 [INFO]   Klik 'Show more' #1
+09:44:41 [INFO]   Total klik show more: 1
+09:44:41 [INFO]   Link paper ditemukan: 59
+09:44:42 [INFO]   → 59 paper_id ditemukan
+09:44:42 [INFO]   Delay 10.2s...
+09:44:52 [INFO] [176/259] Ong Lu Ki | ID: MyJizXQAAAAJ
+09:44:52 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=MyJizXQAAAAJ&view_op=list_works&sortby=pubdate
+09:44:58 [INFO]   Klik 'Show more' #1
+09:45:05 [INFO]   Total klik show more: 1
+09:45:05 [INFO]   Link paper ditemukan: 36
+09:45:05 [INFO]   → 36 paper_id ditemukan
+09:45:05 [INFO]   Delay 9.4s...
+09:45:15 [INFO] [177/259] OVILIANI YENTY YULIANA | ID: xqM8eqMAAAAJ
+09:45:15 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=xqM8eqMAAAAJ&view_op=list_works&sortby=pubdate
+09:45:20 [INFO]   Klik 'Show more' #1
+09:45:28 [INFO]   Total klik show more: 1
+09:45:28 [INFO]   Link paper ditemukan: 69
+09:45:28 [INFO]   → 69 paper_id ditemukan
+09:45:28 [INFO]   Delay 10.6s...
+09:45:39 [INFO] [178/259] Pamuda Pudjisuryadi | ID: QiMYEOoAAAAJ
+09:45:39 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=QiMYEOoAAAAJ&view_op=list_works&sortby=pubdate
+09:45:43 [INFO]   Klik 'Show more' #1
+09:45:52 [INFO]   Total klik show more: 1
+09:45:52 [INFO]   Link paper ditemukan: 70
+09:45:53 [INFO]   → 70 paper_id ditemukan
+09:45:53 [INFO]   Delay 10.8s...
+09:46:04 [INFO] [179/259] Paravita Sri Wulandari | ID: kC4gw94AAAAJ
+09:46:04 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=kC4gw94AAAAJ&view_op=list_works&sortby=pubdate
+09:46:08 [INFO]   Klik 'Show more' #1
+09:46:16 [INFO]   Total klik show more: 1
+09:46:16 [INFO]   Link paper ditemukan: 68
+09:46:17 [INFO]   → 68 paper_id ditemukan
+09:46:17 [INFO]   Delay 10.6s...
+09:46:27 [INFO] [180/259] Petrus Santoso | ID: lQGtRLMAAAAJ
+09:46:27 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=lQGtRLMAAAAJ&view_op=list_works&sortby=pubdate
+09:46:31 [INFO]   Klik 'Show more' #1
+09:46:38 [INFO]   Total klik show more: 1
+09:46:38 [INFO]   Link paper ditemukan: 74
+09:46:39 [INFO]   → 74 paper_id ditemukan
+09:46:39 [INFO]   Delay 14.7s...
+09:46:54 [INFO] [181/259] Poppy Firtatwentyna Nilasari | ID: avxvnWoAAAAJ
+09:46:54 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=avxvnWoAAAAJ&view_op=list_works&sortby=pubdate
+09:47:01 [INFO]   Klik 'Show more' #1
+09:47:09 [INFO]   Total klik show more: 1
+09:47:09 [INFO]   Link paper ditemukan: 71
+09:47:09 [INFO]   → 71 paper_id ditemukan
+09:47:09 [INFO]   Delay 11.0s...
+09:47:20 [INFO] [182/259] Purnama Esa Dora Tedjokoesoemo | ID: pK6l2pUAAAAJ
+09:47:20 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=pK6l2pUAAAAJ&view_op=list_works&sortby=pubdate
+09:47:26 [INFO]   Klik 'Show more' #1
+09:47:33 [INFO]   Total klik show more: 1
+09:47:33 [INFO]   Link paper ditemukan: 48
+09:47:34 [INFO]   → 48 paper_id ditemukan
+09:47:34 [INFO]   Delay 13.1s...
+09:47:47 [INFO] [183/259] Pwee Leng | ID: Z1VTPisAAAAJ
+09:47:47 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=Z1VTPisAAAAJ&view_op=list_works&sortby=pubdate
+09:47:57 [INFO]   Total klik show more: 0
+09:47:57 [INFO]   Link paper ditemukan: 19
+09:47:57 [INFO]   → 19 paper_id ditemukan
+09:47:57 [INFO]   Delay 12.7s...
+09:48:10 [INFO] [184/259] R. Arja Sadjiarto | ID: DSyv7M0AAAAJ
+09:48:10 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=DSyv7M0AAAAJ&view_op=list_works&sortby=pubdate
+09:48:15 [INFO]   Klik 'Show more' #1
+09:48:24 [INFO]   Total klik show more: 1
+09:48:24 [INFO]   Link paper ditemukan: 45
+09:48:24 [INFO]   → 45 paper_id ditemukan
+09:48:24 [INFO]   Delay 11.9s...
+09:48:36 [INFO] [185/259] Ratih Indriyani | ID: dEWazPIAAAAJ
+09:48:36 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=dEWazPIAAAAJ&view_op=list_works&sortby=pubdate
+09:48:41 [INFO]   Klik 'Show more' #1
+09:48:44 [INFO]   Klik 'Show more' #2
+09:48:52 [INFO]   Total klik show more: 2
+09:48:52 [INFO]   Link paper ditemukan: 114
+09:48:53 [INFO]   → 114 paper_id ditemukan
+09:48:53 [INFO]   Delay 9.3s...
+09:49:02 [INFO] [186/259] Rebecca Milka Natalia B | ID: Ft8bcXsAAAAJ
+09:49:02 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=Ft8bcXsAAAAJ&view_op=list_works&sortby=pubdate
+09:49:05 [INFO]   Klik 'Show more' #1
+09:49:13 [INFO]   Total klik show more: 1
+09:49:13 [INFO]   Link paper ditemukan: 24
+09:49:14 [INFO]   → 24 paper_id ditemukan
+09:49:14 [INFO]   Delay 13.2s...
+09:49:27 [INFO] [187/259] Regina Jokom | ID: QVDB_WgAAAAJ
+09:49:27 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=QVDB_WgAAAAJ&view_op=list_works&sortby=pubdate
+09:49:31 [INFO]   Klik 'Show more' #1
+09:49:39 [INFO]   Total klik show more: 1
+09:49:39 [INFO]   Link paper ditemukan: 59
+09:49:40 [INFO]   → 59 paper_id ditemukan
+09:49:40 [INFO]   Delay 10.2s...
+09:49:50 [INFO] [188/259] Renny Indrawati | ID: 3A2UnqIAAAAJ
+09:49:50 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=3A2UnqIAAAAJ&view_op=list_works&sortby=pubdate
+09:49:56 [INFO]   Klik 'Show more' #1
+09:50:03 [INFO]   Total klik show more: 1
+09:50:03 [INFO]   Link paper ditemukan: 62
+09:50:04 [INFO]   → 62 paper_id ditemukan
+09:50:04 [INFO]   Delay 12.3s...
+09:50:16 [INFO] [189/259] Resmana Lim | ID: uKjxL-4AAAAJ
+09:50:16 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=uKjxL-4AAAAJ&view_op=list_works&sortby=pubdate
+09:50:21 [INFO]   Klik 'Show more' #1
+09:50:25 [INFO]   Klik 'Show more' #2
+09:50:33 [INFO]   Total klik show more: 2
+09:50:33 [INFO]   Link paper ditemukan: 160
+09:50:34 [INFO]   → 160 paper_id ditemukan
+09:50:34 [INFO]   Delay 13.9s...
+09:50:48 [INFO] [190/259] Retnaningtyas Widuri | ID: Z3QS5I4AAAAJ
+09:50:48 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=Z3QS5I4AAAAJ&view_op=list_works&sortby=pubdate
+09:50:52 [INFO]   Klik 'Show more' #1
+09:51:00 [INFO]   Total klik show more: 1
+09:51:00 [INFO]   Link paper ditemukan: 57
+09:51:00 [INFO]   → 57 paper_id ditemukan
+09:51:00 [INFO]   Delay 8.3s...
+09:51:09 [INFO] [191/259] Ribut Basuki | ID: y1WL5H8AAAAJ
+09:51:09 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=y1WL5H8AAAAJ&view_op=list_works&sortby=pubdate
+09:51:14 [INFO]   Klik 'Show more' #1
+09:51:23 [INFO]   Total klik show more: 1
+09:51:23 [INFO]   Link paper ditemukan: 69
+09:51:23 [INFO]   → 69 paper_id ditemukan
+09:51:23 [INFO]   Delay 9.7s...
+09:51:33 [INFO] [192/259] Ricky | ID: _QNvIZIAAAAJ
+09:51:33 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=_QNvIZIAAAAJ&view_op=list_works&sortby=pubdate
+09:51:42 [INFO]   Total klik show more: 0
+09:51:42 [INFO]   Link paper ditemukan: 17
+09:51:42 [INFO]   → 17 paper_id ditemukan
+09:51:42 [INFO]   Delay 13.1s...
+09:51:55 [INFO] [193/259] Ridhotama Shanti Darsih Ottemoesoe | ID: PpEocSIAAAAJ
+09:51:55 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=PpEocSIAAAAJ&view_op=list_works&sortby=pubdate
+09:52:07 [INFO]   Total klik show more: 0
+09:52:07 [INFO]   Link paper ditemukan: 9
+09:52:07 [INFO]   → 9 paper_id ditemukan
+09:52:07 [INFO]   Delay 13.4s...
+09:52:20 [INFO] [194/259] Rika Febriani | ID: e0fpFhEAAAAJ
+09:52:20 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=e0fpFhEAAAAJ&view_op=list_works&sortby=pubdate
+09:52:24 [INFO]   Klik 'Show more' #1
+09:52:33 [INFO]   Total klik show more: 1
+09:52:33 [INFO]   Link paper ditemukan: 59
+09:52:33 [INFO]   → 59 paper_id ditemukan
+09:52:33 [INFO]   Delay 11.9s...
+09:52:45 [INFO] [195/259] Roche Alimin | ID: eWb4hs0AAAAJ
+09:52:45 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=eWb4hs0AAAAJ&view_op=list_works&sortby=pubdate
+09:52:49 [INFO]   Klik 'Show more' #1
+09:52:58 [INFO]   Total klik show more: 1
+09:52:58 [INFO]   Link paper ditemukan: 30
+09:52:58 [INFO]   → 30 paper_id ditemukan
+09:52:58 [INFO]   Delay 13.9s...
+09:53:12 [INFO] [196/259] Rolly Intan | ID: SxWNSSoAAAAJ
+09:53:12 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=SxWNSSoAAAAJ&view_op=list_works&sortby=pubdate
+09:53:18 [INFO]   Klik 'Show more' #1
+09:53:22 [INFO]   Klik 'Show more' #2
+09:53:30 [INFO]   Total klik show more: 2
+09:53:30 [INFO]   Link paper ditemukan: 145
+09:53:31 [INFO]   → 145 paper_id ditemukan
+09:53:31 [INFO]   Delay 8.5s...
+09:53:39 [INFO] [197/259] Romirio Torang Purba | ID: dx8BlEkAAAAJ
+09:53:39 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=dx8BlEkAAAAJ&view_op=list_works&sortby=pubdate
+09:53:48 [INFO]   Total klik show more: 0
+09:53:48 [INFO]   Link paper ditemukan: 13
+09:53:48 [INFO]   → 13 paper_id ditemukan
+09:53:48 [INFO]   Delay 14.2s...
+09:54:03 [INFO] [198/259] Ronald Hasudungan Irianto Sitindjak | ID: 3XDlZdAAAAAJ
+09:54:03 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=3XDlZdAAAAAJ&view_op=list_works&sortby=pubdate
+09:54:09 [INFO]   Klik 'Show more' #1
+09:54:17 [INFO]   Total klik show more: 1
+09:54:17 [INFO]   Link paper ditemukan: 57
+09:54:17 [INFO]   → 57 paper_id ditemukan
+09:54:17 [INFO]   Delay 12.6s...
+09:54:30 [INFO] [199/259] RR RETNO ARDIANTI | ID: ojtPGUoAAAAJ
+09:54:30 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=ojtPGUoAAAAJ&view_op=list_works&sortby=pubdate
+09:54:35 [INFO]   Klik 'Show more' #1
+09:54:43 [INFO]   Total klik show more: 1
+09:54:43 [INFO]   Link paper ditemukan: 54
+09:54:43 [INFO]   → 54 paper_id ditemukan
+09:54:43 [INFO]   Delay 9.9s...
+09:54:53 [INFO] [200/259] Ruben Adicahya | ID: 1ST3-ooAAAAJ
+09:54:53 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=1ST3-ooAAAAJ&view_op=list_works&sortby=pubdate
+09:55:03 [INFO]   Total klik show more: 0
+09:55:03 [INFO]   Link paper ditemukan: 2
+09:55:03 [INFO]   → 2 paper_id ditemukan
+09:55:03 [INFO]   Delay 11.7s...
+09:55:14 [INFO] [201/259] Rudy Adipranata | ID: Niw1SQ0AAAAJ
+09:55:14 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=Niw1SQ0AAAAJ&view_op=list_works&sortby=pubdate
+09:55:20 [INFO]   Klik 'Show more' #1
+09:55:23 [INFO]   Klik 'Show more' #2
+09:55:31 [INFO]   Total klik show more: 2
+09:55:31 [INFO]   Link paper ditemukan: 119
+09:55:32 [INFO]   → 119 paper_id ditemukan
+09:55:32 [INFO]   Delay 8.0s...
+09:55:40 [INFO] [202/259] Rudy Setiawan | ID: bIVvdEMAAAAJ
+09:55:40 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=bIVvdEMAAAAJ&view_op=list_works&sortby=pubdate
+09:55:44 [INFO]   Klik 'Show more' #1
+09:55:47 [INFO]   Klik 'Show more' #2
+09:55:50 [INFO]   Klik 'Show more' #3
+09:55:53 [INFO]   Klik 'Show more' #4
+09:55:55 [INFO]   Klik 'Show more' #5
+09:55:59 [INFO]   Klik 'Show more' #6
+09:56:07 [INFO]   Total klik show more: 6
+09:56:07 [INFO]   Link paper ditemukan: 519
+09:56:10 [INFO]   → 519 paper_id ditemukan
+09:56:10 [INFO]   Delay 9.5s...
+09:56:20 [INFO] [203/259] Rully Damayanti | ID: 8hhoPOcAAAAJ
+09:56:20 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=8hhoPOcAAAAJ&view_op=list_works&sortby=pubdate
+09:56:25 [INFO]   Klik 'Show more' #1
+09:56:29 [INFO]   Klik 'Show more' #2
+09:56:37 [INFO]   Total klik show more: 2
+09:56:37 [INFO]   Link paper ditemukan: 101
+09:56:37 [INFO]   → 101 paper_id ditemukan
+09:56:37 [INFO]   Delay 11.5s...
+09:56:49 [INFO] [204/259] Ruth Srininta Tarigan | ID: IBVUnYEAAAAJ
+09:56:49 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=IBVUnYEAAAAJ&view_op=list_works&sortby=pubdate
+09:56:57 [INFO]   Total klik show more: 0
+09:56:58 [INFO]   Link paper ditemukan: 10
+09:56:58 [INFO]   → 10 paper_id ditemukan
+09:56:58 [INFO]   Delay 11.9s...
+09:57:09 [INFO] [205/259] Ryan P. Sutanto | ID: sZ3VcpoAAAAJ
+09:57:09 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=sZ3VcpoAAAAJ&view_op=list_works&sortby=pubdate
+09:57:15 [INFO]   Klik 'Show more' #1
+09:57:22 [INFO]   Total klik show more: 1
+09:57:22 [INFO]   Link paper ditemukan: 74
+09:57:23 [INFO]   → 74 paper_id ditemukan
+09:57:23 [INFO]   Delay 12.6s...
+09:57:35 [INFO] [206/259] S. GATUT PRIYOWIDODO | ID: e3YPvWgAAAAJ
+09:57:35 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=e3YPvWgAAAAJ&view_op=list_works&sortby=pubdate
+09:57:41 [INFO]   Klik 'Show more' #1
+09:57:48 [INFO]   Total klik show more: 1
+09:57:48 [INFO]   Link paper ditemukan: 51
+09:57:49 [INFO]   → 51 paper_id ditemukan
+09:57:49 [INFO]   Delay 8.6s...
+09:57:57 [INFO] [207/259] Saarce Elsye Hatane | ID: kKnF37QAAAAJ
+09:57:57 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=kKnF37QAAAAJ&view_op=list_works&sortby=pubdate
+09:58:02 [INFO]   Klik 'Show more' #1
+09:58:05 [INFO]   Klik 'Show more' #2
+09:58:14 [INFO]   Total klik show more: 2
+09:58:14 [INFO]   Link paper ditemukan: 174
+09:58:15 [INFO]   → 174 paper_id ditemukan
+09:58:15 [INFO]   Delay 12.3s...
+09:58:27 [INFO] [208/259] Samuel Gunawan | ID: X7y8GO8AAAAJ
+09:58:27 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=X7y8GO8AAAAJ&view_op=list_works&sortby=pubdate
+09:58:33 [INFO]   Klik 'Show more' #1
+09:58:41 [INFO]   Total klik show more: 1
+09:58:41 [INFO]   Link paper ditemukan: 62
+09:58:42 [INFO]   → 62 paper_id ditemukan
+09:58:42 [INFO]   Delay 11.8s...
+09:58:54 [INFO] [209/259] Santhia Pramanthi | ID: BUmIoJ4AAAAJ
+09:58:54 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=BUmIoJ4AAAAJ&view_op=list_works&sortby=pubdate
+09:59:03 [INFO]   Total klik show more: 0
+09:59:03 [INFO]   Link paper ditemukan: 1
+09:59:03 [INFO]   → 1 paper_id ditemukan
+09:59:03 [INFO]   Delay 12.7s...
+09:59:15 [INFO] [210/259] Sautma Ronni Basana | ID: WP8hGIUAAAAJ
+09:59:15 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=WP8hGIUAAAAJ&view_op=list_works&sortby=pubdate
+09:59:20 [INFO]   Klik 'Show more' #1
+09:59:24 [INFO]   Klik 'Show more' #2
+09:59:32 [INFO]   Total klik show more: 2
+09:59:32 [INFO]   Link paper ditemukan: 102
+09:59:33 [INFO]   → 102 paper_id ditemukan
+09:59:33 [INFO]   Delay 9.4s...
+09:59:42 [INFO] [211/259] Septiana Feni Kurniastuti | ID: OZk3NGgAAAAJ
+09:59:42 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=OZk3NGgAAAAJ&view_op=list_works&sortby=pubdate
+09:59:51 [INFO]   Total klik show more: 0
+09:59:51 [INFO]   Link paper ditemukan: 1
+09:59:51 [INFO]   → 1 paper_id ditemukan
+09:59:51 [INFO]   Delay 12.0s...
+10:00:03 [INFO] [212/259] Serli Wijaya | ID: lrIy1ZoAAAAJ
+10:00:03 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=lrIy1ZoAAAAJ&view_op=list_works&sortby=pubdate
+10:00:10 [INFO]   Klik 'Show more' #1
+10:00:13 [INFO]   Klik 'Show more' #2
+10:00:22 [INFO]   Total klik show more: 2
+10:00:22 [INFO]   Link paper ditemukan: 120
+10:00:23 [INFO]   → 120 paper_id ditemukan
+10:00:23 [INFO]   Delay 8.6s...
+10:00:32 [INFO] [213/259] Sesilya Kempa | ID: h0Bn9ww7lO4C
+10:00:32 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=h0Bn9ww7lO4C&view_op=list_works&sortby=pubdate
+10:00:36 [INFO]   Klik 'Show more' #1
+10:00:45 [INFO]   Total klik show more: 1
+10:00:45 [INFO]   Link paper ditemukan: 65
+10:00:45 [INFO]   → 65 paper_id ditemukan
+10:00:45 [INFO]   Delay 9.9s...
+10:00:55 [INFO] [214/259] Setefanus Suprajitno | ID: QYRpog4AAAAJ
+10:00:55 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=QYRpog4AAAAJ&view_op=list_works&sortby=pubdate
+10:00:59 [INFO]   Klik 'Show more' #1
+10:01:07 [INFO]   Total klik show more: 1
+10:01:07 [INFO]   Link paper ditemukan: 34
+10:01:07 [INFO]   → 34 paper_id ditemukan
+10:01:07 [INFO]   Delay 10.3s...
+10:01:18 [INFO] [215/259] Sheeny Priska Purnomo | ID: 0vw3EQEAAAAJ
+10:01:18 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=0vw3EQEAAAAJ&view_op=list_works&sortby=pubdate
+10:01:27 [INFO]   Total klik show more: 0
+10:01:27 [INFO]   Link paper ditemukan: 3
+10:01:27 [INFO]   → 3 paper_id ditemukan
+10:01:27 [INFO]   Delay 8.3s...
+10:01:35 [INFO] [216/259] Sherly Rosalina Tanoto | ID: fwB4f_AAAAAJ
+10:01:35 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=fwB4f_AAAAAJ&view_op=list_works&sortby=pubdate
+10:01:40 [INFO]   Klik 'Show more' #1
+10:01:48 [INFO]   Total klik show more: 1
+10:01:48 [INFO]   Link paper ditemukan: 28
+10:01:48 [INFO]   → 28 paper_id ditemukan
+10:01:48 [INFO]   Delay 10.9s...
+10:01:59 [INFO] [217/259] Siana Halim | ID: _x5qJd4AAAAJ
+10:01:59 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=_x5qJd4AAAAJ&view_op=list_works&sortby=pubdate
+10:02:04 [INFO]   Klik 'Show more' #1
+10:02:07 [INFO]   Klik 'Show more' #2
+10:02:15 [INFO]   Total klik show more: 2
+10:02:15 [INFO]   Link paper ditemukan: 135
+10:02:16 [INFO]   → 135 paper_id ditemukan
+10:02:16 [INFO]   Delay 10.8s...
+10:02:27 [INFO] [218/259] Silvia Rostianingsih | ID: timN0XcAAAAJ
+10:02:27 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=timN0XcAAAAJ&view_op=list_works&sortby=pubdate
+10:02:33 [INFO]   Klik 'Show more' #1
+10:02:35 [INFO]   Klik 'Show more' #2
+10:02:42 [INFO]   Total klik show more: 2
+10:02:42 [INFO]   Link paper ditemukan: 152
+10:02:43 [INFO]   → 152 paper_id ditemukan
+10:02:43 [INFO]   Delay 9.1s...
+10:02:52 [INFO] [219/259] Sriti Mayang Sari | ID: oMwRLPwAAAAJ
+10:02:52 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=oMwRLPwAAAAJ&view_op=list_works&sortby=pubdate
+10:02:57 [INFO]   Klik 'Show more' #1
+10:03:06 [INFO]   Total klik show more: 1
+10:03:06 [INFO]   Link paper ditemukan: 81
+10:03:06 [INFO]   → 81 paper_id ditemukan
+10:03:06 [INFO]   Delay 12.5s...
+10:03:19 [INFO] [220/259] STEFANNY IRAWAN | ID: o9l0nB8AAAAJ
+10:03:19 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=o9l0nB8AAAAJ&view_op=list_works&sortby=pubdate
+10:03:27 [INFO]   Total klik show more: 0
+10:03:27 [INFO]   Link paper ditemukan: 10
+10:03:27 [INFO]   → 10 paper_id ditemukan
+10:03:27 [INFO]   Delay 12.7s...
+10:03:40 [INFO] [221/259] Steffi Thanissa Halim | ID: mHvOPscAAAAJ
+10:03:40 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=mHvOPscAAAAJ&view_op=list_works&sortby=pubdate
+10:03:49 [INFO]   Total klik show more: 0
+10:03:49 [INFO]   Link paper ditemukan: 6
+10:03:49 [INFO]   → 6 paper_id ditemukan
+10:03:49 [INFO]   Delay 13.8s...
+10:04:03 [INFO] [222/259] Stephanie Julia Kosasih | ID: 4yFjancAAAAJ
+10:04:03 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=4yFjancAAAAJ&view_op=list_works&sortby=pubdate
+10:04:12 [INFO]   Total klik show more: 0
+10:04:12 [INFO]   Link paper ditemukan: 2
+10:04:12 [INFO]   → 2 paper_id ditemukan
+10:04:12 [INFO]   Delay 11.1s...
+10:04:23 [INFO] [223/259] Stephanus A. Ananda | ID: YUTXWNUAAAAJ
+10:04:23 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=YUTXWNUAAAAJ&view_op=list_works&sortby=pubdate
+10:04:31 [INFO]   Total klik show more: 0
+10:04:31 [INFO]   Link paper ditemukan: 18
+10:04:31 [INFO]   → 18 paper_id ditemukan
+10:04:31 [INFO]   Delay 8.1s...
+10:04:40 [INFO] [224/259] Stephanus Wirawan Dharmatanna | ID: gKsVLK4AAAAJ
+10:04:40 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=gKsVLK4AAAAJ&view_op=list_works&sortby=pubdate
+10:04:44 [INFO]   Klik 'Show more' #1
+10:04:52 [INFO]   Total klik show more: 1
+10:04:52 [INFO]   Link paper ditemukan: 38
+10:04:52 [INFO]   → 38 paper_id ditemukan
+10:04:52 [INFO]   Delay 8.6s...
+10:05:01 [INFO] [225/259] Surya Hermawan | ID: W92O6ukAAAAJ
+10:05:01 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=W92O6ukAAAAJ&view_op=list_works&sortby=pubdate
+10:05:07 [INFO]   Klik 'Show more' #1
+10:05:16 [INFO]   Total klik show more: 1
+10:05:16 [INFO]   Link paper ditemukan: 73
+10:05:16 [INFO]   → 73 paper_id ditemukan
+10:05:16 [INFO]   Delay 10.2s...
+10:05:27 [INFO] [226/259] Tanti Octavia | ID: q8wuJbgAAAAJ
+10:05:27 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=q8wuJbgAAAAJ&view_op=list_works&sortby=pubdate
+10:05:31 [INFO]   Klik 'Show more' #1
+10:05:34 [INFO]   Klik 'Show more' #2
+10:05:43 [INFO]   Total klik show more: 2
+10:05:43 [INFO]   Link paper ditemukan: 123
+10:05:43 [INFO]   → 123 paper_id ditemukan
+10:05:43 [INFO]   Delay 11.0s...
+10:05:54 [INFO] [227/259] Tatas Hardo Panintingjati Brotosudarmo | ID: -bN4PCyuCxEC
+10:05:54 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=-bN4PCyuCxEC&view_op=list_works&sortby=pubdate
+10:05:59 [INFO]   Klik 'Show more' #1
+10:06:03 [INFO]   Klik 'Show more' #2
+10:06:11 [INFO]   Total klik show more: 2
+10:06:11 [INFO]   Link paper ditemukan: 146
+10:06:12 [INFO]   → 146 paper_id ditemukan
+10:06:12 [INFO]   Delay 10.6s...
+10:06:23 [INFO] [228/259] Teng Sutrisno | ID: WPN6RBwAAAAJ
+10:06:23 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=WPN6RBwAAAAJ&view_op=list_works&sortby=pubdate
+10:06:28 [INFO]   Klik 'Show more' #1
+10:06:36 [INFO]   Total klik show more: 1
+10:06:36 [INFO]   Link paper ditemukan: 62
+10:06:36 [INFO]   → 62 paper_id ditemukan
+10:06:36 [INFO]   Delay 14.1s...
+10:06:50 [INFO] [229/259] Tessa Vanina Soetanto | ID: ESBmZ6AAAAAJ
+10:06:50 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=ESBmZ6AAAAAJ&view_op=list_works&sortby=pubdate
+10:06:54 [INFO]   Klik 'Show more' #1
+10:07:01 [INFO]   Total klik show more: 1
+10:07:01 [INFO]   Link paper ditemukan: 26
+10:07:01 [INFO]   → 26 paper_id ditemukan
+10:07:01 [INFO]   Delay 13.0s...
+10:07:14 [INFO] [230/259] THEOPHILUS J. RIYANTO | ID: A4sme4cAAAAJ
+10:07:14 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=A4sme4cAAAAJ&view_op=list_works&sortby=pubdate
+10:07:25 [INFO]   Total klik show more: 0
+10:07:25 [INFO]   Link paper ditemukan: 19
+10:07:25 [INFO]   → 19 paper_id ditemukan
+10:07:25 [INFO]   Delay 13.2s...
+10:07:38 [INFO] [231/259] Thiang | ID: YtozS_AAAAAJ
+10:07:38 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=YtozS_AAAAAJ&view_op=list_works&sortby=pubdate
+10:07:42 [INFO]   Klik 'Show more' #1
+10:07:52 [INFO]   Total klik show more: 1
+10:07:52 [INFO]   Link paper ditemukan: 40
+10:07:52 [INFO]   → 40 paper_id ditemukan
+10:07:52 [INFO]   Delay 9.3s...
+10:08:01 [INFO] [232/259] Thomas Santoso | ID: mI_u1aIAAAAJ
+10:08:01 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=mI_u1aIAAAAJ&view_op=list_works&sortby=pubdate
+10:08:06 [INFO]   Klik 'Show more' #1
+10:08:14 [INFO]   Total klik show more: 1
+10:08:14 [INFO]   Link paper ditemukan: 43
+10:08:14 [INFO]   → 43 paper_id ditemukan
+10:08:14 [INFO]   Delay 10.8s...
+10:08:25 [INFO] [233/259] Timoticin Kwanda | ID: SL3191UAAAAJ
+10:08:25 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=SL3191UAAAAJ&view_op=list_works&sortby=pubdate
+10:08:30 [INFO]   Klik 'Show more' #1
+10:08:38 [INFO]   Total klik show more: 1
+10:08:38 [INFO]   Link paper ditemukan: 72
+10:08:38 [INFO]   → 72 paper_id ditemukan
+10:08:38 [INFO]   Delay 14.4s...
+10:08:53 [INFO] [234/259] TITI NUR VIDYARINI | ID: JGbjsEwAAAAJ
+10:08:53 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=JGbjsEwAAAAJ&view_op=list_works&sortby=pubdate
+10:08:58 [INFO]   Klik 'Show more' #1
+10:09:05 [INFO]   Total klik show more: 1
+10:09:05 [INFO]   Link paper ditemukan: 49
+10:09:06 [INFO]   → 49 paper_id ditemukan
+10:09:06 [INFO]   Delay 14.3s...
+10:09:20 [INFO] [235/259] Togar Wiliater Soaloon Panjaitan | ID: G451QZsAAAAJ
+10:09:20 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=G451QZsAAAAJ&view_op=list_works&sortby=pubdate
+10:09:25 [INFO]   Klik 'Show more' #1
+10:09:35 [INFO]   Total klik show more: 1
+10:09:35 [INFO]   Link paper ditemukan: 64
+10:09:35 [INFO]   → 64 paper_id ditemukan
+10:09:35 [INFO]   Delay 9.3s...
+10:09:44 [INFO] [236/259] Tonny Stephanus Eoh | ID: R0Wt97MAAAAJ
+10:09:44 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=R0Wt97MAAAAJ&view_op=list_works&sortby=pubdate
+10:09:54 [INFO]   Total klik show more: 0
+10:09:54 [INFO]   Link paper ditemukan: 9
+10:09:54 [INFO]   → 9 paper_id ditemukan
+10:09:54 [INFO]   Delay 10.7s...
+10:10:04 [INFO] [237/259] Vanessa Yusuf | ID: fgqwmnsAAAAJ
+10:10:04 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=fgqwmnsAAAAJ&view_op=list_works&sortby=pubdate
+10:10:07 [INFO]   Klik 'Show more' #1
+10:10:16 [INFO]   Total klik show more: 1
+10:10:16 [INFO]   Link paper ditemukan: 32
+10:10:16 [INFO]   → 32 paper_id ditemukan
+10:10:16 [INFO]   Delay 8.3s...
+10:10:24 [INFO] [238/259] Vania Ewitrawati | ID: cRh32PAAAAAJ
+10:10:24 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=cRh32PAAAAAJ&view_op=list_works&sortby=pubdate
+10:10:33 [INFO]   Total klik show more: 0
+10:10:33 [INFO]   Link paper ditemukan: 3
+10:10:33 [INFO]   → 3 paper_id ditemukan
+10:10:33 [INFO]   Delay 11.3s...
+10:10:45 [INFO] [239/259] VIDO ISKANDAR | ID: 7FcA5H4AAAAJ
+10:10:45 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=7FcA5H4AAAAJ&view_op=list_works&sortby=pubdate
+10:10:48 [INFO]   Klik 'Show more' #1
+10:10:58 [INFO]   Total klik show more: 1
+10:10:58 [INFO]   Link paper ditemukan: 22
+10:10:58 [INFO]   → 22 paper_id ditemukan
+10:10:58 [INFO]   Delay 13.6s...
+10:11:11 [INFO] [240/259] Viona Evelin Salinding | ID: QtiBBXAAAAAJ
+10:11:11 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=QtiBBXAAAAAJ&view_op=list_works&sortby=pubdate
+10:11:23 [INFO]   Total klik show more: 0
+10:11:23 [INFO]   Link paper ditemukan: 2
+10:11:23 [INFO]   → 2 paper_id ditemukan
+10:11:23 [INFO]   Delay 14.8s...
+10:11:38 [INFO] [241/259] Wahju Handojo S | ID: pe2j3ioAAAAJ
+10:11:38 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=pe2j3ioAAAAJ&view_op=list_works&sortby=pubdate
+10:11:48 [INFO]   Total klik show more: 0
+10:11:48 [INFO]   Link paper ditemukan: 1
+10:11:48 [INFO]   → 1 paper_id ditemukan
+10:11:48 [INFO]   Delay 12.6s...
+10:12:00 [INFO] [242/259] Widjojo Suprapto | ID: mt1jeD0AAAAJ
+10:12:00 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=mt1jeD0AAAAJ&view_op=list_works&sortby=pubdate
+10:12:05 [INFO]   Klik 'Show more' #1
+10:12:13 [INFO]   Total klik show more: 1
+10:12:13 [INFO]   Link paper ditemukan: 73
+10:12:14 [INFO]   → 73 paper_id ditemukan
+10:12:14 [INFO]   Delay 10.5s...
+10:12:24 [INFO] [243/259] Willy Husada | ID: qwMqHqMAAAAJ
+10:12:24 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=qwMqHqMAAAAJ&view_op=list_works&sortby=pubdate
+10:12:34 [INFO]   Total klik show more: 0
+10:12:34 [INFO]   Link paper ditemukan: 8
+10:12:34 [INFO]   → 8 paper_id ditemukan
+10:12:34 [INFO]   Delay 13.2s...
+10:12:47 [INFO] [244/259] Willyanto Anggono | ID: bko20fsAAAAJ
+10:12:47 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=bko20fsAAAAJ&view_op=list_works&sortby=pubdate
+10:12:50 [INFO]   Klik 'Show more' #1
+10:12:53 [INFO]   Klik 'Show more' #2
+10:13:02 [INFO]   Total klik show more: 2
+10:13:02 [INFO]   Link paper ditemukan: 143
+10:13:03 [INFO]   → 143 paper_id ditemukan
+10:13:03 [INFO]   Delay 14.0s...
+10:13:17 [INFO] [245/259] Wilma Laura Sahetapy | ID: bOfvFdEAAAAJ
+10:13:17 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=bOfvFdEAAAAJ&view_op=list_works&sortby=pubdate
+10:13:21 [INFO]   Klik 'Show more' #1
+10:13:30 [INFO]   Total klik show more: 1
+10:13:30 [INFO]   Link paper ditemukan: 53
+10:13:31 [INFO]   → 53 paper_id ditemukan
+10:13:31 [INFO]   Delay 10.2s...
+10:13:41 [INFO] [246/259] Wong Foek Tjong | ID: anHPSV0AAAAJ
+10:13:41 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=anHPSV0AAAAJ&view_op=list_works&sortby=pubdate
+10:13:45 [INFO]   Klik 'Show more' #1
+10:13:52 [INFO]   Total klik show more: 1
+10:13:52 [INFO]   Link paper ditemukan: 71
+10:13:53 [INFO]   → 71 paper_id ditemukan
+10:13:53 [INFO]   Delay 9.4s...
+10:14:02 [INFO] [247/259] Yenni Mangoting | ID: znguk2cAAAAJ
+10:14:02 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=znguk2cAAAAJ&view_op=list_works&sortby=pubdate
+10:14:07 [INFO]   Klik 'Show more' #1
+10:14:16 [INFO]   Total klik show more: 1
+10:14:16 [INFO]   Link paper ditemukan: 91
+10:14:16 [INFO]   → 91 paper_id ditemukan
+10:14:16 [INFO]   Delay 11.5s...
+10:14:28 [INFO] [248/259] YOEL WIBOWO | ID: kKmqB3sAAAAJ
+10:14:28 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=kKmqB3sAAAAJ&view_op=list_works&sortby=pubdate
+10:14:37 [INFO]   Total klik show more: 0
+10:14:37 [INFO]   Link paper ditemukan: 11
+10:14:37 [INFO]   → 11 paper_id ditemukan
+10:14:37 [INFO]   Delay 10.0s...
+10:14:47 [INFO] [249/259] Yohan Gunawan Henuk | ID: LjdlPDIAAAAJ
+10:14:47 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=LjdlPDIAAAAJ&view_op=list_works&sortby=pubdate
+10:14:55 [INFO]   Total klik show more: 0
+10:14:55 [INFO]   Link paper ditemukan: 7
+10:14:55 [INFO]   → 7 paper_id ditemukan
+10:14:55 [INFO]   Delay 8.1s...
+10:15:03 [INFO] [250/259] Yohanes Sondang Kunto | ID: SlpM3-wAAAAJ
+10:15:03 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=SlpM3-wAAAAJ&view_op=list_works&sortby=pubdate
+10:15:11 [INFO]   Klik 'Show more' #1
+10:15:19 [INFO]   Total klik show more: 1
+10:15:19 [INFO]   Link paper ditemukan: 25
+10:15:19 [INFO]   → 25 paper_id ditemukan
+10:15:19 [INFO]   Delay 12.6s...
+10:15:32 [INFO] [251/259] Yopi Yusuf Tanoto | ID: 7Onha88AAAAJ
+10:15:32 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=7Onha88AAAAJ&view_op=list_works&sortby=pubdate
+10:15:35 [INFO]   Klik 'Show more' #1
+10:15:42 [INFO]   Total klik show more: 1
+10:15:42 [INFO]   Link paper ditemukan: 42
+10:15:43 [INFO]   → 42 paper_id ditemukan
+10:15:43 [INFO]   Delay 11.7s...
+10:15:54 [INFO] [252/259] Yosinta Christie Setiabudi | ID: duH6Ga4AAAAJ
+10:15:54 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=duH6Ga4AAAAJ&view_op=list_works&sortby=pubdate
+10:16:03 [INFO]   Total klik show more: 0
+10:16:03 [INFO]   Link paper ditemukan: 1
+10:16:03 [INFO]   → 1 paper_id ditemukan
+10:16:03 [INFO]   Delay 10.7s...
+10:16:14 [INFO] [253/259] Yudianto Oentario | ID: 1RTWKdcAAAAJ
+10:16:14 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=1RTWKdcAAAAJ&view_op=list_works&sortby=pubdate
+10:16:22 [INFO]   Total klik show more: 0
+10:16:22 [INFO]   Link paper ditemukan: 3
+10:16:22 [INFO]   → 3 paper_id ditemukan
+10:16:22 [INFO]   Delay 12.0s...
+10:16:35 [INFO] [254/259] Yuli Christiana Yoedo | ID: 1W5gsOoAAAAJ
+10:16:35 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=1W5gsOoAAAAJ&view_op=list_works&sortby=pubdate
+10:16:39 [INFO]   Klik 'Show more' #1
+10:16:47 [INFO]   Total klik show more: 1
+10:16:47 [INFO]   Link paper ditemukan: 48
+10:16:47 [INFO]   → 48 paper_id ditemukan
+10:16:47 [INFO]   Delay 9.0s...
+10:16:56 [INFO] [255/259] YULIA SETIA | ID: oXh3VKYAAAAJ
+10:16:56 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=oXh3VKYAAAAJ&view_op=list_works&sortby=pubdate
+10:17:06 [INFO]   Total klik show more: 0
+10:17:06 [INFO]   Link paper ditemukan: 9
+10:17:06 [INFO]   → 9 paper_id ditemukan
+10:17:06 [INFO]   Delay 9.0s...
+10:17:15 [INFO] [256/259] Yulius Jogi Christiawan | ID: XVfZzmEAAAAJ
+10:17:15 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=XVfZzmEAAAAJ&view_op=list_works&sortby=pubdate
+10:17:20 [INFO]   Klik 'Show more' #1
+10:17:28 [INFO]   Total klik show more: 1
+10:17:28 [INFO]   Link paper ditemukan: 87
+10:17:29 [INFO]   → 87 paper_id ditemukan
+10:17:29 [INFO]   Delay 10.6s...
+10:17:39 [INFO] [257/259] Yusak Tanoto | ID: 5PLZ95AAAAAJ
+10:17:39 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=5PLZ95AAAAAJ&view_op=list_works&sortby=pubdate
+10:17:43 [INFO]   Klik 'Show more' #1
+10:17:51 [INFO]   Total klik show more: 1
+10:17:51 [INFO]   Link paper ditemukan: 72
+10:17:51 [INFO]   → 72 paper_id ditemukan
+10:17:51 [INFO]   Delay 13.4s...
+10:18:05 [INFO] [258/259] Yusita Kusumarini | ID: WKnqwksAAAAJ
+10:18:05 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=WKnqwksAAAAJ&view_op=list_works&sortby=pubdate
+10:18:09 [INFO]   Klik 'Show more' #1
+10:18:18 [INFO]   Total klik show more: 1
+10:18:18 [INFO]   Link paper ditemukan: 66
+10:18:18 [INFO]   → 66 paper_id ditemukan
+10:18:18 [INFO]   Delay 14.3s...
+10:18:32 [INFO] [259/259] Zeplin Jiwa Husada Tarigan | ID: 0w3ZY48AAAAJ
+10:18:32 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=0w3ZY48AAAAJ&view_op=list_works&sortby=pubdate
+10:18:38 [INFO]   Klik 'Show more' #1
+10:18:41 [INFO]   Klik 'Show more' #2
+10:18:44 [INFO]   Klik 'Show more' #3
+10:18:52 [INFO]   Total klik show more: 3
+10:18:52 [INFO]   Link paper ditemukan: 234
+10:18:54 [INFO]   → 234 paper_id ditemukan
+10:18:54 [INFO]   Delay 14.3s...
+10:19:10 [INFO] 
+=== Selesai ===
+10:19:10 [INFO]   Dosen diproses : 253
+10:19:10 [INFO]   Di-skip        : 6
+10:19:10 [INFO]   Total paper_id : 15243
+10:19:10 [INFO]   CSV            : output/paper_id/paper_ids.csv
+10:19:10 [INFO]   JSON           : output/paper_id/paper_ids.json

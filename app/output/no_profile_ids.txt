@@ -1,0 +1,109 @@
+2026-04-22T20:42:31.505493 | Program Studi Sarjana Kedokteran Gigi | Agya Nanda Prasetya | Tidak ditemukan
+2026-04-22T20:43:04.794239 | Program Studi Sarjana Kedokteran | Albert Christianto | Tidak ditemukan
+2026-04-22T20:43:22.921062 | Program Studi Sarjana Kedokteran | Aletheia Threskeia | Tidak ditemukan
+2026-04-22T20:44:26.745693 | Artificial Intelligence | Business Information System | Data Science and Analytics | Informatics | Alvin Nathaniel T | Tidak ditemukan
+2026-04-22T20:50:13.376218 | Sustainable Mechanical Engineering and Design | Amelia | Tidak ditemukan
+2026-04-22T20:51:42.828226 | Program Studi Sarjana Kedokteran Gigi | Agya Nanda Prasetya | Tidak ditemukan
+2026-04-22T20:52:05.410164 | Program Studi Sarjana Kedokteran | Albert Christianto | Tidak ditemukan
+2026-04-22T20:52:50.646368 | Artificial Intelligence | Business Information System | Data Science and Analytics | Informatics | Alvin Nathaniel T | Tidak ditemukan
+2026-04-22T20:53:16.979278 | Program Studi Sarjana Kedokteran | Ananto Prasetyo | Tidak ditemukan
+2026-04-22T20:53:54.557568 | Civil Engineering | Doctoral Program in Civil Engineering POSTGRADUATE | Master’s Program in Civil Engineering POSTGRADUATE | Andi | Tidak ditemukan
+2026-04-22T20:54:59.543457 | Master's Program in Design POSTGRADUATE | Visual Communication Design | Andrian Dektisa H | Tidak ditemukan
+2026-04-22T20:55:25.725310 | Program Studi Sarjana Kedokteran Gigi | Andry Sentosa | Tidak ditemukan
+2026-04-22T20:57:37.482575 | Program Studi Sarjana Kedokteran Gigi | Agya Nanda Prasetya | Tidak ditemukan
+2026-04-22T20:58:19.458058 | Artificial Intelligence | Business Information System | Data Science and Analytics | Informatics | Alvin Nathaniel T | Tidak ditemukan
+2026-04-22T20:58:40.265898 | Program Studi Sarjana Kedokteran | Ananto Prasetyo | Tidak ditemukan
+2026-04-22T20:58:59.589715 | Master's Program in Design POSTGRADUATE | Visual Communication Design | Andrian Dektisa H | Tidak ditemukan
+2026-04-22T20:59:20.874062 | Program Studi Sarjana Kedokteran Gigi | Andry Sentosa | Tidak ditemukan
+2026-04-22T21:03:03.721144 | Program Studi Sarjana Kedokteran | Ananto Prasetyo | Tidak ditemukan
+2026-04-22T21:03:43.672219 | Program Studi Sarjana Kedokteran Gigi | Andry Sentosa | Tidak ditemukan
+2026-04-22T21:05:50.731396 | Culinary Business Management | Arthur Limintang | Tidak ditemukan
+2026-04-22T21:08:28.215249 | Business Management | Bambang Haryadi | Tidak ditemukan
+2026-04-22T21:08:49.398808 | Program Studi Sarjana Kedokteran Gigi | Barnabas H. H. B. S | Tidak ditemukan
+2026-04-22T21:10:02.456202 | Program Studi Sarjana Kedokteran | Bobby Singh | Tidak ditemukan
+2026-04-22T21:11:11.431122 | Program Studi Sarjana Kedokteran Gigi | Candra Novi Dermawan | Tidak ditemukan
+2026-04-22T21:11:38.206539 | Program Studi Sarjana Kedokteran | Charles Wangsadjaja | Tidak ditemukan
+2026-04-22T21:12:02.747628 | Branding & Digital Marketing | Chintya Aprillia | Tidak ditemukan
+2026-04-22T21:13:02.760779 | Program Studi Sarjana Kedokteran Gigi | Cindy Karina Hartono | Tidak ditemukan
+2026-04-22T21:13:46.461047 | Program Studi Sarjana Kedokteran | Citra Indah Setyaningrum | Tidak ditemukan
+2026-04-22T21:14:56.961733 | Program Studi Sarjana Kedokteran Gigi | Daniel Haryono Utomo | Tidak ditemukan
+2026-04-22T21:15:16.460669 | International Program in Digital Media INTERNATIONAL | Visual Communication Design | Daniel Kurniawan Salamoon | Tidak ditemukan
+2026-04-22T21:18:11.893461 | Global Entrepreneurship and Innovation | DEVIE DEVIESA | Tidak ditemukan
+2026-04-22T21:18:33.729639 | Finance and Investment | Dewi Astuti | Tidak ditemukan
+2026-04-22T21:20:53.498147 | Program Studi Sarjana Kedokteran | Dwi Fetnay In Rantau | Tidak ditemukan
+2026-04-22T21:23:34.821288 | Program Studi Sarjana Kedokteran | Eric Dino Tandoyo | Tidak ditemukan
+2026-04-22T21:25:20.464315 | Automotive | FANDI DWIPUTRO SUPRIANTO | Tidak ditemukan
+2026-04-22T21:27:29.486754 | Program Studi Sarjana Kedokteran Gigi | Fery Suriyati Sormin | Tidak ditemukan
+2026-04-22T21:28:51.557512 | Hotel Management | Frans Julius Sihasale | Tidak ditemukan
+2026-04-22T21:29:27.838652 | Master’s Program in Industrial Engineering POSTGRADUATE | Sustainable Mechanical Engineering and Design | Gan Shu San | Tidak ditemukan
+2026-04-22T21:29:53.218055 | Civil Engineering | Gogot Setyo Budi | Tidak ditemukan
+2026-04-22T21:30:27.246671 | Interior Design | Grace Setiati Kattu | Tidak ditemukan
+2026-04-22T21:32:53.654971 | Civil Engineering | Hasan Santoso | Tidak ditemukan
+2026-04-22T21:33:49.976214 | Program Studi Sarjana Kedokteran Gigi | Heidy Lupita Tangguh | Tidak ditemukan
+2026-04-22T21:36:39.864237 | Program Studi Sarjana Kedokteran | Hilda Rifiana | Tidak ditemukan
+2026-04-22T21:38:17.873525 | Program Studi Sarjana Kedokteran | Ika Mariani Ratna Devi | Tidak ditemukan
+2026-04-22T21:39:49.572644 | Program Studi Sarjana Kedokteran | Ivan Andre Hartono | Tidak ditemukan
+2026-04-22T21:41:04.481821 | Program Studi Sarjana Kedokteran | Ivana Sugiarto | Tidak ditemukan
+2026-04-22T21:41:41.345489 | Program Studi Sarjana Kedokteran Gigi | Ivonne Richmawati | Tidak ditemukan
+2026-04-22T21:42:40.916205 | Master’s Program in Civil Engineering POSTGRADUATE | Jani Rahardho | Tidak ditemukan
+2026-04-22T21:43:19.631456 | Program Studi Sarjana Kedokteran | Jemmy Kurniawan | Tidak ditemukan
+2026-04-22T21:44:13.225515 | Branding & Digital Marketing | Johan Alvin Khosuma | Tidak ditemukan
+2026-04-22T21:45:35.899821 | Elementary Teacher Education | Judith Grace Mould | Tidak ditemukan
+2026-04-22T21:46:17.675475 | Program Studi Sarjana Kedokteran | Julia Rahadian Tanjung | Tidak ditemukan
+2026-04-22T21:47:08.563235 | Electrical Engineering | Julius Sentosa Setiadji | Tidak ditemukan
+2026-04-22T21:47:34.760985 | Engineer Profession Education POSTGRADUATE | JULIUS SENTOSA SETIAJI | Tidak ditemukan
+2026-04-22T21:48:27.600811 | English for Business | JUSUF IMAM IBRAHIM | Tidak ditemukan
+2026-04-22T21:49:23.494928 | Artificial Intelligence | Business Information System | Data Science and Analytics | Informatics | Kartika Gunadi | Tidak ditemukan
+2026-04-22T21:50:04.852152 | Chinese | Kuo, Chun-I | Tidak ditemukan
+2026-04-22T21:51:33.996882 | Program Studi Sarjana Kedokteran Gigi | Leonard C. Nelwan | Tidak ditemukan
+2026-04-22T21:51:53.725100 | Program Studi Sarjana Kedokteran Gigi | Leonardi Hadianto | Tidak ditemukan
+2026-04-22T21:52:19.396217 | International Business Management INTERNATIONAL | Lianto Darmawan | Tidak ditemukan
+2026-04-22T21:53:00.798010 | Program Studi Sarjana Kedokteran | Liem Audi Natalino | Tidak ditemukan
+2026-04-22T21:54:14.316542 | Artificial Intelligence | Business Information System | Data Science and Analytics | Informatics | Liliana | Tidak ditemukan
+2026-04-22T21:55:43.808975 | Early Childhood Teacher Education | LISA NARWASTU KRISTSUANA | Tidak ditemukan
+2026-04-22T21:57:41.545807 | Program Studi Sarjana Kedokteran | Maria Dara Novi H | Tidak ditemukan
+2026-04-22T21:58:19.384229 | International Business Management INTERNATIONAL | Maria Natalia Damayanti Maer | Tidak ditemukan
+2026-04-22T21:58:42.097754 | Program Studi Sarjana Kedokteran | Maria Olivia Surya Dhana | Tidak ditemukan
+2026-04-22T21:59:52.650114 | Hotel Management | Marina Widyastanti | Tidak ditemukan
+2026-04-22T22:00:14.241115 | Program Studi Sarjana Kedokteran Gigi | Marino Sutedjo | Tidak ditemukan
+2026-04-22T22:00:38.305212 | Program Studi Sarjana Kedokteran Gigi | Marshal Octavianus | Tidak ditemukan
+2026-04-22T22:01:16.346133 | Program Studi Sarjana Kedokteran | Megaputera | Tidak ditemukan
+2026-04-22T22:01:48.959485 | Program Studi Sarjana Kedokteran | Meliana Jayasaputra | Tidak ditemukan
+2026-04-22T22:02:29.311371 | Creative Tourism | Monica Ida Unianti Santoso | Tidak ditemukan
+2026-04-22T22:03:15.650361 | Program Studi Sarjana Kedokteran | Nancy Margarita Rehatta | Tidak ditemukan
+2026-04-22T22:03:33.538367 | English for Business | NANI INDRAJANI TJITRAKUSUMA | Tidak ditemukan
+2026-04-22T22:04:11.313652 | Program Studi Sarjana Kedokteran | Narumi Hayakawa | Tidak ditemukan
+2026-04-22T22:04:33.492508 | Program Studi Sarjana Kedokteran | Nicholastri Florencia Nightingale Tambunan | Tidak ditemukan
+2026-04-22T22:05:48.947168 | Global Logistics and Supply Chain | Industrial Engineering | International Business Engineering INTERNATIONAL | Nova Sepadyati | Tidak ditemukan
+2026-04-22T22:06:09.719545 | Program Studi Sarjana Kedokteran Gigi | Novita | Tidak ditemukan
+2026-04-22T22:06:36.391877 | Program Studi Sarjana Kedokteran | Nugroho Suharsono | Tidak ditemukan
+2026-04-22T22:06:57.470698 | Program Studi Sarjana Kedokteran | Nur Flora Nita T.B.S | Tidak ditemukan
+2026-04-22T22:07:33.621426 | Program Studi Sarjana Kedokteran | Octavianus Eka S | Tidak ditemukan
+2026-04-22T22:07:59.510693 | Chinese | Olivia | Tidak ditemukan
+2026-04-22T22:08:24.783312 | Program Studi Sarjana Kedokteran Gigi | Olivier Maron Sahetapy | Tidak ditemukan
+2026-04-22T22:08:46.979181 | Program Studi Sarjana Kedokteran | Onasis Sudarto | Tidak ditemukan
+2026-04-22T22:10:40.901954 | Program Studi Sarjana Kedokteran | Pety Narulita | Tidak ditemukan
+2026-04-22T22:12:18.903649 | Food Technology | Ratnaningrum Dewi Karuna | Tidak ditemukan
+2026-04-22T22:14:20.402971 | Program Studi Sarjana Kedokteran Gigi | Richard Fritzgerald Harsono | Tidak ditemukan
+2026-04-22T22:15:42.172260 | Program Studi Sarjana Kedokteran Gigi | Roberto M. Simandjuntak | Tidak ditemukan
+2026-04-22T22:17:07.018327 | Architecture | Roni Anggoro | Tidak ditemukan
+2026-04-22T22:17:29.068483 | Program Studi Sarjana Kedokteran | Rossy Herriancy | Tidak ditemukan
+2026-04-22T22:17:52.208675 | Program Studi Sarjana Kedokteran | Rovi Anggoro | Tidak ditemukan
+2026-04-22T22:18:19.697665 | Business Management | Master's Program in Management POSTGRADUATE | Roy Setiawan | Tidak ditemukan
+2026-04-22T22:21:14.536217 | Program Studi Sarjana Kedokteran Gigi | Sandy Aditya Susilo | Tidak ditemukan
+2026-04-22T22:21:42.766224 | Program Studi Sarjana Kedokteran | Sandy Irwanto | Tidak ditemukan
+2026-04-22T22:22:09.963858 | Master's Program in Management POSTGRADUATE | Sanny | Tidak ditemukan
+2026-04-22T22:22:57.127216 | Business Accounting | Global Entrepreneurship and Innovation | International Digital Accounting & Fraud INTERNATIONAL | International Trade & Finance | Sany | Tidak ditemukan
+2026-04-22T22:23:18.327721 | Master's Program in Management POSTGRADUATE | SAUTAMA RONNI BASANA | Tidak ditemukan
+2026-04-22T22:25:10.902327 | Interior Design | Sherly de Yong | Tidak ditemukan
+2026-04-22T22:28:02.850332 | Engineer Profession Education POSTGRADUATE | SURYA H | Tidak ditemukan
+2026-04-22T22:28:55.717165 | Program Studi Sarjana Kedokteran Gigi | Tantiana | Tidak ditemukan
+2026-04-22T22:30:21.890013 | Program Studi Sarjana Kedokteran Gigi | Theodorus Hedwin Kadrianto | Tidak ditemukan
+2026-04-22T22:32:37.206181 | Branding & Digital Marketing | Digital Business Transformation | Trixie Nova Bella Tandijaya | Tidak ditemukan
+2026-04-22T22:33:38.531030 | Program Studi Sarjana Kedokteran | Venny Singgih | Tidak ditemukan
+2026-04-22T22:34:12.101514 | Program Studi Sarjana Kedokteran Gigi | Vincent Laksono | Tidak ditemukan
+2026-04-22T22:35:21.092456 | Program Studi Sarjana Kedokteran Gigi | William Adi Santoso | Tidak ditemukan
+2026-04-22T22:36:01.783753 | Master’s Program in Industrial Engineering POSTGRADUATE | Willyanto | Tidak ditemukan
+2026-04-22T22:38:59.686641 | Program Studi Sarjana Kedokteran | Yudha Erik Prabowo | Tidak ditemukan
+2026-04-22T22:40:00.261869 | Artificial Intelligence | Business Information System | Data Science and Analytics | Informatics | Yulia | Tidak ditemukan
+2026-04-22T22:41:47.878190 | Chinese | Zhu Shuiqing | Tidak ditemukan

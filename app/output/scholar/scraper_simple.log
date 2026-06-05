@@ -1,0 +1,2118 @@
+17:34:36 [INFO] Token  : 1488dc60***********************************
+17:34:36 [INFO] Filter : tahun 2021-2026
+17:34:36 [INFO] Dosen valid: 259 dari 259
+17:34:36 [INFO] [1/259]
+17:34:36 [INFO] >> Adelina Proboyo (ID: s53WPKYAAAAJ)
+17:34:36 [INFO]     Fetch cstart=0 ...
+17:34:38 [INFO]     15 baris diproses | lolos filter: 11
+17:34:38 [INFO]     Ketemu paper < 2021, stop pagination
+17:34:38 [INFO]    Paper 2021-2026: 11
+17:34:38 [INFO]   Delay 2.1s...
+17:34:40 [INFO] [2/259]
+17:34:40 [INFO] >> Adhityawati Kusumawardhani (ID: uDexHokAAAAJ)
+17:34:40 [INFO]     Fetch cstart=0 ...
+17:34:43 [INFO]     22 baris diproses | lolos filter: 17
+17:34:43 [INFO]     Ketemu paper < 2021, stop pagination
+17:34:43 [INFO]    Paper 2021-2026: 17
+17:34:43 [INFO]   Delay 3.7s...
+17:34:47 [INFO] [3/259]
+17:34:47 [INFO] >> Adi Santosa (ID: ockS_t8AAAAJ)
+17:34:47 [INFO]     Fetch cstart=0 ...
+17:34:50 [INFO]     65 baris diproses | lolos filter: 9
+17:34:50 [INFO]     Ketemu paper < 2021, stop pagination
+17:34:50 [INFO]    Paper 2021-2026: 9
+17:34:50 [INFO]   Delay 3.7s...
+17:34:54 [INFO] [4/259]
+17:34:54 [INFO] >> Adi Wibowo (ID: _Byz_9wAAAAJ)
+17:34:54 [INFO]     Fetch cstart=0 ...
+17:34:59 [INFO]     52 baris diproses | lolos filter: 2
+17:34:59 [INFO]     Ketemu paper < 2021, stop pagination
+17:34:59 [INFO]    Paper 2021-2026: 2
+17:34:59 [INFO]   Delay 2.9s...
+17:35:02 [INFO] [5/259]
+17:35:02 [INFO] >> ADRIANA APRILIA (ID: rIkmcTIAAAAJ)
+17:35:02 [INFO]     Fetch cstart=0 ...
+17:35:05 [INFO]     48 baris diproses | lolos filter: 16
+17:35:05 [INFO]     Ketemu paper < 2021, stop pagination
+17:35:05 [INFO]    Paper 2021-2026: 16
+17:35:05 [INFO]   Delay 4.6s...
+17:35:09 [INFO] [6/259]
+17:35:09 [INFO] >> Adwin Surja Atmadja (ID: hkCoO88AAAAJ)
+17:35:09 [INFO]     Fetch cstart=0 ...
+17:35:12 [INFO]     29 baris diproses | lolos filter: 3
+17:35:12 [INFO]     Ketemu paper < 2021, stop pagination
+17:35:12 [INFO]    Paper 2021-2026: 3
+17:35:12 [INFO]   Delay 4.4s...
+17:35:17 [INFO] [7/259]
+17:35:17 [INFO] >> Agung Harianto (ID: oLUGrT0AAAAJ)
+17:35:17 [INFO]     Fetch cstart=0 ...
+17:35:21 [INFO]     34 baris diproses | lolos filter: 12
+17:35:21 [INFO]     Ketemu paper < 2021, stop pagination
+17:35:21 [INFO]    Paper 2021-2026: 12
+17:35:21 [INFO]   Delay 3.3s...
+17:35:24 [INFO] [8/259]
+17:35:24 [INFO] >> Agus Arianto Toly (ID: GwClxjoAAAAJ)
+17:35:24 [INFO]     Fetch cstart=0 ...
+17:35:29 [INFO]     55 baris diproses | lolos filter: 14
+17:35:29 [INFO]     Ketemu paper < 2021, stop pagination
+17:35:29 [INFO]    Paper 2021-2026: 14
+17:35:29 [INFO]   Delay 4.8s...
+17:35:34 [INFO] [9/259]
+17:35:34 [INFO] >> Agus Dwi Hariyanto (ID: pUvHIJ4AAAAJ)
+17:35:34 [INFO]     Fetch cstart=0 ...
+17:35:37 [INFO]     100 baris diproses | lolos filter: 58
+17:35:37 [INFO]     Ketemu paper < 2021, stop pagination
+17:35:37 [INFO]    Paper 2021-2026: 58
+17:35:37 [INFO]   Delay 4.2s...
+17:35:41 [INFO] [10/259]
+17:35:41 [INFO] >> AGUSLY IRAWAN ARITONANG (ID: 3oSTaO4AAAAJ)
+17:35:41 [INFO]     Fetch cstart=0 ...
+17:35:45 [INFO]     56 baris diproses | lolos filter: 28
+17:35:45 [INFO]     Ketemu paper < 2021, stop pagination
+17:35:45 [INFO]    Paper 2021-2026: 28
+17:35:45 [INFO]   Delay 2.1s...
+17:35:47 [INFO] [11/259]
+17:35:47 [INFO] >> Agustinus Noertjahyana (ID: PdkyLoYAAAAJ)
+17:35:47 [INFO]     Fetch cstart=0 ...
+17:35:50 [INFO]     100 baris diproses | lolos filter: 23
+17:35:50 [INFO]     Ketemu paper < 2021, stop pagination
+17:35:50 [INFO]    Paper 2021-2026: 23
+17:35:50 [INFO]   Delay 4.3s...
+17:35:55 [INFO] [12/259]
+17:35:55 [INFO] >> Alan Darmasaputra (ID: 6Z2HXQEAAAAJ)
+17:35:55 [INFO]     Fetch cstart=0 ...
+17:35:58 [INFO]     10 baris diproses | lolos filter: 9
+17:35:58 [INFO]     Ketemu paper < 2021, stop pagination
+17:35:58 [INFO]    Paper 2021-2026: 9
+17:35:58 [INFO]   Delay 3.7s...
+17:36:01 [INFO] [13/259]
+17:36:01 [INFO] >> Alexander Setiawan (ID: -UEzfB0AAAAJ)
+17:36:01 [INFO]     Fetch cstart=0 ...
+17:36:04 [INFO]     100 baris diproses | lolos filter: 65
+17:36:04 [INFO]     Ketemu paper < 2021, stop pagination
+17:36:04 [INFO]    Paper 2021-2026: 65
+17:36:04 [INFO]   Delay 2.1s...
+17:36:06 [INFO] [14/259]
+17:36:06 [INFO] >> Alpin Gadman Markali (ID: qcIy9GQAAAAJ)
+17:36:06 [INFO]     Fetch cstart=0 ...
+17:36:11 [INFO]     17 baris diproses | lolos filter: 9
+17:36:11 [INFO]     Ketemu paper < 2021, stop pagination
+17:36:11 [INFO]    Paper 2021-2026: 9
+17:36:11 [INFO]   Delay 3.6s...
+17:36:14 [INFO] [15/259]
+17:36:14 [INFO] >> Altrerosje Asri (ID: 3kKrGgQAAAAJ)
+17:36:14 [INFO]     Fetch cstart=0 ...
+17:36:17 [INFO]     15 baris diproses | lolos filter: 4
+17:36:17 [INFO]     Ketemu paper < 2021, stop pagination
+17:36:17 [INFO]    Paper 2021-2026: 4
+17:36:17 [INFO]   Delay 3.3s...
+17:36:20 [INFO] [16/259]
+17:36:20 [INFO] >> Ambrosius Matthew Junius Reynaldo (ID: uXqR_dIAAAAJ)
+17:36:20 [INFO]     Fetch cstart=0 ...
+17:36:26 [INFO]     7 baris diproses | lolos filter: 7
+17:36:26 [INFO]    Paper 2021-2026: 7
+17:36:26 [INFO]   Delay 4.4s...
+17:36:30 [INFO] [17/259]
+17:36:30 [INFO] >> Anang Tri Wahyudi (ID: K4yUi4gAAAAJ)
+17:36:30 [INFO]     Fetch cstart=0 ...
+17:36:33 [INFO]     100 baris diproses | lolos filter: 98
+17:36:33 [INFO]     Ketemu paper < 2021, stop pagination
+17:36:33 [INFO]    Paper 2021-2026: 98
+17:36:33 [INFO]   Delay 4.4s...
+17:36:38 [INFO] [18/259]
+17:36:38 [INFO] >> Aletheia Threskeia (ID: sj-VORoAAAAJ)
+17:36:38 [INFO]     Fetch cstart=0 ...
+17:36:42 [INFO]     4 baris diproses | lolos filter: 4
+17:36:42 [INFO]    Paper 2021-2026: 4
+17:36:42 [INFO]   Delay 2.5s...
+17:36:45 [INFO] [19/259]
+17:36:45 [INFO] >> Andereas Pandu Setiawan (ID: GyIzG5MAAAAJ)
+17:36:45 [INFO]     Fetch cstart=0 ...
+17:36:49 [INFO]     60 baris diproses | lolos filter: 2
+17:36:49 [INFO]     Ketemu paper < 2021, stop pagination
+17:36:49 [INFO]    Paper 2021-2026: 2
+17:36:49 [INFO]   Delay 3.1s...
+17:36:52 [INFO] [20/259]
+17:36:52 [INFO] >> Andreas Handojo (ID: KUbgSxQAAAAJ)
+17:36:52 [INFO]     Fetch cstart=0 ...
+17:36:56 [INFO]     100 baris diproses | lolos filter: 30
+17:36:56 [INFO]     Ketemu paper < 2021, stop pagination
+17:36:56 [INFO]    Paper 2021-2026: 30
+17:36:56 [INFO]   Delay 4.2s...
+17:37:00 [INFO] [21/259]
+17:37:00 [INFO] >> Andri Suhartono (ID: Gnolt3oAAAAJ)
+17:37:00 [INFO]     Fetch cstart=0 ...
+17:37:05 [INFO]     6 baris diproses | lolos filter: 4
+17:37:05 [INFO]     Ketemu paper < 2021, stop pagination
+17:37:05 [INFO]    Paper 2021-2026: 4
+17:37:05 [INFO]   Delay 2.4s...
+17:37:08 [INFO] [22/259]
+17:37:08 [INFO] >> Angela Christysonia Tampubolon (ID: uzMrbfwAAAAJ)
+17:37:08 [INFO]     Fetch cstart=0 ...
+17:37:12 [INFO]     26 baris diproses | lolos filter: 4
+17:37:12 [INFO]     Ketemu paper < 2021, stop pagination
+17:37:12 [INFO]    Paper 2021-2026: 4
+17:37:12 [INFO]   Delay 2.4s...
+17:37:14 [INFO] [23/259]
+17:37:14 [INFO] >> Albert Christianto (ID: F-_Q9m4AAAAJ)
+17:37:14 [INFO]     Fetch cstart=0 ...
+17:37:19 [INFO]     3 baris diproses | lolos filter: 1
+17:37:19 [INFO]     Ketemu paper < 2021, stop pagination
+17:37:19 [INFO]    Paper 2021-2026: 1
+17:37:19 [INFO]   Delay 4.2s...
+17:37:23 [INFO] [24/259]
+17:37:23 [INFO] >> Alvin Nathaniel T (ID: gzSkmAcAAAAJ)
+17:37:23 [INFO]     Fetch cstart=0 ...
+17:37:26 [INFO]     16 baris diproses | lolos filter: 5
+17:37:26 [INFO]     Ketemu paper < 2021, stop pagination
+17:37:26 [INFO]    Paper 2021-2026: 5
+17:37:26 [INFO]   Delay 2.4s...
+17:37:28 [INFO] [25/259]
+17:37:28 [INFO] >> Andrian Dektisa H (ID: nYWjG4UAAAAJ)
+17:37:28 [INFO]     Fetch cstart=0 ...
+17:37:33 [INFO]     76 baris diproses | lolos filter: 16
+17:37:33 [INFO]     Ketemu paper < 2021, stop pagination
+17:37:33 [INFO]    Paper 2021-2026: 16
+17:37:33 [INFO]   Delay 3.6s...
+17:37:37 [INFO] [26/259]
+17:37:37 [INFO] >> Angela Jasmine Tanya Tjahyana (ID: 3C5JTLcAAAAJ)
+17:37:37 [INFO]     Fetch cstart=0 ...
+17:37:40 [INFO]     9 baris diproses | lolos filter: 6
+17:37:40 [INFO]     Ketemu paper < 2021, stop pagination
+17:37:40 [INFO]    Paper 2021-2026: 6
+17:37:40 [INFO]   Delay 3.3s...
+17:37:43 [INFO] [27/259]
+17:37:43 [INFO] >> Ani Wijayanti Suhartono (ID: yi67k28AAAAJ)
+17:37:43 [INFO]     Fetch cstart=0 ...
+17:37:46 [INFO]     62 baris diproses | lolos filter: 7
+17:37:46 [INFO]     Ketemu paper < 2021, stop pagination
+17:37:46 [INFO]    Paper 2021-2026: 7
+17:37:47 [INFO]   Delay 2.1s...
+17:37:49 [INFO] [28/259]
+17:37:49 [INFO] >> Aniendya Christianna (ID: ie4hkKIAAAAJ)
+17:37:49 [INFO]     Fetch cstart=0 ...
+17:37:53 [INFO]     90 baris diproses | lolos filter: 11
+17:37:53 [INFO]     Ketemu paper < 2021, stop pagination
+17:37:53 [INFO]    Paper 2021-2026: 11
+17:37:53 [INFO]   Delay 4.0s...
+17:37:57 [INFO] [29/259]
+17:37:57 [INFO] >> Anik Juniwati (ID: ZxLMXwMAAAAJ)
+17:37:57 [INFO]     Fetch cstart=0 ...
+17:37:59 [INFO]     25 baris diproses | lolos filter: 7
+17:37:59 [INFO]     Ketemu paper < 2021, stop pagination
+17:37:59 [INFO]    Paper 2021-2026: 7
+17:37:59 [INFO]   Delay 3.9s...
+17:38:03 [INFO] [30/259]
+17:38:03 [INFO] >> Antoni (ID: GJ1hgyYAAAAJ)
+17:38:03 [INFO]     Fetch cstart=0 ...
+17:38:08 [INFO]     100 baris diproses | lolos filter: 14
+17:38:08 [INFO]     Ketemu paper < 2021, stop pagination
+17:38:08 [INFO]    Paper 2021-2026: 14
+17:38:08 [INFO]   Delay 2.7s...
+17:38:11 [INFO] [31/259]
+17:38:11 [INFO] >> Aris Budhiyanto (ID: _jcTAasAAAAJ)
+17:38:11 [INFO]     Fetch cstart=0 ...
+17:38:14 [INFO]     20 baris diproses | lolos filter: 14
+17:38:14 [INFO]     Ketemu paper < 2021, stop pagination
+17:38:14 [INFO]    Paper 2021-2026: 14
+17:38:14 [INFO]   Delay 4.0s...
+17:38:18 [INFO] [32/259]
+17:38:18 [INFO] >> Aristarchus Pranayama K (ID: c0JbdsEAAAAJ)
+17:38:18 [INFO]     Fetch cstart=0 ...
+17:38:22 [INFO]     78 baris diproses | lolos filter: 25
+17:38:22 [INFO]     Ketemu paper < 2021, stop pagination
+17:38:22 [INFO]    Paper 2021-2026: 25
+17:38:22 [INFO]   Delay 2.9s...
+17:38:24 [INFO] [33/259]
+17:38:24 [INFO] >> Asthararianty (ID: f5i9DucAAAAJ)
+17:38:24 [INFO]     Fetch cstart=0 ...
+17:38:27 [INFO]     1 baris diproses | lolos filter: 0
+17:38:27 [INFO]     Ketemu paper < 2021, stop pagination
+17:38:27 [INFO]    Paper 2021-2026: 0
+17:38:27 [INFO]   Delay 3.5s...
+17:38:31 [INFO] [34/259]
+17:38:31 [INFO] >> ASTRI YOGATAMA (ID: h88rlUsAAAAJ)
+17:38:31 [INFO]     Fetch cstart=0 ...
+17:38:34 [INFO]     62 baris diproses | lolos filter: 50
+17:38:34 [INFO]     Ketemu paper < 2021, stop pagination
+17:38:34 [INFO]    Paper 2021-2026: 50
+17:38:34 [INFO]   Delay 3.8s...
+17:38:38 [INFO] [35/259]
+17:38:38 [INFO] >> Augustinus Simanjuntak (ID: jsLRwaYAAAAJ)
+17:38:38 [INFO]     Fetch cstart=0 ...
+17:38:41 [INFO]     38 baris diproses | lolos filter: 3
+17:38:41 [INFO]     Ketemu paper < 2021, stop pagination
+17:38:41 [INFO]    Paper 2021-2026: 3
+17:38:41 [INFO]   Delay 2.9s...
+17:38:44 [INFO] [36/259]
+17:38:44 [INFO] >> Benjamin Lumantarna (ID: iNrlHPUAAAAJ)
+17:38:44 [INFO]     Fetch cstart=0 ...
+17:38:47 [INFO]     70 baris diproses | lolos filter: 7
+17:38:47 [INFO]     Ketemu paper < 2021, stop pagination
+17:38:47 [INFO]    Paper 2021-2026: 7
+17:38:47 [INFO]   Delay 4.3s...
+17:38:51 [INFO] [37/259]
+17:38:51 [INFO] >> Bernadeth Vindi Januarisca (ID: EW3_rQsAAAAJ)
+17:38:51 [INFO]     Fetch cstart=0 ...
+17:38:56 [INFO]     6 baris diproses | lolos filter: 4
+17:38:56 [INFO]     Ketemu paper < 2021, stop pagination
+17:38:56 [INFO]    Paper 2021-2026: 4
+17:38:56 [INFO]   Delay 3.2s...
+17:38:59 [INFO] [38/259]
+17:38:59 [INFO] >> Bing Bedjo Tanudjaja (ID: 22Tg59IAAAAJ)
+17:38:59 [INFO]     Fetch cstart=0 ...
+17:39:04 [INFO]     100 baris diproses | lolos filter: 14
+17:39:04 [INFO]     Ketemu paper < 2021, stop pagination
+17:39:04 [INFO]    Paper 2021-2026: 14
+17:39:04 [INFO]   Delay 2.2s...
+17:39:07 [INFO] [39/259]
+17:39:07 [INFO] >> Bram Michael Wayne (ID: tsKYZQ4AAAAJ)
+17:39:07 [INFO]     Fetch cstart=0 ...
+17:39:11 [INFO]     5 baris diproses | lolos filter: 3
+17:39:11 [INFO]     Ketemu paper < 2021, stop pagination
+17:39:11 [INFO]    Paper 2021-2026: 3
+17:39:11 [INFO]   Delay 3.3s...
+17:39:14 [INFO] [40/259]
+17:39:14 [INFO] >> Bramasta Putra Redyantanu (ID: 3yEeFKYAAAAJ)
+17:39:14 [INFO]     Fetch cstart=0 ...
+17:39:19 [INFO]     53 baris diproses | lolos filter: 38
+17:39:19 [INFO]     Ketemu paper < 2021, stop pagination
+17:39:19 [INFO]    Paper 2021-2026: 38
+17:39:19 [INFO]   Delay 4.1s...
+17:39:23 [INFO] [41/259]
+17:39:23 [INFO] >> Budi Kurniawan (ID: iMYHmhEAAAAJ)
+17:39:23 [INFO]     Fetch cstart=0 ...
+17:39:25 [INFO]     22 baris diproses | lolos filter: 6
+17:39:25 [INFO]     Ketemu paper < 2021, stop pagination
+17:39:25 [INFO]    Paper 2021-2026: 6
+17:39:25 [INFO]   Delay 2.8s...
+17:39:28 [INFO] [42/259]
+17:39:28 [INFO] >> CHORY ANGELA WIJAYANTI (ID: AeSliaUAAAAJ)
+17:39:28 [INFO]     Fetch cstart=0 ...
+17:39:32 [INFO]     94 baris diproses | lolos filter: 59
+17:39:32 [INFO]     Ketemu paper < 2021, stop pagination
+17:39:32 [INFO]    Paper 2021-2026: 59
+17:39:32 [INFO]   Delay 3.3s...
+17:39:35 [INFO] [43/259]
+17:39:35 [INFO] >> Christine Wonoseputro (ID: 1PRl_tUAAAAJ)
+17:39:35 [INFO]     Fetch cstart=0 ...
+17:39:41 [INFO]     21 baris diproses | lolos filter: 6
+17:39:41 [INFO]     Ketemu paper < 2021, stop pagination
+17:39:41 [INFO]    Paper 2021-2026: 6
+17:39:41 [INFO]   Delay 3.6s...
+17:39:44 [INFO] [44/259]
+17:39:44 [INFO] >> Cilcia Kusumastuti (ID: uyzsxGoAAAAJ)
+17:39:44 [INFO]     Fetch cstart=0 ...
+17:39:49 [INFO]     35 baris diproses | lolos filter: 12
+17:39:49 [INFO]     Ketemu paper < 2021, stop pagination
+17:39:49 [INFO]    Paper 2021-2026: 12
+17:39:49 [INFO]   Delay 4.1s...
+17:39:53 [INFO] [45/259]
+17:39:53 [INFO] >> Cindy Muljosumarto (ID: wdBlE4gAAAAJ)
+17:39:53 [INFO]     Fetch cstart=0 ...
+17:39:59 [INFO]     49 baris diproses | lolos filter: 13
+17:39:59 [INFO]     Ketemu paper < 2021, stop pagination
+17:39:59 [INFO]    Paper 2021-2026: 13
+17:39:59 [INFO]   Delay 4.7s...
+17:40:04 [INFO] [46/259]
+17:40:04 [INFO] >> Cyntia Puspa Pitaloka (ID: lUEh4G4AAAAJ)
+17:40:04 [INFO]     Fetch cstart=0 ...
+17:40:09 [INFO]     15 baris diproses | lolos filter: 12
+17:40:09 [INFO]    Paper 2021-2026: 12
+17:40:09 [INFO]   Delay 2.1s...
+17:40:11 [INFO] [47/259]
+17:40:11 [INFO] >> Dani Puspitasari (ID: nKBpad4AAAAJ)
+17:40:11 [INFO]     Fetch cstart=0 ...
+17:40:14 [INFO]     21 baris diproses | lolos filter: 19
+17:40:14 [INFO]     Ketemu paper < 2021, stop pagination
+17:40:14 [INFO]    Paper 2021-2026: 19
+17:40:14 [INFO]   Delay 3.1s...
+17:40:17 [INFO] [48/259]
+17:40:17 [INFO] >> DANIEL BUDIANA (ID: YCc1kuYAAAAJ)
+17:40:17 [INFO]     Fetch cstart=0 ...
+17:40:25 [INFO]     49 baris diproses | lolos filter: 32
+17:40:25 [INFO]     Ketemu paper < 2021, stop pagination
+17:40:25 [INFO]    Paper 2021-2026: 32
+17:40:25 [INFO]   Delay 4.5s...
+17:40:30 [INFO] [49/259]
+17:40:30 [INFO] >> Daniel Tjandra (ID: io79XMIAAAAJ)
+17:40:30 [INFO]     Fetch cstart=0 ...
+17:40:32 [INFO]     67 baris diproses | lolos filter: 12
+17:40:32 [INFO]     Ketemu paper < 2021, stop pagination
+17:40:32 [INFO]    Paper 2021-2026: 12
+17:40:32 [INFO]   Delay 4.4s...
+17:40:37 [INFO] [50/259]
+17:40:37 [INFO] >> Danny Santoso Mintorogo (ID: Blf6KCwAAAAJ)
+17:40:37 [INFO]     Fetch cstart=0 ...
+17:40:42 [INFO]     50 baris diproses | lolos filter: 12
+17:40:42 [INFO]     Ketemu paper < 2021, stop pagination
+17:40:42 [INFO]    Paper 2021-2026: 12
+17:40:42 [INFO]   Delay 3.0s...
+17:40:45 [INFO] [51/259]
+17:40:45 [INFO] >> David Christianto (ID: lOdsc90AAAAJ)
+17:40:45 [INFO]     Fetch cstart=0 ...
+17:40:54 [INFO]     3 baris diproses | lolos filter: 2
+17:40:54 [INFO]     Ketemu paper < 2021, stop pagination
+17:40:54 [INFO]    Paper 2021-2026: 2
+17:40:54 [INFO]   Delay 2.6s...
+17:40:56 [INFO] [52/259]
+17:40:56 [INFO] >> David Kristianto (ID: cj33DRMAAAAJ)
+17:40:56 [INFO]     Fetch cstart=0 ...
+17:41:06 [INFO]     9 baris diproses | lolos filter: 8
+17:41:06 [INFO]     Ketemu paper < 2021, stop pagination
+17:41:06 [INFO]    Paper 2021-2026: 8
+17:41:06 [INFO]   Delay 4.8s...
+17:41:11 [INFO] [53/259]
+17:41:11 [INFO] >> Debora Anne Yang Aysia (ID: KXrEBfAAAAAJ)
+17:41:11 [INFO]     Fetch cstart=0 ...
+17:41:14 [INFO]     51 baris diproses | lolos filter: 19
+17:41:14 [INFO]     Ketemu paper < 2021, stop pagination
+17:41:14 [INFO]    Paper 2021-2026: 19
+17:41:14 [INFO]   Delay 3.0s...
+17:41:17 [INFO] [54/259]
+17:41:17 [INFO] >> DEBORAH CHRISTINE WIDJAJA (ID: JGQIW34AAAAJ)
+17:41:17 [INFO]     Fetch cstart=0 ...
+17:41:21 [INFO]     76 baris diproses | lolos filter: 12
+17:41:21 [INFO]     Ketemu paper < 2021, stop pagination
+17:41:21 [INFO]    Paper 2021-2026: 12
+17:41:21 [INFO]   Delay 3.5s...
+17:41:25 [INFO] [55/259]
+17:41:25 [INFO] >> DESI YOANITA (ID: HbEIEXIAAAAJ)
+17:41:25 [INFO]     Fetch cstart=0 ...
+17:41:30 [INFO]     52 baris diproses | lolos filter: 20
+17:41:30 [INFO]     Ketemu paper < 2021, stop pagination
+17:41:30 [INFO]    Paper 2021-2026: 20
+17:41:30 [INFO]   Delay 4.7s...
+17:41:35 [INFO] [56/259]
+17:41:35 [INFO] >> Devi Destiani Andilas (ID: 7qe_Se4AAAAJ)
+17:41:35 [INFO]     Fetch cstart=0 ...
+17:41:39 [INFO]     17 baris diproses | lolos filter: 5
+17:41:39 [INFO]     Ketemu paper < 2021, stop pagination
+17:41:39 [INFO]    Paper 2021-2026: 5
+17:41:39 [INFO]   Delay 3.2s...
+17:41:42 [INFO] [57/259]
+17:41:42 [INFO] >> Devie (ID: ZmPbJo0AAAAJ)
+17:41:42 [INFO]     Fetch cstart=0 ...
+17:41:45 [INFO]     16 baris diproses | lolos filter: 0
+17:41:45 [INFO]     Ketemu paper < 2021, stop pagination
+17:41:45 [INFO]    Paper 2021-2026: 0
+17:41:45 [INFO]   Delay 3.0s...
+17:41:48 [INFO] [58/259]
+17:41:48 [INFO] >> Dewi Pertiwi (ID: UeKwa0MAAAAJ)
+17:41:48 [INFO]     Fetch cstart=0 ...
+17:41:51 [INFO]     100 baris diproses | lolos filter: 100
+17:41:54 [INFO]     Fetch cstart=100 ...
+17:42:03 [INFO]     88 baris diproses | lolos filter: 104
+17:42:03 [INFO]     Ketemu paper < 2021, stop pagination
+17:42:03 [INFO]    Paper 2021-2026: 104
+17:42:03 [INFO]   Delay 3.4s...
+17:42:06 [INFO] [59/259]
+17:42:06 [INFO] >> Dhyah Harjanti (ID: FXOKpKIAAAAJ)
+17:42:06 [INFO]     Fetch cstart=0 ...
+17:42:12 [INFO]     100 baris diproses | lolos filter: 43
+17:42:12 [INFO]     Ketemu paper < 2021, stop pagination
+17:42:12 [INFO]    Paper 2021-2026: 43
+17:42:12 [INFO]   Delay 4.1s...
+17:42:17 [INFO] [60/259]
+17:42:17 [INFO] >> Dibya Adipranata Hody (ID: 5R553ZMAAAAJ)
+17:42:17 [INFO]     Fetch cstart=0 ...
+17:42:19 [INFO]     3 baris diproses | lolos filter: 3
+17:42:19 [INFO]    Paper 2021-2026: 3
+17:42:19 [INFO]   Delay 2.2s...
+17:42:21 [INFO] [61/259]
+17:42:21 [INFO] >> Didik Wahjudi (ID: qjkAD34AAAAJ)
+17:42:21 [INFO]     Fetch cstart=0 ...
+17:42:25 [INFO]     69 baris diproses | lolos filter: 12
+17:42:25 [INFO]     Ketemu paper < 2021, stop pagination
+17:42:25 [INFO]    Paper 2021-2026: 12
+17:42:25 [INFO]   Delay 3.2s...
+17:42:28 [INFO] [62/259]
+17:42:28 [INFO] >> Djoni Haryadi Setiabudi (ID: K8Ze1_QAAAAJ)
+17:42:28 [INFO]     Fetch cstart=0 ...
+17:42:33 [INFO]     100 baris diproses | lolos filter: 18
+17:42:33 [INFO]     Ketemu paper < 2021, stop pagination
+17:42:33 [INFO]    Paper 2021-2026: 18
+17:42:33 [INFO]   Delay 4.5s...
+17:42:37 [INFO] [63/259]
+17:42:37 [INFO] >> Djwantoro Hardjito (ID: ih679EwAAAAJ)
+17:42:37 [INFO]     Fetch cstart=0 ...
+17:42:41 [INFO]     100 baris diproses | lolos filter: 30
+17:42:41 [INFO]     Ketemu paper < 2021, stop pagination
+17:42:41 [INFO]    Paper 2021-2026: 30
+17:42:41 [INFO]   Delay 3.3s...
+17:42:44 [INFO] [64/259]
+17:42:44 [INFO] >> Doddy Prayogo (ID: Pon2Rx4AAAAJ)
+17:42:44 [INFO]     Fetch cstart=0 ...
+17:42:47 [INFO]     100 baris diproses | lolos filter: 36
+17:42:47 [INFO]     Ketemu paper < 2021, stop pagination
+17:42:47 [INFO]    Paper 2021-2026: 36
+17:42:47 [INFO]   Delay 3.6s...
+17:42:51 [INFO] [65/259]
+17:42:51 [INFO] >> Dr Sienny Thio (ID: DOdDeh8AAAAJ)
+17:42:51 [INFO]     Fetch cstart=0 ...
+17:42:55 [INFO]     59 baris diproses | lolos filter: 25
+17:42:55 [INFO]     Ketemu paper < 2021, stop pagination
+17:42:55 [INFO]    Paper 2021-2026: 25
+17:42:55 [INFO]   Delay 5.0s...
+17:43:00 [INFO] [66/259]
+17:43:00 [INFO] >> Dwi Setiawan (ID: JPrwPfwAAAAJ)
+17:43:00 [INFO]     Fetch cstart=0 ...
+17:43:05 [INFO]     82 baris diproses | lolos filter: 45
+17:43:05 [INFO]     Ketemu paper < 2021, stop pagination
+17:43:05 [INFO]    Paper 2021-2026: 45
+17:43:05 [INFO]   Delay 3.3s...
+17:43:09 [INFO] [67/259]
+17:43:09 [INFO] >> EDWIN JAPARIANTO (ID: v3FXC1cAAAAJ)
+17:43:09 [INFO]     Fetch cstart=0 ...
+17:43:14 [INFO]     48 baris diproses | lolos filter: 13
+17:43:14 [INFO]     Ketemu paper < 2021, stop pagination
+17:43:14 [INFO]    Paper 2021-2026: 13
+17:43:14 [INFO]   Delay 3.7s...
+17:43:18 [INFO] [68/259]
+17:43:18 [INFO] >> Ekadewi Anggraini Handoyo (ID: SXZUyLYAAAAJ)
+17:43:18 [INFO]     Fetch cstart=0 ...
+17:43:20 [INFO]     63 baris diproses | lolos filter: 10
+17:43:20 [INFO]     Ketemu paper < 2021, stop pagination
+17:43:20 [INFO]    Paper 2021-2026: 10
+17:43:20 [INFO]   Delay 2.6s...
+17:43:23 [INFO] [69/259]
+17:43:23 [INFO] >> Elisa Christiana (ID: tJpdq0YAAAAJ)
+17:43:23 [INFO]     Fetch cstart=0 ...
+17:43:26 [INFO]     55 baris diproses | lolos filter: 30
+17:43:26 [INFO]     Ketemu paper < 2021, stop pagination
+17:43:26 [INFO]    Paper 2021-2026: 30
+17:43:26 [INFO]   Delay 2.9s...
+17:43:29 [INFO] [70/259]
+17:43:29 [INFO] >> Elisa Tjondro (ID: nUgsEucAAAAJ)
+17:43:29 [INFO]     Fetch cstart=0 ...
+17:43:32 [INFO]     54 baris diproses | lolos filter: 22
+17:43:32 [INFO]     Ketemu paper < 2021, stop pagination
+17:43:32 [INFO]    Paper 2021-2026: 22
+17:43:32 [INFO]   Delay 2.1s...
+17:43:34 [INFO] [71/259]
+17:43:34 [INFO] >> Elisabeth Christine Yuwono (ID: LUt5VIAAAAAJ)
+17:43:34 [INFO]     Fetch cstart=0 ...
+17:43:42 [INFO]     89 baris diproses | lolos filter: 11
+17:43:42 [INFO]     Ketemu paper < 2021, stop pagination
+17:43:42 [INFO]    Paper 2021-2026: 11
+17:43:42 [INFO]   Delay 4.5s...
+17:43:46 [INFO] [72/259]
+17:43:46 [INFO] >> Elvina Wijaya (ID: qn3mA30AAAAJ)
+17:43:46 [INFO]     Fetch cstart=0 ...
+17:43:49 [INFO]     27 baris diproses | lolos filter: 24
+17:43:49 [INFO]     Ketemu paper < 2021, stop pagination
+17:43:49 [INFO]    Paper 2021-2026: 24
+17:43:49 [INFO]   Delay 2.6s...
+17:43:51 [INFO] [73/259]
+17:43:51 [INFO] >> Emmy Hosea (ID: dBw1jloAAAAJ)
+17:43:51 [INFO]     Fetch cstart=0 ...
+17:43:56 [INFO]     21 baris diproses | lolos filter: 4
+17:43:56 [INFO]     Ketemu paper < 2021, stop pagination
+17:43:56 [INFO]    Paper 2021-2026: 4
+17:43:56 [INFO]   Delay 4.1s...
+17:44:00 [INFO] [74/259]
+17:44:00 [INFO] >> ENDO WIJAYA KARTIKA (ID: -sZJOTUAAAAJ)
+17:44:00 [INFO]     Fetch cstart=0 ...
+17:44:03 [INFO]     60 baris diproses | lolos filter: 16
+17:44:03 [INFO]     Ketemu paper < 2021, stop pagination
+17:44:03 [INFO]    Paper 2021-2026: 16
+17:44:03 [INFO]   Delay 4.6s...
+17:44:07 [INFO] [75/259]
+17:44:07 [INFO] >> Erandaru (ID: hPSabkIAAAAJ)
+17:44:07 [INFO]     Fetch cstart=0 ...
+17:44:10 [INFO]     23 baris diproses | lolos filter: 6
+17:44:10 [INFO]     Ketemu paper < 2021, stop pagination
+17:44:10 [INFO]    Paper 2021-2026: 6
+17:44:10 [INFO]   Delay 2.8s...
+17:44:13 [INFO] [76/259]
+17:44:13 [INFO] >> Eric Hartono Tedyanto (ID: TOrhLDkAAAAJ)
+17:44:13 [INFO]     Fetch cstart=0 ...
+17:44:16 [INFO]     31 baris diproses | lolos filter: 21
+17:44:16 [INFO]     Ketemu paper < 2021, stop pagination
+17:44:16 [INFO]    Paper 2021-2026: 21
+17:44:16 [INFO]   Delay 2.7s...
+17:44:19 [INFO] [77/259]
+17:44:19 [INFO] >> Esti Asih Nurdiah (ID: aGmPai4AAAAJ)
+17:44:19 [INFO]     Fetch cstart=0 ...
+17:44:21 [INFO]     19 baris diproses | lolos filter: 5
+17:44:21 [INFO]     Ketemu paper < 2021, stop pagination
+17:44:21 [INFO]    Paper 2021-2026: 5
+17:44:21 [INFO]   Delay 4.2s...
+17:44:26 [INFO] [78/259]
+17:44:26 [INFO] >> Eunike Kristi Julistiono (ID: kz8wdRgAAAAJ)
+17:44:26 [INFO]     Fetch cstart=0 ...
+17:44:30 [INFO]     18 baris diproses | lolos filter: 7
+17:44:30 [INFO]     Ketemu paper < 2021, stop pagination
+17:44:30 [INFO]    Paper 2021-2026: 7
+17:44:31 [INFO]   Delay 2.5s...
+17:44:33 [INFO] [79/259]
+17:44:33 [INFO] >> Evelyn (ID: 1AXwbJUAAAAJ)
+17:44:33 [INFO]     Fetch cstart=0 ...
+17:44:36 [INFO]     33 baris diproses | lolos filter: 16
+17:44:36 [INFO]     Ketemu paper < 2021, stop pagination
+17:44:36 [INFO]    Paper 2021-2026: 16
+17:44:36 [INFO]   Delay 3.0s...
+17:44:39 [INFO] [80/259]
+17:44:39 [INFO] >> Fandi Dwiputra Suprianto (ID: _3hhgiMAAAAJ)
+17:44:39 [INFO]     Fetch cstart=0 ...
+17:44:43 [INFO]     64 baris diproses | lolos filter: 11
+17:44:43 [INFO]     Ketemu paper < 2021, stop pagination
+17:44:43 [INFO]    Paper 2021-2026: 11
+17:44:44 [INFO]   Delay 5.0s...
+17:44:49 [INFO] [81/259]
+17:44:49 [INFO] >> FANNY LESMANA (ID: qzg0kdAAAAAJ)
+17:44:49 [INFO]     Fetch cstart=0 ...
+17:44:54 [INFO]     74 baris diproses | lolos filter: 41
+17:44:54 [INFO]     Ketemu paper < 2021, stop pagination
+17:44:54 [INFO]    Paper 2021-2026: 41
+17:44:54 [INFO]   Delay 2.9s...
+17:44:57 [INFO] [82/259]
+17:44:57 [INFO] >> Felecia (ID: DWHa6hQAAAAJ)
+17:44:57 [INFO]     Fetch cstart=0 ...
+17:45:03 [INFO]     50 baris diproses | lolos filter: 25
+17:45:03 [INFO]     Ketemu paper < 2021, stop pagination
+17:45:03 [INFO]    Paper 2021-2026: 25
+17:45:03 [INFO]   Delay 2.8s...
+17:45:06 [INFO] [83/259]
+17:45:06 [INFO] >> FELICIA GOENAWAN (ID: DDtVCLIAAAAJ)
+17:45:06 [INFO]     Fetch cstart=0 ...
+17:45:09 [INFO]     78 baris diproses | lolos filter: 52
+17:45:09 [INFO]     Ketemu paper < 2021, stop pagination
+17:45:09 [INFO]    Paper 2021-2026: 52
+17:45:09 [INFO]   Delay 2.3s...
+17:45:11 [INFO] [84/259]
+17:45:11 [INFO] >> Felix Pasila (ID: tZbumnkAAAAJ)
+17:45:11 [INFO]     Fetch cstart=0 ...
+17:45:15 [INFO]     90 baris diproses | lolos filter: 12
+17:45:15 [INFO]     Ketemu paper < 2021, stop pagination
+17:45:15 [INFO]    Paper 2021-2026: 12
+17:45:15 [INFO]   Delay 4.9s...
+17:45:20 [INFO] [85/259]
+17:45:20 [INFO] >> Feny Elsiana (ID: 5MZiQNoAAAAJ)
+17:45:20 [INFO]     Fetch cstart=0 ...
+17:45:23 [INFO]     27 baris diproses | lolos filter: 16
+17:45:23 [INFO]     Ketemu paper < 2021, stop pagination
+17:45:23 [INFO]    Paper 2021-2026: 16
+17:45:24 [INFO]   Delay 4.0s...
+17:45:28 [INFO] [86/259]
+17:45:28 [INFO] >> Ferdinand Hadinata (ID: yjMeetoAAAAJ)
+17:45:28 [INFO]     Fetch cstart=0 ...
+17:45:31 [INFO]     4 baris diproses | lolos filter: 2
+17:45:31 [INFO]     Ketemu paper < 2021, stop pagination
+17:45:31 [INFO]    Paper 2021-2026: 2
+17:45:31 [INFO]   Delay 3.7s...
+17:45:34 [INFO] [87/259]
+17:45:34 [INFO] >> Ferry Jaolis (ID: 1fywYmAAAAAJ)
+17:45:34 [INFO]     Fetch cstart=0 ...
+17:45:38 [INFO]     36 baris diproses | lolos filter: 26
+17:45:38 [INFO]     Ketemu paper < 2021, stop pagination
+17:45:38 [INFO]    Paper 2021-2026: 26
+17:45:38 [INFO]   Delay 2.1s...
+17:45:40 [INFO] [88/259]
+17:45:40 [INFO] >> FLORA DEBORA FLORIS (ID: fylFCeEAAAAJ)
+17:45:40 [INFO]     Fetch cstart=0 ...
+17:45:46 [INFO]     70 baris diproses | lolos filter: 26
+17:45:46 [INFO]     Ketemu paper < 2021, stop pagination
+17:45:46 [INFO]    Paper 2021-2026: 26
+17:45:46 [INFO]   Delay 3.7s...
+17:45:50 [INFO] [89/259]
+17:45:50 [INFO] >> Foedjiawati (ID: UQpBQPkAAAAJ)
+17:45:50 [INFO]     Fetch cstart=0 ...
+17:45:54 [INFO]     17 baris diproses | lolos filter: 8
+17:45:54 [INFO]     Ketemu paper < 2021, stop pagination
+17:45:54 [INFO]    Paper 2021-2026: 8
+17:45:54 [INFO]   Delay 5.0s...
+17:45:59 [INFO] [90/259]
+17:45:59 [INFO] >> Franky Boentolo (ID: 978U-DUAAAAJ)
+17:45:59 [INFO]     Fetch cstart=0 ...
+17:46:03 [INFO]     8 baris diproses | lolos filter: 6
+17:46:03 [INFO]     Ketemu paper < 2021, stop pagination
+17:46:03 [INFO]    Paper 2021-2026: 6
+17:46:03 [INFO]   Delay 2.8s...
+17:46:06 [INFO] [91/259]
+17:46:06 [INFO] >> FRANSISCA ANDREANI (ID: W4IDJvMAAAAJ)
+17:46:06 [INFO]     Fetch cstart=0 ...
+17:46:09 [INFO]     100 baris diproses | lolos filter: 27
+17:46:09 [INFO]     Ketemu paper < 2021, stop pagination
+17:46:09 [INFO]    Paper 2021-2026: 27
+17:46:09 [INFO]   Delay 2.0s...
+17:46:12 [INFO] [92/259]
+17:46:12 [INFO] >> Grace Mulyono (ID: uB-e3l4AAAAJ)
+17:46:12 [INFO]     Fetch cstart=0 ...
+17:46:17 [INFO]     58 baris diproses | lolos filter: 6
+17:46:17 [INFO]     Ketemu paper < 2021, stop pagination
+17:46:17 [INFO]    Paper 2021-2026: 6
+17:46:17 [INFO]   Delay 2.5s...
+17:46:20 [INFO] [93/259]
+17:46:20 [INFO] >> Gregorius Satia Budhi (ID: a6-Tvz8AAAAJ)
+17:46:20 [INFO]     Fetch cstart=0 ...
+17:46:27 [INFO]     100 baris diproses | lolos filter: 21
+17:46:27 [INFO]     Ketemu paper < 2021, stop pagination
+17:46:27 [INFO]    Paper 2021-2026: 21
+17:46:27 [INFO]   Delay 3.3s...
+17:46:30 [INFO] [94/259]
+17:46:30 [INFO] >> Gunawan Tanuwidjaja (ID: z4lHZPYAAAAJ)
+17:46:30 [INFO]     Fetch cstart=0 ...
+17:46:33 [INFO]     100 baris diproses | lolos filter: 13
+17:46:33 [INFO]     Ketemu paper < 2021, stop pagination
+17:46:33 [INFO]    Paper 2021-2026: 13
+17:46:33 [INFO]   Delay 4.2s...
+17:46:37 [INFO] [95/259]
+17:46:37 [INFO] >> Handry Khoswanto (ID: bsDdD84AAAAJ)
+17:46:37 [INFO]     Fetch cstart=0 ...
+17:46:41 [INFO]     81 baris diproses | lolos filter: 22
+17:46:41 [INFO]     Ketemu paper < 2021, stop pagination
+17:46:41 [INFO]    Paper 2021-2026: 22
+17:46:41 [INFO]   Delay 2.8s...
+17:46:43 [INFO] [96/259]
+17:46:43 [INFO] >> Handy Wicaksono (ID: Z9-D_dkAAAAJ)
+17:46:43 [INFO]     Fetch cstart=0 ...
+17:46:47 [INFO]     72 baris diproses | lolos filter: 19
+17:46:47 [INFO]     Ketemu paper < 2021, stop pagination
+17:46:47 [INFO]    Paper 2021-2026: 19
+17:46:47 [INFO]   Delay 2.5s...
+17:46:49 [INFO] [97/259]
+17:46:49 [INFO] >> Hanjaya Siaputra (ID: WCyXuA8AAAAJ)
+17:46:49 [INFO]     Fetch cstart=0 ...
+18:18:33 [INFO] Token  : 0824df47***********************************
+18:18:33 [INFO] Filter : tahun 2021-2026
+18:18:33 [INFO] Dosen valid: 259 dari 259
+18:18:33 [INFO] [1/259] SKIP: Adelina Proboyo
+18:18:33 [INFO] [2/259] SKIP: Adhityawati Kusumawardhani
+18:18:33 [INFO] [3/259] SKIP: Adi Santosa
+18:18:33 [INFO] [4/259] SKIP: Adi Wibowo
+18:18:33 [INFO] [5/259] SKIP: ADRIANA APRILIA
+18:18:33 [INFO] [6/259] SKIP: Adwin Surja Atmadja
+18:18:33 [INFO] [7/259] SKIP: Agung Harianto
+18:18:33 [INFO] [8/259] SKIP: Agus Arianto Toly
+18:18:33 [INFO] [9/259] SKIP: Agus Dwi Hariyanto
+18:18:33 [INFO] [10/259] SKIP: AGUSLY IRAWAN ARITONANG
+18:18:33 [INFO] [11/259] SKIP: Agustinus Noertjahyana
+18:18:33 [INFO] [12/259] SKIP: Alan Darmasaputra
+18:18:33 [INFO] [13/259] SKIP: Alexander Setiawan
+18:18:33 [INFO] [14/259] SKIP: Alpin Gadman Markali
+18:18:33 [INFO] [15/259] SKIP: Altrerosje Asri
+18:18:33 [INFO] [16/259] SKIP: Ambrosius Matthew Junius Reynaldo
+18:18:33 [INFO] [17/259] SKIP: Anang Tri Wahyudi
+18:18:33 [INFO] [18/259] SKIP: Aletheia Threskeia
+18:18:33 [INFO] [19/259] SKIP: Andereas Pandu Setiawan
+18:18:33 [INFO] [20/259] SKIP: Andreas Handojo
+18:18:33 [INFO] [21/259] SKIP: Andri Suhartono
+18:18:33 [INFO] [22/259] SKIP: Angela Christysonia Tampubolon
+18:18:33 [INFO] [23/259] SKIP: Albert Christianto
+18:18:33 [INFO] [24/259] SKIP: Alvin Nathaniel T
+18:18:33 [INFO] [25/259] SKIP: Andrian Dektisa H
+18:18:33 [INFO] [26/259] SKIP: Angela Jasmine Tanya Tjahyana
+18:18:33 [INFO] [27/259] SKIP: Ani Wijayanti Suhartono
+18:18:33 [INFO] [28/259] SKIP: Aniendya Christianna
+18:18:33 [INFO] [29/259] SKIP: Anik Juniwati
+18:18:33 [INFO] [30/259] SKIP: Antoni
+18:18:33 [INFO] [31/259] SKIP: Aris Budhiyanto
+18:18:33 [INFO] [32/259] SKIP: Aristarchus Pranayama K
+18:18:33 [INFO] [33/259] SKIP: Asthararianty
+18:18:33 [INFO] [34/259] SKIP: ASTRI YOGATAMA
+18:18:33 [INFO] [35/259] SKIP: Augustinus Simanjuntak
+18:18:33 [INFO] [36/259] SKIP: Benjamin Lumantarna
+18:18:33 [INFO] [37/259] SKIP: Bernadeth Vindi Januarisca
+18:18:33 [INFO] [38/259] SKIP: Bing Bedjo Tanudjaja
+18:18:33 [INFO] [39/259] SKIP: Bram Michael Wayne
+18:18:33 [INFO] [40/259] SKIP: Bramasta Putra Redyantanu
+18:18:33 [INFO] [41/259] SKIP: Budi Kurniawan
+18:18:33 [INFO] [42/259] SKIP: CHORY ANGELA WIJAYANTI
+18:18:33 [INFO] [43/259] SKIP: Christine Wonoseputro
+18:18:33 [INFO] [44/259] SKIP: Cilcia Kusumastuti
+18:18:33 [INFO] [45/259] SKIP: Cindy Muljosumarto
+18:18:33 [INFO] [46/259] SKIP: Cyntia Puspa Pitaloka
+18:18:33 [INFO] [47/259] SKIP: Dani Puspitasari
+18:18:33 [INFO] [48/259] SKIP: DANIEL BUDIANA
+18:18:33 [INFO] [49/259] SKIP: Daniel Tjandra
+18:18:33 [INFO] [50/259] SKIP: Danny Santoso Mintorogo
+18:18:33 [INFO] [51/259] SKIP: David Christianto
+18:18:33 [INFO] [52/259] SKIP: David Kristianto
+18:18:33 [INFO] [53/259] SKIP: Debora Anne Yang Aysia
+18:18:33 [INFO] [54/259] SKIP: DEBORAH CHRISTINE WIDJAJA
+18:18:33 [INFO] [55/259] SKIP: DESI YOANITA
+18:18:33 [INFO] [56/259] SKIP: Devi Destiani Andilas
+18:18:33 [INFO] [57/259] SKIP: Devie
+18:18:33 [INFO] [58/259] SKIP: Dewi Pertiwi
+18:18:33 [INFO] [59/259] SKIP: Dhyah Harjanti
+18:18:33 [INFO] [60/259] SKIP: Dibya Adipranata Hody
+18:18:33 [INFO] [61/259] SKIP: Didik Wahjudi
+18:18:33 [INFO] [62/259] SKIP: Djoni Haryadi Setiabudi
+18:18:33 [INFO] [63/259] SKIP: Djwantoro Hardjito
+18:18:33 [INFO] [64/259] SKIP: Doddy Prayogo
+18:18:33 [INFO] [65/259] SKIP: Dr Sienny Thio
+18:18:33 [INFO] [66/259] SKIP: Dwi Setiawan
+18:18:33 [INFO] [67/259] SKIP: EDWIN JAPARIANTO
+18:18:33 [INFO] [68/259] SKIP: Ekadewi Anggraini Handoyo
+18:18:33 [INFO] [69/259] SKIP: Elisa Christiana
+18:18:33 [INFO] [70/259] SKIP: Elisa Tjondro
+18:18:33 [INFO] [71/259] SKIP: Elisabeth Christine Yuwono
+18:18:33 [INFO] [72/259] SKIP: Elvina Wijaya
+18:18:33 [INFO] [73/259] SKIP: Emmy Hosea
+18:18:33 [INFO] [74/259] SKIP: ENDO WIJAYA KARTIKA
+18:18:33 [INFO] [75/259] SKIP: Erandaru
+18:18:33 [INFO] [76/259] SKIP: Eric Hartono Tedyanto
+18:18:33 [INFO] [77/259] SKIP: Esti Asih Nurdiah
+18:18:33 [INFO] [78/259] SKIP: Eunike Kristi Julistiono
+18:18:33 [INFO] [79/259] SKIP: Evelyn
+18:18:33 [INFO] [80/259] SKIP: Fandi Dwiputra Suprianto
+18:18:33 [INFO] [81/259] SKIP: FANNY LESMANA
+18:18:33 [INFO] [82/259] SKIP: Felecia
+18:18:33 [INFO] [83/259] SKIP: FELICIA GOENAWAN
+18:18:33 [INFO] [84/259] SKIP: Felix Pasila
+18:18:33 [INFO] [85/259] SKIP: Feny Elsiana
+18:18:33 [INFO] [86/259] SKIP: Ferdinand Hadinata
+18:18:33 [INFO] [87/259] SKIP: Ferry Jaolis
+18:18:33 [INFO] [88/259] SKIP: FLORA DEBORA FLORIS
+18:18:33 [INFO] [89/259] SKIP: Foedjiawati
+18:18:33 [INFO] [90/259] SKIP: Franky Boentolo
+18:18:33 [INFO] [91/259] SKIP: FRANSISCA ANDREANI
+18:18:33 [INFO] [92/259] SKIP: Grace Mulyono
+18:18:33 [INFO] [93/259] SKIP: Gregorius Satia Budhi
+18:18:33 [INFO] [94/259] SKIP: Gunawan Tanuwidjaja
+18:18:33 [INFO] [95/259] SKIP: Handry Khoswanto
+18:18:33 [INFO] [96/259] SKIP: Handy Wicaksono
+18:18:33 [INFO] [97/259]
+18:18:33 [INFO] >> Hanjaya Siaputra (ID: WCyXuA8AAAAJ)
+18:18:33 [INFO]     Fetch cstart=0 ...
+18:18:39 [INFO]     14 baris diproses | lolos filter: 1
+18:18:39 [INFO]     Ketemu paper < 2021, stop pagination
+18:18:39 [INFO]    Paper 2021-2026: 1
+18:18:39 [INFO]   Delay 4.6s...
+18:18:44 [INFO] [98/259]
+18:18:44 [INFO] >> Hanny Hosiana Tumbelaka (ID: DI2qCPgAAAAJ)
+18:18:44 [INFO]     Fetch cstart=0 ...
+18:18:48 [INFO]     59 baris diproses | lolos filter: 14
+18:18:48 [INFO]     Ketemu paper < 2021, stop pagination
+18:18:48 [INFO]    Paper 2021-2026: 14
+18:18:48 [INFO]   Delay 4.1s...
+18:18:52 [INFO] [99/259]
+18:18:52 [INFO] >> Hans Juwiantho (ID: ai27V-kAAAAJ)
+18:18:52 [INFO]     Fetch cstart=0 ...
+18:18:57 [INFO]     14 baris diproses | lolos filter: 10
+18:18:57 [INFO]     Ketemu paper < 2021, stop pagination
+18:18:57 [INFO]    Paper 2021-2026: 10
+18:18:57 [INFO]   Delay 4.3s...
+18:19:01 [INFO] [100/259]
+18:19:01 [INFO] >> Hariyo Priambudi Setyo Pratomo (ID: np-1H-8AAAAJ)
+18:19:01 [INFO]     Fetch cstart=0 ...
+18:19:04 [INFO]     17 baris diproses | lolos filter: 8
+18:19:04 [INFO]     Ketemu paper < 2021, stop pagination
+18:19:04 [INFO]    Paper 2021-2026: 8
+18:19:04 [INFO]   Delay 3.7s...
+18:19:08 [INFO] [101/259]
+18:19:08 [INFO] >> Hatane Semuel (ID: uSA4vUUAAAAJ)
+18:19:08 [INFO]     Fetch cstart=0 ...
+18:19:11 [INFO]     100 baris diproses | lolos filter: 25
+18:19:11 [INFO]     Ketemu paper < 2021, stop pagination
+18:19:11 [INFO]    Paper 2021-2026: 25
+18:19:11 [INFO]   Delay 3.8s...
+18:19:15 [INFO] [102/259]
+18:19:15 [INFO] >> Hedy Constancia Indrani (ID: IVP5KZwAAAAJ)
+18:19:15 [INFO]     Fetch cstart=0 ...
+18:19:18 [INFO]     53 baris diproses | lolos filter: 11
+18:19:18 [INFO]     Ketemu paper < 2021, stop pagination
+18:19:18 [INFO]    Paper 2021-2026: 11
+18:19:18 [INFO]   Delay 4.6s...
+18:19:23 [INFO] [103/259]
+18:19:23 [INFO] >> Hen Dian Yudani (ID: VKghoOUAAAAJ)
+18:19:23 [INFO]     Fetch cstart=0 ...
+18:19:28 [INFO]     64 baris diproses | lolos filter: 8
+18:19:28 [INFO]     Ketemu paper < 2021, stop pagination
+18:19:28 [INFO]    Paper 2021-2026: 8
+18:19:28 [INFO]   Delay 3.2s...
+18:19:31 [INFO] [104/259]
+18:19:31 [INFO] >> HENDRI KWISTIANUS (ID: YDTHPu0AAAAJ)
+18:19:31 [INFO]     Fetch cstart=0 ...
+18:19:40 [INFO]     28 baris diproses | lolos filter: 24
+18:19:40 [INFO]     Ketemu paper < 2021, stop pagination
+18:19:40 [INFO]    Paper 2021-2026: 24
+18:19:40 [INFO]   Delay 2.8s...
+18:19:43 [INFO] [105/259]
+18:19:43 [INFO] >> HENNY PUTRI SAKING WIJAYA (ID: k925b70AAAAJ)
+18:19:43 [INFO]     Fetch cstart=0 ...
+18:19:49 [INFO]     37 baris diproses | lolos filter: 1
+18:19:49 [INFO]     Ketemu paper < 2021, stop pagination
+18:19:49 [INFO]    Paper 2021-2026: 1
+18:19:49 [INFO]   Delay 3.3s...
+18:19:53 [INFO] [106/259]
+18:19:53 [INFO] >> Henry Novianus Palit (ID: _OJyrKoAAAAJ)
+18:19:53 [INFO]     Fetch cstart=0 ...
+18:19:57 [INFO]     100 baris diproses | lolos filter: 19
+18:19:57 [INFO]     Ketemu paper < 2021, stop pagination
+18:19:57 [INFO]    Paper 2021-2026: 19
+18:19:57 [INFO]   Delay 4.6s...
+18:20:02 [INFO] [107/259]
+18:20:02 [INFO] >> Heri Saptono Warpindyasmoro (ID: 11ge99UAAAAJ)
+18:20:02 [INFO]     Fetch cstart=0 ...
+18:20:05 [INFO]     10 baris diproses | lolos filter: 1
+18:20:05 [INFO]     Ketemu paper < 2021, stop pagination
+18:20:05 [INFO]    Paper 2021-2026: 1
+18:20:05 [INFO]   Delay 3.8s...
+18:20:09 [INFO] [108/259]
+18:20:09 [INFO] >> Herri Christian Palit (ID: k4S3phcAAAAJ)
+18:20:09 [INFO]     Fetch cstart=0 ...
+18:20:12 [INFO]     100 baris diproses | lolos filter: 34
+18:20:12 [INFO]     Ketemu paper < 2021, stop pagination
+18:20:12 [INFO]    Paper 2021-2026: 34
+18:20:12 [INFO]   Delay 2.7s...
+18:20:15 [INFO] [109/259]
+18:20:15 [INFO] >> Herry Christian Palit (ID: k4S3phcAAAAJ)
+18:20:15 [INFO]     Fetch cstart=0 ...
+18:20:21 [INFO]     100 baris diproses | lolos filter: 34
+18:20:21 [INFO]     Ketemu paper < 2021, stop pagination
+18:20:21 [INFO]    Paper 2021-2026: 34
+18:20:21 [INFO]   Delay 3.6s...
+18:20:24 [INFO] [110/259]
+18:20:24 [INFO] >> Heru Dwi Waluyanto (ID: mz8FBZkAAAAJ)
+18:20:24 [INFO]     Fetch cstart=0 ...
+18:20:29 [INFO]     98 baris diproses | lolos filter: 12
+18:20:29 [INFO]     Ketemu paper < 2021, stop pagination
+18:20:29 [INFO]    Paper 2021-2026: 12
+18:20:29 [INFO]   Delay 3.0s...
+18:20:32 [INFO] [111/259]
+18:20:32 [INFO] >> HERWINDY MARIA TEDJAATMADJA (ID: U9CAW70AAAAJ)
+18:20:32 [INFO]     Fetch cstart=0 ...
+18:20:36 [INFO]     38 baris diproses | lolos filter: 8
+18:20:36 [INFO]     Ketemu paper < 2021, stop pagination
+18:20:36 [INFO]    Paper 2021-2026: 8
+18:20:36 [INFO]   Delay 4.1s...
+18:20:40 [INFO] [112/259]
+18:20:40 [INFO] >> Hotlan Siagian (ID: 9kiTNVMAAAAJ)
+18:20:40 [INFO]     Fetch cstart=0 ...
+18:20:44 [INFO]     100 baris diproses | lolos filter: 62
+18:20:44 [INFO]     Ketemu paper < 2021, stop pagination
+18:20:44 [INFO]    Paper 2021-2026: 62
+18:20:44 [INFO]   Delay 3.3s...
+18:20:47 [INFO] [113/259]
+18:20:47 [INFO] >> I Gede Agus Widyadana (ID: LlXFxcgAAAAJ)
+18:20:47 [INFO]     Fetch cstart=0 ...
+18:20:52 [INFO]     44 baris diproses | lolos filter: 3
+18:20:52 [INFO]     Ketemu paper < 2021, stop pagination
+18:20:52 [INFO]    Paper 2021-2026: 3
+18:20:53 [INFO]   Delay 2.7s...
+18:20:55 [INFO] [114/259]
+18:20:55 [INFO] >> I Nyoman Sutapa (ID: 7BLiRzsAAAAJ)
+18:20:55 [INFO]     Fetch cstart=0 ...
+18:21:01 [INFO]     100 baris diproses | lolos filter: 95
+18:21:01 [INFO]     Ketemu paper < 2021, stop pagination
+18:21:01 [INFO]    Paper 2021-2026: 95
+18:21:01 [INFO]   Delay 4.9s...
+18:21:06 [INFO] [115/259]
+18:21:06 [INFO] >> Ian Hardianto Siahaan (ID: HZChaaIAAAAJ)
+18:21:06 [INFO]     Fetch cstart=0 ...
+18:21:09 [INFO]     91 baris diproses | lolos filter: 31
+18:21:09 [INFO]     Ketemu paper < 2021, stop pagination
+18:21:09 [INFO]    Paper 2021-2026: 31
+18:21:10 [INFO]   Delay 2.1s...
+18:21:12 [INFO] [116/259]
+18:21:12 [INFO] >> IDO PRIJANA HADI (ID: SKfSCq0AAAAJ)
+18:21:12 [INFO]     Fetch cstart=0 ...
+18:21:22 [INFO]     100 baris diproses | lolos filter: 41
+18:21:22 [INFO]     Ketemu paper < 2021, stop pagination
+18:21:22 [INFO]    Paper 2021-2026: 41
+18:21:22 [INFO]   Delay 3.8s...
+18:21:26 [INFO] [117/259]
+18:21:26 [INFO] >> Iman Subekti (ID: SgvD7cgAAAAJ)
+18:21:26 [INFO]     Fetch cstart=0 ...
+18:21:32 [INFO]     24 baris diproses | lolos filter: 18
+18:21:32 [INFO]     Ketemu paper < 2021, stop pagination
+18:21:32 [INFO]    Paper 2021-2026: 18
+18:21:32 [INFO]   Delay 3.5s...
+18:21:35 [INFO] [118/259]
+18:21:35 [INFO] >> Imme Kris Wicaksono (ID: UNxIf48AAAAJ)
+18:21:35 [INFO]     Fetch cstart=0 ...
+18:21:43 [INFO]     5 baris diproses | lolos filter: 4
+18:21:43 [INFO]    Paper 2021-2026: 4
+18:21:43 [INFO]   Delay 3.2s...
+18:21:46 [INFO] [119/259]
+18:21:46 [INFO] >> Indriati Njoto Bisono (ID: LLeGoDQAAAAJ)
+18:21:46 [INFO]     Fetch cstart=0 ...
+18:21:51 [INFO]     31 baris diproses | lolos filter: 10
+18:21:51 [INFO]     Ketemu paper < 2021, stop pagination
+18:21:51 [INFO]    Paper 2021-2026: 10
+18:21:51 [INFO]   Delay 3.7s...
+18:21:55 [INFO] [120/259]
+18:21:55 [INFO] >> Ing. Indar Sugiarto (ID: nQr4VywAAAAJ)
+18:21:55 [INFO]     Fetch cstart=0 ...
+18:21:58 [INFO]     99 baris diproses | lolos filter: 37
+18:21:58 [INFO]     Ketemu paper < 2021, stop pagination
+18:21:58 [INFO]    Paper 2021-2026: 37
+18:21:58 [INFO]   Delay 3.4s...
+18:22:01 [INFO] [121/259]
+18:22:01 [INFO] >> INRI INGGRIT INDRAYANI (ID: 1yQCqi4AAAAJ)
+18:22:01 [INFO]     Fetch cstart=0 ...
+18:22:04 [INFO]     66 baris diproses | lolos filter: 39
+18:22:04 [INFO]     Ketemu paper < 2021, stop pagination
+18:22:04 [INFO]    Paper 2021-2026: 39
+18:22:04 [INFO]   Delay 2.6s...
+18:22:07 [INFO] [122/259]
+18:22:07 [INFO] >> Ivan Bagus Kurniawan (ID: CZnj2YcAAAAJ)
+18:22:07 [INFO]     Fetch cstart=0 ...
+18:22:11 [INFO]     85 baris diproses | lolos filter: 14
+18:22:11 [INFO]     Ketemu paper < 2021, stop pagination
+18:22:11 [INFO]    Paper 2021-2026: 14
+18:22:11 [INFO]   Delay 2.7s...
+18:22:14 [INFO] [123/259]
+18:22:14 [INFO] >> Ivan Christian Hernando (ID: Jr565KIAAAAJ)
+18:22:14 [INFO]     Fetch cstart=0 ...
+18:22:19 [INFO]     23 baris diproses | lolos filter: 21
+18:22:19 [INFO]    Paper 2021-2026: 21
+18:22:20 [INFO]   Delay 2.3s...
+18:22:22 [INFO] [124/259]
+18:22:22 [INFO] >> Ivan Setiawan Djuarsa (ID: d5clyaQAAAAJ)
+18:22:22 [INFO]     Fetch cstart=0 ...
+18:22:27 [INFO]     2 baris diproses | lolos filter: 2
+18:22:27 [INFO]    Paper 2021-2026: 2
+18:22:27 [INFO]   Delay 3.4s...
+18:22:31 [INFO] [125/259]
+18:22:31 [INFO] >> IVONNE M HARSONO (ID: UNajjYkAAAAJ)
+18:22:31 [INFO]     Fetch cstart=0 ...
+18:22:34 [INFO]     9 baris diproses | lolos filter: 8
+18:22:34 [INFO]     Ketemu paper < 2021, stop pagination
+18:22:34 [INFO]    Paper 2021-2026: 8
+18:22:34 [INFO]   Delay 4.3s...
+18:22:38 [INFO] [126/259]
+18:22:38 [INFO] >> Iwan Halim Sahputra (ID: UzB9-pgAAAAJ)
+18:22:38 [INFO]     Fetch cstart=0 ...
+18:22:41 [INFO]     55 baris diproses | lolos filter: 33
+18:22:41 [INFO]     Ketemu paper < 2021, stop pagination
+18:22:41 [INFO]    Paper 2021-2026: 33
+18:22:42 [INFO]   Delay 4.2s...
+18:22:46 [INFO] [127/259]
+18:22:46 [INFO] >> Iwan Handoyo Putro (ID: D6-QWk0AAAAJ)
+18:22:46 [INFO]     Fetch cstart=0 ...
+18:22:49 [INFO]     44 baris diproses | lolos filter: 13
+18:22:49 [INFO]     Ketemu paper < 2021, stop pagination
+18:22:49 [INFO]    Paper 2021-2026: 13
+18:22:49 [INFO]   Delay 4.7s...
+18:22:54 [INFO] [128/259]
+18:22:54 [INFO] >> Jandy Edipson Luik (ID: Z2nTDq8AAAAJ)
+18:22:54 [INFO]     Fetch cstart=0 ...
+18:22:58 [INFO]     57 baris diproses | lolos filter: 33
+18:22:58 [INFO]     Ketemu paper < 2021, stop pagination
+18:22:58 [INFO]    Paper 2021-2026: 33
+18:22:58 [INFO]   Delay 4.9s...
+18:23:03 [INFO] [129/259]
+18:23:03 [INFO] >> Jani Rahardjo (ID: FAPOP8oAAAAJ)
+18:23:03 [INFO]     Fetch cstart=0 ...
+18:23:06 [INFO]     100 baris diproses | lolos filter: 64
+18:23:06 [INFO]     Ketemu paper < 2021, stop pagination
+18:23:06 [INFO]    Paper 2021-2026: 64
+18:23:06 [INFO]   Delay 4.4s...
+18:23:10 [INFO] [130/259]
+18:23:10 [INFO] >> Jenny Mochtar (ID: nnER9EYAAAAJ)
+18:23:10 [INFO]     Fetch cstart=0 ...
+18:23:13 [INFO]     57 baris diproses | lolos filter: 15
+18:23:13 [INFO]     Ketemu paper < 2021, stop pagination
+18:23:13 [INFO]    Paper 2021-2026: 15
+18:23:13 [INFO]   Delay 3.0s...
+18:23:16 [INFO] [131/259]
+18:23:16 [INFO] >> Jimmy Chandra (ID: acwyioMAAAAJ)
+18:23:16 [INFO]     Fetch cstart=0 ...
+18:23:19 [INFO]     35 baris diproses | lolos filter: 15
+18:23:19 [INFO]     Ketemu paper < 2021, stop pagination
+18:23:19 [INFO]    Paper 2021-2026: 15
+18:23:19 [INFO]   Delay 2.7s...
+18:23:22 [INFO] [132/259]
+18:23:22 [INFO] >> Joko Purnomo (ID: fZkiLdAAAAAJ)
+18:23:22 [INFO]     Fetch cstart=0 ...
+18:23:25 [INFO]     27 baris diproses | lolos filter: 4
+18:23:25 [INFO]     Ketemu paper < 2021, stop pagination
+18:23:25 [INFO]    Paper 2021-2026: 4
+18:23:25 [INFO]   Delay 3.2s...
+18:23:28 [INFO] [133/259]
+18:23:28 [INFO] >> Joni Dewanto (ID: P2ONHaQAAAAJ)
+18:23:28 [INFO]     Fetch cstart=0 ...
+18:23:30 [INFO]     40 baris diproses | lolos filter: 4
+18:23:30 [INFO]     Ketemu paper < 2021, stop pagination
+18:23:30 [INFO]    Paper 2021-2026: 4
+18:23:30 [INFO]   Delay 2.4s...
+18:23:33 [INFO] [134/259]
+18:23:33 [INFO] >> Josua Tarigan (ID: -KoeN4wAAAAJ)
+18:23:33 [INFO]     Fetch cstart=0 ...
+18:23:37 [INFO]     84 baris diproses | lolos filter: 28
+18:23:37 [INFO]     Ketemu paper < 2021, stop pagination
+18:23:37 [INFO]    Paper 2021-2026: 28
+18:23:37 [INFO]   Delay 4.8s...
+18:23:42 [INFO] [135/259]
+18:23:42 [INFO] >> Joyce Marcella Laurens (ID: NMmVJDcAAAAJ)
+18:23:42 [INFO]     Fetch cstart=0 ...
+18:23:46 [INFO]     28 baris diproses | lolos filter: 1
+18:23:46 [INFO]     Ketemu paper < 2021, stop pagination
+18:23:46 [INFO]    Paper 2021-2026: 1
+18:23:46 [INFO]   Delay 4.6s...
+18:23:50 [INFO] [136/259]
+18:23:50 [INFO] >> Julia Eka Rini (ID: sSDNI5MAAAAJ)
+18:23:50 [INFO]     Fetch cstart=0 ...
+18:23:57 [INFO]     22 baris diproses | lolos filter: 3
+18:23:57 [INFO]     Ketemu paper < 2021, stop pagination
+18:23:57 [INFO]    Paper 2021-2026: 3
+18:23:58 [INFO]   Delay 4.3s...
+18:24:02 [INFO] [137/259]
+18:24:02 [INFO] >> Juliana Anggono (ID: PQF8OD4AAAAJ)
+18:24:02 [INFO]     Fetch cstart=0 ...
+18:24:06 [INFO]     85 baris diproses | lolos filter: 15
+18:24:06 [INFO]     Ketemu paper < 2021, stop pagination
+18:24:06 [INFO]    Paper 2021-2026: 15
+18:24:06 [INFO]   Delay 4.2s...
+18:24:10 [INFO] [138/259]
+18:24:10 [INFO] >> Juliana Caesaria Tandung (ID: xlsviykAAAAJ)
+18:24:10 [INFO]     Fetch cstart=0 ...
+18:24:14 [INFO]     3 baris diproses | lolos filter: 2
+18:24:14 [INFO]     Ketemu paper < 2021, stop pagination
+18:24:14 [INFO]    Paper 2021-2026: 2
+18:24:14 [INFO]   Delay 4.6s...
+18:24:19 [INFO] [139/259]
+18:24:19 [INFO] >> Juniarti (ID: -30OXPwAAAAJ)
+18:24:19 [INFO]     Fetch cstart=0 ...
+18:24:24 [INFO]     74 baris diproses | lolos filter: 17
+18:24:24 [INFO]     Ketemu paper < 2021, stop pagination
+18:24:24 [INFO]    Paper 2021-2026: 17
+18:24:24 [INFO]   Delay 2.4s...
+18:24:26 [INFO] [140/259]
+18:24:26 [INFO] >> Justinus Andjarwirawan (ID: WBIAGksAAAAJ)
+18:24:26 [INFO]     Fetch cstart=0 ...
+18:24:29 [INFO]     100 baris diproses | lolos filter: 11
+18:24:29 [INFO]     Ketemu paper < 2021, stop pagination
+18:24:29 [INFO]    Paper 2021-2026: 11
+18:24:29 [INFO]   Delay 2.8s...
+18:24:32 [INFO] [141/259]
+18:24:32 [INFO] >> Kardi Teknomo (ID: lxaxSq8AAAAJ)
+18:24:32 [INFO]     Fetch cstart=0 ...
+18:24:37 [INFO]     100 baris diproses | lolos filter: 20
+18:24:37 [INFO]     Ketemu paper < 2021, stop pagination
+18:24:37 [INFO]    Paper 2021-2026: 20
+18:24:37 [INFO]   Delay 2.7s...
+18:24:40 [INFO] [142/259]
+18:24:40 [INFO] >> Karina Agustin (ID: d31d0R4AAAAJ)
+18:24:40 [INFO]     Fetch cstart=0 ...
+18:24:42 [INFO]     28 baris diproses | lolos filter: 18
+18:24:42 [INFO]     Ketemu paper < 2021, stop pagination
+18:24:42 [INFO]    Paper 2021-2026: 18
+18:24:43 [INFO]   Delay 4.9s...
+18:24:47 [INFO] [143/259]
+18:24:47 [INFO] >> KRISWANTO WIDIAWAN (ID: kd4vOZMAAAAJ)
+18:24:47 [INFO]     Fetch cstart=0 ...
+18:24:52 [INFO]     60 baris diproses | lolos filter: 39
+18:24:52 [INFO]     Ketemu paper < 2021, stop pagination
+18:24:52 [INFO]    Paper 2021-2026: 39
+18:24:52 [INFO]   Delay 2.9s...
+18:24:55 [INFO] [144/259]
+18:24:55 [INFO] >> LADY JOANNE TJAHYANA (ID: WQjY83oAAAAJ)
+18:24:55 [INFO]     Fetch cstart=0 ...
+18:25:00 [INFO]     67 baris diproses | lolos filter: 39
+18:25:00 [INFO]     Ketemu paper < 2021, stop pagination
+18:25:00 [INFO]    Paper 2021-2026: 39
+18:25:00 [INFO]   Delay 2.8s...
+18:25:03 [INFO] [145/259]
+18:25:03 [INFO] >> Laksmi Kusuma Wardani (ID: X9HFzXYAAAAJ)
+18:25:03 [INFO]     Fetch cstart=0 ...
+18:25:06 [INFO]     81 baris diproses | lolos filter: 15
+18:25:06 [INFO]     Ketemu paper < 2021, stop pagination
+18:25:06 [INFO]    Paper 2021-2026: 15
+18:25:06 [INFO]   Delay 3.0s...
+18:25:09 [INFO] [146/259]
+18:25:09 [INFO] >> Leenawaty Limantara (ID: 9pzw1gcAAAAJ)
+18:25:09 [INFO]     Fetch cstart=0 ...
+18:25:15 [INFO]     100 baris diproses | lolos filter: 23
+18:25:15 [INFO]     Ketemu paper < 2021, stop pagination
+18:25:15 [INFO]    Paper 2021-2026: 23
+18:25:15 [INFO]   Delay 2.4s...
+18:25:17 [INFO] [147/259]
+18:25:17 [INFO] >> Leo Willyanto Santoso (ID: D_IVIJMAAAAJ)
+18:25:17 [INFO]     Fetch cstart=0 ...
+18:25:21 [INFO]     100 baris diproses | lolos filter: 32
+18:25:21 [INFO]     Ketemu paper < 2021, stop pagination
+18:25:21 [INFO]    Paper 2021-2026: 32
+18:25:21 [INFO]   Delay 4.1s...
+18:25:25 [INFO] [148/259]
+18:25:25 [INFO] >> Liauw Toong Tjiek (ID: 7Qrh3IkAAAAJ)
+18:25:25 [INFO]     Fetch cstart=0 ...
+18:25:34 [INFO]     29 baris diproses | lolos filter: 6
+18:25:34 [INFO]     Ketemu paper < 2021, stop pagination
+18:25:34 [INFO]    Paper 2021-2026: 6
+18:25:34 [INFO]   Delay 3.0s...
+18:25:37 [INFO] [149/259]
+18:25:37 [INFO] >> Liem Pei Fun (ID: iMzzdyIAAAAJ)
+18:25:37 [INFO]     Fetch cstart=0 ...
+18:25:40 [INFO]     9 baris diproses | lolos filter: 2
+18:25:40 [INFO]     Ketemu paper < 2021, stop pagination
+18:25:40 [INFO]    Paper 2021-2026: 2
+18:25:40 [INFO]   Delay 3.1s...
+18:25:43 [INFO] [150/259]
+18:25:43 [INFO] >> Liem Satya Limanta (ID: ZnvliG0AAAAJ)
+18:25:43 [INFO]     Fetch cstart=0 ...
+18:25:49 [INFO]     48 baris diproses | lolos filter: 26
+18:25:49 [INFO]     Ketemu paper < 2021, stop pagination
+18:25:49 [INFO]    Paper 2021-2026: 26
+18:25:49 [INFO]   Delay 3.3s...
+18:25:52 [INFO] [151/259]
+18:25:52 [INFO] >> Lili Soetjipto (ID: ApogzUUAAAAJ)
+18:25:52 [INFO]     Fetch cstart=0 ...
+18:25:57 [INFO]     1 baris diproses | lolos filter: 0
+18:25:57 [INFO]     Ketemu paper < 2021, stop pagination
+18:25:57 [INFO]    Paper 2021-2026: 0
+18:25:57 [INFO]   Delay 3.9s...
+18:26:01 [INFO] [152/259]
+18:26:01 [INFO] >> Lilianny Sigit Arifin (ID: cxtPPV4AAAAJ)
+18:26:01 [INFO]     Fetch cstart=0 ...
+18:26:10 [INFO]     77 baris diproses | lolos filter: 34
+18:26:10 [INFO]     Ketemu paper < 2021, stop pagination
+18:26:10 [INFO]    Paper 2021-2026: 34
+18:26:11 [INFO]   Delay 2.5s...
+18:26:13 [INFO] [153/259]
+18:26:13 [INFO] >> Lilik Suciwati (ID: X9zZ4KEAAAAJ)
+18:26:13 [INFO]     Fetch cstart=0 ...
+18:26:17 [INFO]     4 baris diproses | lolos filter: 4
+18:26:17 [INFO]    Paper 2021-2026: 4
+18:26:17 [INFO]   Delay 3.5s...
+18:26:21 [INFO] [154/259]
+18:26:21 [INFO] >> LILY EKA SARI (ID: mW_kMUAAAAAJ)
+18:26:21 [INFO]     Fetch cstart=0 ...
+18:26:24 [INFO]     11 baris diproses | lolos filter: 6
+18:26:24 [INFO]     Ketemu paper < 2021, stop pagination
+18:26:24 [INFO]    Paper 2021-2026: 6
+18:26:24 [INFO]   Delay 2.8s...
+18:26:27 [INFO] [155/259]
+18:26:27 [INFO] >> Lily Puspa Dewi (ID: fCacnq4AAAAJ)
+18:26:27 [INFO]     Fetch cstart=0 ...
+18:26:33 [INFO]     100 baris diproses | lolos filter: 22
+18:26:33 [INFO]     Ketemu paper < 2021, stop pagination
+18:26:33 [INFO]    Paper 2021-2026: 22
+18:26:33 [INFO]   Delay 4.0s...
+18:26:37 [INFO] [156/259]
+18:26:37 [INFO] >> Lintu Tulistyantoro (ID: 379BLAUAAAAJ)
+18:26:37 [INFO]     Fetch cstart=0 ...
+18:26:41 [INFO]     58 baris diproses | lolos filter: 13
+18:26:41 [INFO]     Ketemu paper < 2021, stop pagination
+18:26:41 [INFO]    Paper 2021-2026: 13
+18:26:42 [INFO]   Delay 4.7s...
+18:26:46 [INFO] [157/259]
+18:26:46 [INFO] >> Listia Natadjaja (ID: t6a9ulQAAAAJ)
+18:26:46 [INFO]     Fetch cstart=0 ...
+18:26:51 [INFO]     100 baris diproses | lolos filter: 15
+18:26:51 [INFO]     Ketemu paper < 2021, stop pagination
+18:26:51 [INFO]    Paper 2021-2026: 15
+18:26:51 [INFO]   Delay 4.2s...
+18:26:56 [INFO] [158/259]
+18:26:56 [INFO] >> Lucia Pudyastuti Retnaningtyas (ID: Gs6FPb4AAAAJ)
+18:26:56 [INFO]     Fetch cstart=0 ...
+18:27:09 [INFO]     19 baris diproses | lolos filter: 16
+18:27:09 [INFO]     Ketemu paper < 2021, stop pagination
+18:27:09 [INFO]    Paper 2021-2026: 16
+18:27:09 [INFO]   Delay 3.0s...
+18:27:12 [INFO] [159/259]
+18:27:12 [INFO] >> Luciana Kristanto (ID: A6ye4GMAAAAJ)
+18:27:12 [INFO]     Fetch cstart=0 ...
+18:27:18 [INFO]     50 baris diproses | lolos filter: 12
+18:27:18 [INFO]     Ketemu paper < 2021, stop pagination
+18:27:18 [INFO]    Paper 2021-2026: 12
+18:27:18 [INFO]   Delay 4.2s...
+18:27:22 [INFO] [160/259]
+18:27:22 [INFO] >> Luri Renaningtyas (ID: S5ONZX0AAAAJ)
+18:27:22 [INFO]     Fetch cstart=0 ...
+18:27:26 [INFO]     83 baris diproses | lolos filter: 15
+18:27:26 [INFO]     Ketemu paper < 2021, stop pagination
+18:27:26 [INFO]    Paper 2021-2026: 15
+18:27:26 [INFO]   Delay 4.0s...
+18:27:30 [INFO] [161/259]
+18:27:30 [INFO] >> Magdalena Pranata Santoso (ID: mge9TJgAAAAJ)
+18:27:30 [INFO]     Fetch cstart=0 ...
+18:27:45 [INFO]     44 baris diproses | lolos filter: 9
+18:27:45 [INFO]     Ketemu paper < 2021, stop pagination
+18:27:45 [INFO]    Paper 2021-2026: 9
+18:27:46 [INFO]   Delay 5.0s...
+18:27:51 [INFO] [162/259]
+18:27:51 [INFO] >> MARCUS REMIASA (ID: jAuw4rcAAAAJ)
+18:27:51 [INFO]     Fetch cstart=0 ...
+18:27:55 [INFO]     39 baris diproses | lolos filter: 12
+18:27:55 [INFO]     Ketemu paper < 2021, stop pagination
+18:27:55 [INFO]    Paper 2021-2026: 12
+18:27:55 [INFO]   Delay 2.6s...
+18:27:58 [INFO] [163/259]
+18:27:58 [INFO] >> Maria Nala Damayanti (ID: 5S54s3oAAAAJ)
+18:27:58 [INFO]     Fetch cstart=0 ...
+18:28:01 [INFO]     78 baris diproses | lolos filter: 10
+18:28:01 [INFO]     Ketemu paper < 2021, stop pagination
+18:28:01 [INFO]    Paper 2021-2026: 10
+18:28:01 [INFO]   Delay 2.4s...
+18:28:04 [INFO] [164/259]
+18:28:04 [INFO] >> Maria Praptiningsih (ID: XVYlsuUAAAAJ)
+18:28:04 [INFO]     Fetch cstart=0 ...
+18:28:08 [INFO]     27 baris diproses | lolos filter: 6
+18:28:08 [INFO]     Ketemu paper < 2021, stop pagination
+18:28:08 [INFO]    Paper 2021-2026: 6
+18:28:08 [INFO]   Delay 2.9s...
+18:28:11 [INFO] [165/259]
+18:28:11 [INFO] >> Mariana Ing Malelak (ID: teIqQJYAAAAJ)
+18:28:11 [INFO]     Fetch cstart=0 ...
+18:28:16 [INFO]     71 baris diproses | lolos filter: 39
+18:28:16 [INFO]     Ketemu paper < 2021, stop pagination
+18:28:16 [INFO]    Paper 2021-2026: 39
+18:28:16 [INFO]   Delay 2.0s...
+18:28:18 [INFO] [166/259]
+18:28:18 [INFO] >> Mariana Wibowo (ID: yqHS8foAAAAJ)
+18:28:18 [INFO]     Fetch cstart=0 ...
+18:28:22 [INFO]     84 baris diproses | lolos filter: 15
+18:28:22 [INFO]     Ketemu paper < 2021, stop pagination
+18:28:22 [INFO]    Paper 2021-2026: 15
+18:28:22 [INFO]   Delay 2.2s...
+18:28:24 [INFO] [167/259]
+18:28:24 [INFO] >> Mega Ekklesia Putrihadi (ID: _H89hc8AAAAJ)
+18:28:24 [INFO]     Fetch cstart=0 ...
+18:28:28 [INFO]     1 baris diproses | lolos filter: 1
+18:28:28 [INFO]    Paper 2021-2026: 1
+18:28:28 [INFO]   Delay 2.1s...
+18:28:30 [INFO] [168/259]
+18:28:30 [INFO] >> MEILINDA (ID: 1HIX0BsAAAAJ)
+18:28:30 [INFO]     Fetch cstart=0 ...
+18:28:34 [INFO]     34 baris diproses | lolos filter: 6
+18:28:34 [INFO]     Ketemu paper < 2021, stop pagination
+18:28:34 [INFO]    Paper 2021-2026: 6
+18:28:34 [INFO]   Delay 4.0s...
+18:28:38 [INFO] [169/259]
+18:28:38 [INFO] >> Mendy H. Malkisedek (ID: w_oMCNkAAAAJ)
+18:28:38 [INFO]     Fetch cstart=0 ...
+18:28:49 [INFO]     36 baris diproses | lolos filter: 16
+18:28:49 [INFO]     Ketemu paper < 2021, stop pagination
+18:28:49 [INFO]    Paper 2021-2026: 16
+18:28:50 [INFO]   Delay 3.9s...
+18:28:53 [INFO] [170/259]
+18:28:53 [INFO] >> MONIKA KRISTANTI (ID: 2HdYEogAAAAJ)
+18:28:53 [INFO]     Fetch cstart=0 ...
+18:29:02 [INFO]     67 baris diproses | lolos filter: 15
+18:29:02 [INFO]     Ketemu paper < 2021, stop pagination
+18:29:02 [INFO]    Paper 2021-2026: 15
+18:29:02 [INFO]   Delay 2.9s...
+18:29:05 [INFO] [171/259]
+18:29:05 [INFO] >> Nanik Linawati (ID: wDx5HhcAAAAJ)
+18:29:05 [INFO]     Fetch cstart=0 ...
+18:29:10 [INFO]     92 baris diproses | lolos filter: 53
+18:29:10 [INFO]     Ketemu paper < 2021, stop pagination
+18:29:10 [INFO]    Paper 2021-2026: 53
+18:29:11 [INFO]   Delay 4.7s...
+18:29:15 [INFO] [172/259]
+18:29:15 [INFO] >> Ninuk Jonoadji (ID: N_jqJcwAAAAJ)
+18:29:15 [INFO]     Fetch cstart=0 ...
+18:29:26 [INFO]     43 baris diproses | lolos filter: 24
+18:29:26 [INFO]     Ketemu paper < 2021, stop pagination
+18:29:26 [INFO]    Paper 2021-2026: 24
+18:29:26 [INFO]   Delay 3.5s...
+18:29:30 [INFO] [173/259]
+18:29:30 [INFO] >> Njo Anastasia (ID: Kf2J1igAAAAJ)
+18:29:30 [INFO]     Fetch cstart=0 ...
+18:29:35 [INFO]     100 baris diproses | lolos filter: 62
+18:29:35 [INFO]     Ketemu paper < 2021, stop pagination
+18:29:35 [INFO]    Paper 2021-2026: 62
+18:29:35 [INFO]   Delay 3.7s...
+18:29:39 [INFO] [174/259]
+18:29:39 [INFO] >> Nony Kezia Marchyta (ID: pdz411sAAAAJ)
+18:29:39 [INFO]     Fetch cstart=0 ...
+18:29:44 [INFO]     40 baris diproses | lolos filter: 36
+18:29:44 [INFO]     Ketemu paper < 2021, stop pagination
+18:29:44 [INFO]    Paper 2021-2026: 36
+18:29:44 [INFO]   Delay 3.4s...
+18:29:47 [INFO] [175/259]
+18:29:47 [INFO] >> Obed Bima Wicandra (ID: RLZBnDkAAAAJ)
+18:29:47 [INFO]     Fetch cstart=0 ...
+18:29:51 [INFO]     59 baris diproses | lolos filter: 1
+18:29:51 [INFO]     Ketemu paper < 2021, stop pagination
+18:29:51 [INFO]    Paper 2021-2026: 1
+18:29:51 [INFO]   Delay 4.1s...
+18:29:55 [INFO] [176/259]
+18:29:55 [INFO] >> Ong Lu Ki (ID: MyJizXQAAAAJ)
+18:29:55 [INFO]     Fetch cstart=0 ...
+18:29:59 [INFO]     36 baris diproses | lolos filter: 4
+18:29:59 [INFO]     Ketemu paper < 2021, stop pagination
+18:29:59 [INFO]    Paper 2021-2026: 4
+18:29:59 [INFO]   Delay 4.8s...
+18:30:04 [INFO] [177/259]
+18:30:04 [INFO] >> OVILIANI YENTY YULIANA (ID: xqM8eqMAAAAJ)
+18:30:04 [INFO]     Fetch cstart=0 ...
+18:30:07 [INFO]     69 baris diproses | lolos filter: 24
+18:30:07 [INFO]     Ketemu paper < 2021, stop pagination
+18:30:07 [INFO]    Paper 2021-2026: 24
+18:30:07 [INFO]   Delay 2.8s...
+18:30:10 [INFO] [178/259]
+18:30:10 [INFO] >> Pamuda Pudjisuryadi (ID: QiMYEOoAAAAJ)
+18:30:10 [INFO]     Fetch cstart=0 ...
+18:30:14 [INFO]     71 baris diproses | lolos filter: 22
+18:30:14 [INFO]     Ketemu paper < 2021, stop pagination
+18:30:14 [INFO]    Paper 2021-2026: 22
+18:30:14 [INFO]   Delay 3.6s...
+18:30:18 [INFO] [179/259]
+18:30:18 [INFO] >> Paravita Sri Wulandari (ID: kC4gw94AAAAJ)
+18:30:18 [INFO]     Fetch cstart=0 ...
+18:30:23 [INFO]     69 baris diproses | lolos filter: 15
+18:30:23 [INFO]     Ketemu paper < 2021, stop pagination
+18:30:23 [INFO]    Paper 2021-2026: 15
+18:30:23 [INFO]   Delay 5.0s...
+18:30:28 [INFO] [180/259]
+18:30:28 [INFO] >> Petrus Santoso (ID: lQGtRLMAAAAJ)
+18:30:28 [INFO]     Fetch cstart=0 ...
+18:30:32 [INFO]     74 baris diproses | lolos filter: 19
+18:30:32 [INFO]     Ketemu paper < 2021, stop pagination
+18:30:32 [INFO]    Paper 2021-2026: 19
+18:30:32 [INFO]   Delay 2.6s...
+18:30:34 [INFO] [181/259]
+18:30:34 [INFO] >> Poppy Firtatwentyna Nilasari (ID: avxvnWoAAAAJ)
+18:30:34 [INFO]     Fetch cstart=0 ...
+18:30:39 [INFO]     71 baris diproses | lolos filter: 7
+18:30:39 [INFO]     Ketemu paper < 2021, stop pagination
+18:30:39 [INFO]    Paper 2021-2026: 7
+18:30:39 [INFO]   Delay 2.2s...
+18:30:41 [INFO] [182/259]
+18:30:41 [INFO] >> Purnama Esa Dora Tedjokoesoemo (ID: pK6l2pUAAAAJ)
+18:30:41 [INFO]     Fetch cstart=0 ...
+18:30:46 [INFO]     48 baris diproses | lolos filter: 15
+18:30:46 [INFO]     Ketemu paper < 2021, stop pagination
+18:30:46 [INFO]    Paper 2021-2026: 15
+18:30:46 [INFO]   Delay 4.4s...
+18:30:51 [INFO] [183/259]
+18:30:51 [INFO] >> Pwee Leng (ID: Z1VTPisAAAAJ)
+18:30:51 [INFO]     Fetch cstart=0 ...
+18:30:53 [INFO]     19 baris diproses | lolos filter: 7
+18:30:53 [INFO]     Ketemu paper < 2021, stop pagination
+18:30:53 [INFO]    Paper 2021-2026: 7
+18:30:54 [INFO]   Delay 2.8s...
+18:30:56 [INFO] [184/259]
+18:30:56 [INFO] >> R. Arja Sadjiarto (ID: DSyv7M0AAAAJ)
+18:30:56 [INFO]     Fetch cstart=0 ...
+18:31:00 [INFO]     45 baris diproses | lolos filter: 14
+18:31:00 [INFO]     Ketemu paper < 2021, stop pagination
+18:31:00 [INFO]    Paper 2021-2026: 14
+18:31:01 [INFO]   Delay 3.4s...
+18:31:04 [INFO] [185/259]
+18:31:04 [INFO] >> Ratih Indriyani (ID: dEWazPIAAAAJ)
+18:31:04 [INFO]     Fetch cstart=0 ...
+18:31:10 [INFO]     100 baris diproses | lolos filter: 35
+18:31:10 [INFO]     Ketemu paper < 2021, stop pagination
+18:31:10 [INFO]    Paper 2021-2026: 35
+18:31:10 [INFO]   Delay 4.3s...
+18:31:14 [INFO] [186/259]
+18:31:14 [INFO] >> Rebecca Milka Natalia B (ID: Ft8bcXsAAAAJ)
+18:31:14 [INFO]     Fetch cstart=0 ...
+18:31:17 [INFO]     24 baris diproses | lolos filter: 2
+18:31:17 [INFO]     Ketemu paper < 2021, stop pagination
+18:31:17 [INFO]    Paper 2021-2026: 2
+18:31:17 [INFO]   Delay 3.8s...
+18:31:21 [INFO] [187/259]
+18:31:21 [INFO] >> Regina Jokom (ID: QVDB_WgAAAAJ)
+18:31:21 [INFO]     Fetch cstart=0 ...
+18:31:25 [INFO]     59 baris diproses | lolos filter: 18
+18:31:25 [INFO]     Ketemu paper < 2021, stop pagination
+18:31:25 [INFO]    Paper 2021-2026: 18
+18:31:25 [INFO]   Delay 4.8s...
+18:31:30 [INFO] [188/259]
+18:31:30 [INFO] >> Renny Indrawati (ID: 3A2UnqIAAAAJ)
+18:31:30 [INFO]     Fetch cstart=0 ...
+18:31:35 [INFO]     62 baris diproses | lolos filter: 13
+18:31:35 [INFO]     Ketemu paper < 2021, stop pagination
+18:31:35 [INFO]    Paper 2021-2026: 13
+18:31:35 [INFO]   Delay 2.9s...
+18:31:38 [INFO] [189/259]
+18:31:38 [INFO] >> Resmana Lim (ID: uKjxL-4AAAAJ)
+18:31:38 [INFO]     Fetch cstart=0 ...
+18:31:42 [INFO]     100 baris diproses | lolos filter: 27
+18:31:42 [INFO]     Ketemu paper < 2021, stop pagination
+18:31:42 [INFO]    Paper 2021-2026: 27
+18:31:42 [INFO]   Delay 3.3s...
+18:31:46 [INFO] [190/259]
+18:31:46 [INFO] >> Retnaningtyas Widuri (ID: Z3QS5I4AAAAJ)
+18:31:46 [INFO]     Fetch cstart=0 ...
+18:31:50 [INFO]     57 baris diproses | lolos filter: 21
+18:31:50 [INFO]     Ketemu paper < 2021, stop pagination
+18:31:50 [INFO]    Paper 2021-2026: 21
+18:31:50 [INFO]   Delay 3.3s...
+18:31:53 [INFO] [191/259]
+18:31:53 [INFO] >> Ribut Basuki (ID: y1WL5H8AAAAJ)
+18:31:53 [INFO]     Fetch cstart=0 ...
+18:31:57 [INFO]     69 baris diproses | lolos filter: 32
+18:31:57 [INFO]     Ketemu paper < 2021, stop pagination
+18:31:57 [INFO]    Paper 2021-2026: 32
+18:31:57 [INFO]   Delay 2.4s...
+18:32:00 [INFO] [192/259]
+18:32:00 [INFO] >> Ricky (ID: _QNvIZIAAAAJ)
+18:32:00 [INFO]     Fetch cstart=0 ...
+18:32:04 [INFO]     17 baris diproses | lolos filter: 9
+18:32:04 [INFO]     Ketemu paper < 2021, stop pagination
+18:32:04 [INFO]    Paper 2021-2026: 9
+18:32:04 [INFO]   Delay 2.6s...
+18:32:07 [INFO] [193/259]
+18:32:07 [INFO] >> Ridhotama Shanti Darsih Ottemoesoe (ID: PpEocSIAAAAJ)
+18:32:07 [INFO]     Fetch cstart=0 ...
+18:32:14 [INFO]     9 baris diproses | lolos filter: 6
+18:32:14 [INFO]     Ketemu paper < 2021, stop pagination
+18:32:14 [INFO]    Paper 2021-2026: 6
+18:32:14 [INFO]   Delay 3.4s...
+18:32:17 [INFO] [194/259]
+18:32:17 [INFO] >> Rika Febriani (ID: e0fpFhEAAAAJ)
+18:32:17 [INFO]     Fetch cstart=0 ...
+18:32:21 [INFO]     59 baris diproses | lolos filter: 17
+18:32:21 [INFO]     Ketemu paper < 2021, stop pagination
+18:32:21 [INFO]    Paper 2021-2026: 17
+18:32:21 [INFO]   Delay 2.8s...
+18:32:24 [INFO] [195/259]
+18:32:24 [INFO] >> Roche Alimin (ID: eWb4hs0AAAAJ)
+18:32:24 [INFO]     Fetch cstart=0 ...
+18:32:29 [INFO]     31 baris diproses | lolos filter: 9
+18:32:29 [INFO]     Ketemu paper < 2021, stop pagination
+18:32:29 [INFO]    Paper 2021-2026: 9
+18:32:29 [INFO]   Delay 3.6s...
+18:32:33 [INFO] [196/259]
+18:32:33 [INFO] >> Rolly Intan (ID: SxWNSSoAAAAJ)
+18:32:33 [INFO]     Fetch cstart=0 ...
+18:32:37 [INFO]     100 baris diproses | lolos filter: 11
+18:32:37 [INFO]     Ketemu paper < 2021, stop pagination
+18:32:37 [INFO]    Paper 2021-2026: 11
+18:32:37 [INFO]   Delay 3.5s...
+18:32:41 [INFO] [197/259]
+18:32:41 [INFO] >> Romirio Torang Purba (ID: dx8BlEkAAAAJ)
+18:32:41 [INFO]     Fetch cstart=0 ...
+18:34:20 [INFO] Token  : 0cd69c64***********************************
+18:34:20 [INFO] Filter : tahun 2021-2026
+18:34:20 [INFO] Dosen valid: 259 dari 259
+18:34:20 [INFO] [1/259] SKIP: Adelina Proboyo
+18:34:20 [INFO] [2/259] SKIP: Adhityawati Kusumawardhani
+18:34:20 [INFO] [3/259] SKIP: Adi Santosa
+18:34:20 [INFO] [4/259] SKIP: Adi Wibowo
+18:34:20 [INFO] [5/259] SKIP: ADRIANA APRILIA
+18:34:20 [INFO] [6/259] SKIP: Adwin Surja Atmadja
+18:34:20 [INFO] [7/259] SKIP: Agung Harianto
+18:34:20 [INFO] [8/259] SKIP: Agus Arianto Toly
+18:34:20 [INFO] [9/259] SKIP: Agus Dwi Hariyanto
+18:34:20 [INFO] [10/259] SKIP: AGUSLY IRAWAN ARITONANG
+18:34:20 [INFO] [11/259] SKIP: Agustinus Noertjahyana
+18:34:20 [INFO] [12/259] SKIP: Alan Darmasaputra
+18:34:20 [INFO] [13/259] SKIP: Alexander Setiawan
+18:34:20 [INFO] [14/259] SKIP: Alpin Gadman Markali
+18:34:20 [INFO] [15/259] SKIP: Altrerosje Asri
+18:34:20 [INFO] [16/259] SKIP: Ambrosius Matthew Junius Reynaldo
+18:34:20 [INFO] [17/259] SKIP: Anang Tri Wahyudi
+18:34:20 [INFO] [18/259] SKIP: Aletheia Threskeia
+18:34:20 [INFO] [19/259] SKIP: Andereas Pandu Setiawan
+18:34:20 [INFO] [20/259] SKIP: Andreas Handojo
+18:34:20 [INFO] [21/259] SKIP: Andri Suhartono
+18:34:20 [INFO] [22/259] SKIP: Angela Christysonia Tampubolon
+18:34:20 [INFO] [23/259] SKIP: Albert Christianto
+18:34:20 [INFO] [24/259] SKIP: Alvin Nathaniel T
+18:34:20 [INFO] [25/259] SKIP: Andrian Dektisa H
+18:34:20 [INFO] [26/259] SKIP: Angela Jasmine Tanya Tjahyana
+18:34:20 [INFO] [27/259] SKIP: Ani Wijayanti Suhartono
+18:34:20 [INFO] [28/259] SKIP: Aniendya Christianna
+18:34:20 [INFO] [29/259] SKIP: Anik Juniwati
+18:34:20 [INFO] [30/259] SKIP: Antoni
+18:34:20 [INFO] [31/259] SKIP: Aris Budhiyanto
+18:34:20 [INFO] [32/259] SKIP: Aristarchus Pranayama K
+18:34:20 [INFO] [33/259] SKIP: Asthararianty
+18:34:20 [INFO] [34/259] SKIP: ASTRI YOGATAMA
+18:34:20 [INFO] [35/259] SKIP: Augustinus Simanjuntak
+18:34:20 [INFO] [36/259] SKIP: Benjamin Lumantarna
+18:34:20 [INFO] [37/259] SKIP: Bernadeth Vindi Januarisca
+18:34:20 [INFO] [38/259] SKIP: Bing Bedjo Tanudjaja
+18:34:20 [INFO] [39/259] SKIP: Bram Michael Wayne
+18:34:20 [INFO] [40/259] SKIP: Bramasta Putra Redyantanu
+18:34:20 [INFO] [41/259] SKIP: Budi Kurniawan
+18:34:20 [INFO] [42/259] SKIP: CHORY ANGELA WIJAYANTI
+18:34:20 [INFO] [43/259] SKIP: Christine Wonoseputro
+18:34:20 [INFO] [44/259] SKIP: Cilcia Kusumastuti
+18:34:20 [INFO] [45/259] SKIP: Cindy Muljosumarto
+18:34:20 [INFO] [46/259] SKIP: Cyntia Puspa Pitaloka
+18:34:20 [INFO] [47/259] SKIP: Dani Puspitasari
+18:34:20 [INFO] [48/259] SKIP: DANIEL BUDIANA
+18:34:20 [INFO] [49/259] SKIP: Daniel Tjandra
+18:34:20 [INFO] [50/259] SKIP: Danny Santoso Mintorogo
+18:34:20 [INFO] [51/259] SKIP: David Christianto
+18:34:20 [INFO] [52/259] SKIP: David Kristianto
+18:34:20 [INFO] [53/259] SKIP: Debora Anne Yang Aysia
+18:34:20 [INFO] [54/259] SKIP: DEBORAH CHRISTINE WIDJAJA
+18:34:20 [INFO] [55/259] SKIP: DESI YOANITA
+18:34:20 [INFO] [56/259] SKIP: Devi Destiani Andilas
+18:34:20 [INFO] [57/259] SKIP: Devie
+18:34:20 [INFO] [58/259] SKIP: Dewi Pertiwi
+18:34:20 [INFO] [59/259] SKIP: Dhyah Harjanti
+18:34:20 [INFO] [60/259] SKIP: Dibya Adipranata Hody
+18:34:20 [INFO] [61/259] SKIP: Didik Wahjudi
+18:34:20 [INFO] [62/259] SKIP: Djoni Haryadi Setiabudi
+18:34:20 [INFO] [63/259] SKIP: Djwantoro Hardjito
+18:34:20 [INFO] [64/259] SKIP: Doddy Prayogo
+18:34:20 [INFO] [65/259] SKIP: Dr Sienny Thio
+18:34:20 [INFO] [66/259] SKIP: Dwi Setiawan
+18:34:20 [INFO] [67/259] SKIP: EDWIN JAPARIANTO
+18:34:20 [INFO] [68/259] SKIP: Ekadewi Anggraini Handoyo
+18:34:20 [INFO] [69/259] SKIP: Elisa Christiana
+18:34:20 [INFO] [70/259] SKIP: Elisa Tjondro
+18:34:20 [INFO] [71/259] SKIP: Elisabeth Christine Yuwono
+18:34:20 [INFO] [72/259] SKIP: Elvina Wijaya
+18:34:20 [INFO] [73/259] SKIP: Emmy Hosea
+18:34:20 [INFO] [74/259] SKIP: ENDO WIJAYA KARTIKA
+18:34:20 [INFO] [75/259] SKIP: Erandaru
+18:34:20 [INFO] [76/259] SKIP: Eric Hartono Tedyanto
+18:34:20 [INFO] [77/259] SKIP: Esti Asih Nurdiah
+18:34:20 [INFO] [78/259] SKIP: Eunike Kristi Julistiono
+18:34:20 [INFO] [79/259] SKIP: Evelyn
+18:34:20 [INFO] [80/259] SKIP: Fandi Dwiputra Suprianto
+18:34:20 [INFO] [81/259] SKIP: FANNY LESMANA
+18:34:20 [INFO] [82/259] SKIP: Felecia
+18:34:20 [INFO] [83/259] SKIP: FELICIA GOENAWAN
+18:34:20 [INFO] [84/259] SKIP: Felix Pasila
+18:34:20 [INFO] [85/259] SKIP: Feny Elsiana
+18:34:20 [INFO] [86/259] SKIP: Ferdinand Hadinata
+18:34:20 [INFO] [87/259] SKIP: Ferry Jaolis
+18:34:20 [INFO] [88/259] SKIP: FLORA DEBORA FLORIS
+18:34:20 [INFO] [89/259] SKIP: Foedjiawati
+18:34:20 [INFO] [90/259] SKIP: Franky Boentolo
+18:34:20 [INFO] [91/259] SKIP: FRANSISCA ANDREANI
+18:34:20 [INFO] [92/259] SKIP: Grace Mulyono
+18:34:20 [INFO] [93/259] SKIP: Gregorius Satia Budhi
+18:34:20 [INFO] [94/259] SKIP: Gunawan Tanuwidjaja
+18:34:20 [INFO] [95/259] SKIP: Handry Khoswanto
+18:34:20 [INFO] [96/259] SKIP: Handy Wicaksono
+18:34:20 [INFO] [97/259] SKIP: Hanjaya Siaputra
+18:34:20 [INFO] [98/259] SKIP: Hanny Hosiana Tumbelaka
+18:34:20 [INFO] [99/259] SKIP: Hans Juwiantho
+18:34:20 [INFO] [100/259] SKIP: Hariyo Priambudi Setyo Pratomo
+18:34:20 [INFO] [101/259] SKIP: Hatane Semuel
+18:34:20 [INFO] [102/259] SKIP: Hedy Constancia Indrani
+18:34:20 [INFO] [103/259] SKIP: Hen Dian Yudani
+18:34:20 [INFO] [104/259] SKIP: HENDRI KWISTIANUS
+18:34:20 [INFO] [105/259] SKIP: HENNY PUTRI SAKING WIJAYA
+18:34:20 [INFO] [106/259] SKIP: Henry Novianus Palit
+18:34:20 [INFO] [107/259] SKIP: Heri Saptono Warpindyasmoro
+18:34:20 [INFO] [108/259] SKIP: Herri Christian Palit
+18:34:20 [INFO] [109/259] SKIP: Herry Christian Palit
+18:34:20 [INFO] [110/259] SKIP: Heru Dwi Waluyanto
+18:34:20 [INFO] [111/259] SKIP: HERWINDY MARIA TEDJAATMADJA
+18:34:20 [INFO] [112/259] SKIP: Hotlan Siagian
+18:34:20 [INFO] [113/259] SKIP: I Gede Agus Widyadana
+18:34:20 [INFO] [114/259] SKIP: I Nyoman Sutapa
+18:34:20 [INFO] [115/259] SKIP: Ian Hardianto Siahaan
+18:34:20 [INFO] [116/259] SKIP: IDO PRIJANA HADI
+18:34:20 [INFO] [117/259] SKIP: Iman Subekti
+18:34:20 [INFO] [118/259] SKIP: Imme Kris Wicaksono
+18:34:20 [INFO] [119/259] SKIP: Indriati Njoto Bisono
+18:34:20 [INFO] [120/259] SKIP: Ing. Indar Sugiarto
+18:34:20 [INFO] [121/259] SKIP: INRI INGGRIT INDRAYANI
+18:34:20 [INFO] [122/259] SKIP: Ivan Bagus Kurniawan
+18:34:20 [INFO] [123/259] SKIP: Ivan Christian Hernando
+18:34:20 [INFO] [124/259] SKIP: Ivan Setiawan Djuarsa
+18:34:20 [INFO] [125/259] SKIP: IVONNE M HARSONO
+18:34:20 [INFO] [126/259] SKIP: Iwan Halim Sahputra
+18:34:20 [INFO] [127/259] SKIP: Iwan Handoyo Putro
+18:34:20 [INFO] [128/259] SKIP: Jandy Edipson Luik
+18:34:20 [INFO] [129/259] SKIP: Jani Rahardjo
+18:34:20 [INFO] [130/259] SKIP: Jenny Mochtar
+18:34:20 [INFO] [131/259] SKIP: Jimmy Chandra
+18:34:20 [INFO] [132/259] SKIP: Joko Purnomo
+18:34:20 [INFO] [133/259] SKIP: Joni Dewanto
+18:34:20 [INFO] [134/259] SKIP: Josua Tarigan
+18:34:20 [INFO] [135/259] SKIP: Joyce Marcella Laurens
+18:34:20 [INFO] [136/259] SKIP: Julia Eka Rini
+18:34:20 [INFO] [137/259] SKIP: Juliana Anggono
+18:34:20 [INFO] [138/259] SKIP: Juliana Caesaria Tandung
+18:34:20 [INFO] [139/259] SKIP: Juniarti
+18:34:20 [INFO] [140/259] SKIP: Justinus Andjarwirawan
+18:34:20 [INFO] [141/259] SKIP: Kardi Teknomo
+18:34:20 [INFO] [142/259] SKIP: Karina Agustin
+18:34:20 [INFO] [143/259] SKIP: KRISWANTO WIDIAWAN
+18:34:20 [INFO] [144/259] SKIP: LADY JOANNE TJAHYANA
+18:34:20 [INFO] [145/259] SKIP: Laksmi Kusuma Wardani
+18:34:20 [INFO] [146/259] SKIP: Leenawaty Limantara
+18:34:20 [INFO] [147/259] SKIP: Leo Willyanto Santoso
+18:34:20 [INFO] [148/259] SKIP: Liauw Toong Tjiek
+18:34:20 [INFO] [149/259] SKIP: Liem Pei Fun
+18:34:20 [INFO] [150/259] SKIP: Liem Satya Limanta
+18:34:20 [INFO] [151/259] SKIP: Lili Soetjipto
+18:34:20 [INFO] [152/259] SKIP: Lilianny Sigit Arifin
+18:34:20 [INFO] [153/259] SKIP: Lilik Suciwati
+18:34:20 [INFO] [154/259] SKIP: LILY EKA SARI
+18:34:20 [INFO] [155/259] SKIP: Lily Puspa Dewi
+18:34:20 [INFO] [156/259] SKIP: Lintu Tulistyantoro
+18:34:20 [INFO] [157/259] SKIP: Listia Natadjaja
+18:34:20 [INFO] [158/259] SKIP: Lucia Pudyastuti Retnaningtyas
+18:34:20 [INFO] [159/259] SKIP: Luciana Kristanto
+18:34:20 [INFO] [160/259] SKIP: Luri Renaningtyas
+18:34:20 [INFO] [161/259] SKIP: Magdalena Pranata Santoso
+18:34:20 [INFO] [162/259] SKIP: MARCUS REMIASA
+18:34:20 [INFO] [163/259] SKIP: Maria Nala Damayanti
+18:34:20 [INFO] [164/259] SKIP: Maria Praptiningsih
+18:34:20 [INFO] [165/259] SKIP: Mariana Ing Malelak
+18:34:20 [INFO] [166/259] SKIP: Mariana Wibowo
+18:34:20 [INFO] [167/259] SKIP: Mega Ekklesia Putrihadi
+18:34:20 [INFO] [168/259] SKIP: MEILINDA
+18:34:20 [INFO] [169/259] SKIP: Mendy H. Malkisedek
+18:34:20 [INFO] [170/259] SKIP: MONIKA KRISTANTI
+18:34:20 [INFO] [171/259] SKIP: Nanik Linawati
+18:34:20 [INFO] [172/259] SKIP: Ninuk Jonoadji
+18:34:20 [INFO] [173/259] SKIP: Njo Anastasia
+18:34:20 [INFO] [174/259] SKIP: Nony Kezia Marchyta
+18:34:20 [INFO] [175/259] SKIP: Obed Bima Wicandra
+18:34:20 [INFO] [176/259] SKIP: Ong Lu Ki
+18:34:20 [INFO] [177/259] SKIP: OVILIANI YENTY YULIANA
+18:34:20 [INFO] [178/259] SKIP: Pamuda Pudjisuryadi
+18:34:20 [INFO] [179/259] SKIP: Paravita Sri Wulandari
+18:34:20 [INFO] [180/259] SKIP: Petrus Santoso
+18:34:20 [INFO] [181/259] SKIP: Poppy Firtatwentyna Nilasari
+18:34:20 [INFO] [182/259] SKIP: Purnama Esa Dora Tedjokoesoemo
+18:34:20 [INFO] [183/259] SKIP: Pwee Leng
+18:34:20 [INFO] [184/259] SKIP: R. Arja Sadjiarto
+18:34:20 [INFO] [185/259] SKIP: Ratih Indriyani
+18:34:20 [INFO] [186/259] SKIP: Rebecca Milka Natalia B
+18:34:20 [INFO] [187/259] SKIP: Regina Jokom
+18:34:20 [INFO] [188/259] SKIP: Renny Indrawati
+18:34:20 [INFO] [189/259] SKIP: Resmana Lim
+18:34:20 [INFO] [190/259] SKIP: Retnaningtyas Widuri
+18:34:20 [INFO] [191/259] SKIP: Ribut Basuki
+18:34:20 [INFO] [192/259] SKIP: Ricky
+18:34:20 [INFO] [193/259] SKIP: Ridhotama Shanti Darsih Ottemoesoe
+18:34:20 [INFO] [194/259] SKIP: Rika Febriani
+18:34:20 [INFO] [195/259] SKIP: Roche Alimin
+18:34:20 [INFO] [196/259] SKIP: Rolly Intan
+18:34:20 [INFO] [197/259]
+18:34:20 [INFO] >> Romirio Torang Purba (ID: dx8BlEkAAAAJ)
+18:34:20 [INFO]     Fetch cstart=0 ...
+18:34:23 [INFO]     13 baris diproses | lolos filter: 3
+18:34:23 [INFO]     Ketemu paper < 2021, stop pagination
+18:34:23 [INFO]    Paper 2021-2026: 3
+18:34:23 [INFO]   Delay 4.3s...
+18:34:27 [INFO] [198/259]
+18:34:27 [INFO] >> Ronald Hasudungan Irianto Sitindjak (ID: 3XDlZdAAAAAJ)
+18:34:27 [INFO]     Fetch cstart=0 ...
+18:34:33 [INFO]     58 baris diproses | lolos filter: 9
+18:34:33 [INFO]     Ketemu paper < 2021, stop pagination
+18:34:33 [INFO]    Paper 2021-2026: 9
+18:34:33 [INFO]   Delay 4.4s...
+18:34:37 [INFO] [199/259]
+18:34:37 [INFO] >> RR RETNO ARDIANTI (ID: ojtPGUoAAAAJ)
+18:34:37 [INFO]     Fetch cstart=0 ...
+18:34:42 [INFO]     54 baris diproses | lolos filter: 20
+18:34:42 [INFO]     Ketemu paper < 2021, stop pagination
+18:34:42 [INFO]    Paper 2021-2026: 20
+18:34:42 [INFO]   Delay 2.8s...
+18:34:45 [INFO] [200/259]
+18:34:45 [INFO] >> Ruben Adicahya (ID: 1ST3-ooAAAAJ)
+18:34:45 [INFO]     Fetch cstart=0 ...
+18:34:49 [INFO]     3 baris diproses | lolos filter: 2
+18:34:49 [INFO]    Paper 2021-2026: 2
+18:34:49 [INFO]   Delay 2.1s...
+18:34:52 [INFO] [201/259]
+18:34:52 [INFO] >> Rudy Adipranata (ID: Niw1SQ0AAAAJ)
+18:34:52 [INFO]     Fetch cstart=0 ...
+18:34:56 [INFO]     100 baris diproses | lolos filter: 8
+18:34:56 [INFO]     Ketemu paper < 2021, stop pagination
+18:34:56 [INFO]    Paper 2021-2026: 8
+18:34:57 [INFO]   Delay 3.2s...
+18:35:00 [INFO] [202/259]
+18:35:00 [INFO] >> Rudy Setiawan (ID: bIVvdEMAAAAJ)
+18:35:00 [INFO]     Fetch cstart=0 ...
+18:35:06 [INFO]     100 baris diproses | lolos filter: 100
+18:35:07 [INFO]     Fetch cstart=100 ...
+18:35:10 [INFO]     100 baris diproses | lolos filter: 189
+18:35:10 [INFO]     Ketemu paper < 2021, stop pagination
+18:35:10 [INFO]    Paper 2021-2026: 189
+18:35:10 [INFO]   Delay 3.0s...
+18:35:13 [INFO] [203/259]
+18:35:13 [INFO] >> Rully Damayanti (ID: 8hhoPOcAAAAJ)
+18:35:13 [INFO]     Fetch cstart=0 ...
+18:35:17 [INFO]     100 baris diproses | lolos filter: 36
+18:35:17 [INFO]     Ketemu paper < 2021, stop pagination
+18:35:17 [INFO]    Paper 2021-2026: 36
+18:35:17 [INFO]   Delay 2.1s...
+18:35:19 [INFO] [204/259]
+18:35:19 [INFO] >> Ruth Srininta Tarigan (ID: IBVUnYEAAAAJ)
+18:35:19 [INFO]     Fetch cstart=0 ...
+18:35:23 [INFO]     10 baris diproses | lolos filter: 8
+18:35:23 [INFO]     Ketemu paper < 2021, stop pagination
+18:35:23 [INFO]    Paper 2021-2026: 8
+18:35:23 [INFO]   Delay 4.4s...
+18:35:28 [INFO] [205/259]
+18:35:28 [INFO] >> Ryan P. Sutanto (ID: sZ3VcpoAAAAJ)
+18:35:28 [INFO]     Fetch cstart=0 ...
+18:35:32 [INFO]     74 baris diproses | lolos filter: 19
+18:35:32 [INFO]     Ketemu paper < 2021, stop pagination
+18:35:32 [INFO]    Paper 2021-2026: 19
+18:35:32 [INFO]   Delay 2.2s...
+18:35:34 [INFO] [206/259]
+18:35:34 [INFO] >> S. GATUT PRIYOWIDODO (ID: e3YPvWgAAAAJ)
+18:35:34 [INFO]     Fetch cstart=0 ...
+18:35:43 [INFO]     51 baris diproses | lolos filter: 9
+18:35:43 [INFO]     Ketemu paper < 2021, stop pagination
+18:35:43 [INFO]    Paper 2021-2026: 9
+18:35:43 [INFO]   Delay 3.2s...
+18:35:46 [INFO] [207/259]
+18:35:46 [INFO] >> Saarce Elsye Hatane (ID: kKnF37QAAAAJ)
+18:35:46 [INFO]     Fetch cstart=0 ...
+18:35:50 [INFO]     100 baris diproses | lolos filter: 60
+18:35:50 [INFO]     Ketemu paper < 2021, stop pagination
+18:35:50 [INFO]    Paper 2021-2026: 60
+18:35:50 [INFO]   Delay 3.6s...
+18:35:54 [INFO] [208/259]
+18:35:54 [INFO] >> Samuel Gunawan (ID: X7y8GO8AAAAJ)
+18:35:54 [INFO]     Fetch cstart=0 ...
+18:35:59 [INFO]     62 baris diproses | lolos filter: 13
+18:35:59 [INFO]     Ketemu paper < 2021, stop pagination
+18:35:59 [INFO]    Paper 2021-2026: 13
+18:35:59 [INFO]   Delay 2.5s...
+18:36:01 [INFO] [209/259]
+18:36:01 [INFO] >> Santhia Pramanthi (ID: BUmIoJ4AAAAJ)
+18:36:01 [INFO]     Fetch cstart=0 ...
+18:36:06 [INFO]     1 baris diproses | lolos filter: 0
+18:36:06 [INFO]     Ketemu paper < 2021, stop pagination
+18:36:06 [INFO]    Paper 2021-2026: 0
+18:36:06 [INFO]   Delay 4.8s...
+18:36:11 [INFO] [210/259]
+18:36:11 [INFO] >> Sautma Ronni Basana (ID: WP8hGIUAAAAJ)
+18:36:11 [INFO]     Fetch cstart=0 ...
+18:36:16 [INFO]     100 baris diproses | lolos filter: 44
+18:36:16 [INFO]     Ketemu paper < 2021, stop pagination
+18:36:16 [INFO]    Paper 2021-2026: 44
+18:36:16 [INFO]   Delay 2.4s...
+18:36:18 [INFO] [211/259]
+18:36:18 [INFO] >> Septiana Feni Kurniastuti (ID: OZk3NGgAAAAJ)
+18:36:18 [INFO]     Fetch cstart=0 ...
+18:36:23 [INFO]     1 baris diproses | lolos filter: 1
+18:36:23 [INFO]    Paper 2021-2026: 1
+18:36:23 [INFO]   Delay 4.1s...
+18:36:27 [INFO] [212/259]
+18:36:27 [INFO] >> Serli Wijaya (ID: lrIy1ZoAAAAJ)
+18:36:27 [INFO]     Fetch cstart=0 ...
+18:36:32 [INFO]     100 baris diproses | lolos filter: 46
+18:36:32 [INFO]     Ketemu paper < 2021, stop pagination
+18:36:32 [INFO]    Paper 2021-2026: 46
+18:36:32 [INFO]   Delay 3.5s...
+18:36:35 [INFO] [213/259]
+18:36:35 [INFO] >> Sesilya Kempa (ID: h0Bn9ww7lO4C)
+18:36:35 [INFO]     Fetch cstart=0 ...
+18:36:40 [INFO]     65 baris diproses | lolos filter: 32
+18:36:40 [INFO]     Ketemu paper < 2021, stop pagination
+18:36:40 [INFO]    Paper 2021-2026: 32
+18:36:40 [INFO]   Delay 4.3s...
+18:36:45 [INFO] [214/259]
+18:36:45 [INFO] >> Setefanus Suprajitno (ID: QYRpog4AAAAJ)
+18:36:45 [INFO]     Fetch cstart=0 ...
+18:36:49 [INFO]     34 baris diproses | lolos filter: 17
+18:36:49 [INFO]     Ketemu paper < 2021, stop pagination
+18:36:49 [INFO]    Paper 2021-2026: 17
+18:36:49 [INFO]   Delay 3.9s...
+18:36:53 [INFO] [215/259]
+18:36:53 [INFO] >> Sheeny Priska Purnomo (ID: 0vw3EQEAAAAJ)
+18:36:53 [INFO]     Fetch cstart=0 ...
+18:36:57 [INFO]     3 baris diproses | lolos filter: 3
+18:36:57 [INFO]    Paper 2021-2026: 3
+18:36:57 [INFO]   Delay 3.0s...
+18:37:00 [INFO] [216/259]
+18:37:00 [INFO] >> Sherly Rosalina Tanoto (ID: fwB4f_AAAAAJ)
+18:37:00 [INFO]     Fetch cstart=0 ...
+18:37:04 [INFO]     28 baris diproses | lolos filter: 18
+18:37:04 [INFO]     Ketemu paper < 2021, stop pagination
+18:37:04 [INFO]    Paper 2021-2026: 18
+18:37:04 [INFO]   Delay 3.7s...
+18:37:08 [INFO] [217/259]
+18:37:08 [INFO] >> Siana Halim (ID: _x5qJd4AAAAJ)
+18:37:08 [INFO]     Fetch cstart=0 ...
+18:37:11 [INFO]     100 baris diproses | lolos filter: 37
+18:37:11 [INFO]     Ketemu paper < 2021, stop pagination
+18:37:11 [INFO]    Paper 2021-2026: 37
+18:37:11 [INFO]   Delay 2.9s...
+18:37:14 [INFO] [218/259]
+18:37:14 [INFO] >> Silvia Rostianingsih (ID: timN0XcAAAAJ)
+18:37:14 [INFO]     Fetch cstart=0 ...
+18:37:19 [INFO]     100 baris diproses | lolos filter: 14
+18:37:19 [INFO]     Ketemu paper < 2021, stop pagination
+18:37:19 [INFO]    Paper 2021-2026: 14
+18:37:19 [INFO]   Delay 2.7s...
+18:37:22 [INFO] [219/259]
+18:37:22 [INFO] >> Sriti Mayang Sari (ID: oMwRLPwAAAAJ)
+18:37:22 [INFO]     Fetch cstart=0 ...
+18:37:26 [INFO]     81 baris diproses | lolos filter: 10
+18:37:26 [INFO]     Ketemu paper < 2021, stop pagination
+18:37:26 [INFO]    Paper 2021-2026: 10
+18:37:26 [INFO]   Delay 4.8s...
+18:37:31 [INFO] [220/259]
+18:37:31 [INFO] >> STEFANNY IRAWAN (ID: o9l0nB8AAAAJ)
+18:37:31 [INFO]     Fetch cstart=0 ...
+18:37:36 [INFO]     10 baris diproses | lolos filter: 0
+18:37:36 [INFO]     Ketemu paper < 2021, stop pagination
+18:37:36 [INFO]    Paper 2021-2026: 0
+18:37:36 [INFO]   Delay 2.6s...
+18:37:39 [INFO] [221/259]
+18:37:39 [INFO] >> Steffi Thanissa Halim (ID: mHvOPscAAAAJ)
+18:37:39 [INFO]     Fetch cstart=0 ...
+18:37:41 [INFO]     6 baris diproses | lolos filter: 3
+18:37:41 [INFO]     Ketemu paper < 2021, stop pagination
+18:37:41 [INFO]    Paper 2021-2026: 3
+18:37:41 [INFO]   Delay 4.8s...
+18:37:46 [INFO] [222/259]
+18:37:46 [INFO] >> Stephanie Julia Kosasih (ID: 4yFjancAAAAJ)
+18:37:46 [INFO]     Fetch cstart=0 ...
+18:37:54 [INFO]     2 baris diproses | lolos filter: 1
+18:37:54 [INFO]     Ketemu paper < 2021, stop pagination
+18:37:54 [INFO]    Paper 2021-2026: 1
+18:37:54 [INFO]   Delay 3.3s...
+18:37:58 [INFO] [223/259]
+18:37:58 [INFO] >> Stephanus A. Ananda (ID: YUTXWNUAAAAJ)
+18:37:58 [INFO]     Fetch cstart=0 ...
+18:38:01 [INFO]     18 baris diproses | lolos filter: 6
+18:38:01 [INFO]     Ketemu paper < 2021, stop pagination
+18:38:01 [INFO]    Paper 2021-2026: 6
+18:38:01 [INFO]   Delay 3.8s...
+18:38:05 [INFO] [224/259]
+18:38:05 [INFO] >> Stephanus Wirawan Dharmatanna (ID: gKsVLK4AAAAJ)
+18:38:05 [INFO]     Fetch cstart=0 ...
+18:38:10 [INFO]     38 baris diproses | lolos filter: 33
+18:38:10 [INFO]     Ketemu paper < 2021, stop pagination
+18:38:10 [INFO]    Paper 2021-2026: 33
+18:38:10 [INFO]   Delay 2.6s...
+18:38:12 [INFO] [225/259]
+18:38:12 [INFO] >> Surya Hermawan (ID: W92O6ukAAAAJ)
+18:38:12 [INFO]     Fetch cstart=0 ...
+18:38:15 [INFO]     75 baris diproses | lolos filter: 37
+18:38:15 [INFO]     Ketemu paper < 2021, stop pagination
+18:38:15 [INFO]    Paper 2021-2026: 37
+18:38:15 [INFO]   Delay 4.0s...
+18:38:19 [INFO] [226/259]
+18:38:19 [INFO] >> Tanti Octavia (ID: q8wuJbgAAAAJ)
+18:38:19 [INFO]     Fetch cstart=0 ...
+18:38:24 [INFO]     100 baris diproses | lolos filter: 37
+18:38:24 [INFO]     Ketemu paper < 2021, stop pagination
+18:38:24 [INFO]    Paper 2021-2026: 37
+18:38:24 [INFO]   Delay 3.8s...
+18:38:28 [INFO] [227/259]
+18:38:28 [INFO] >> Tatas Hardo Panintingjati Brotosudarmo (ID: -bN4PCyuCxEC)
+18:38:28 [INFO]     Fetch cstart=0 ...
+18:38:33 [INFO]     100 baris diproses | lolos filter: 42
+18:38:33 [INFO]     Ketemu paper < 2021, stop pagination
+18:38:33 [INFO]    Paper 2021-2026: 42
+18:38:33 [INFO]   Delay 3.1s...
+18:38:36 [INFO] [228/259]
+18:38:36 [INFO] >> Teng Sutrisno (ID: WPN6RBwAAAAJ)
+18:38:36 [INFO]     Fetch cstart=0 ...
+18:38:39 [INFO]     64 baris diproses | lolos filter: 20
+18:38:39 [INFO]     Ketemu paper < 2021, stop pagination
+18:38:39 [INFO]    Paper 2021-2026: 20
+18:38:39 [INFO]   Delay 4.9s...
+18:38:44 [INFO] [229/259]
+18:38:44 [INFO] >> Tessa Vanina Soetanto (ID: ESBmZ6AAAAAJ)
+18:38:44 [INFO]     Fetch cstart=0 ...
+18:38:49 [INFO]     26 baris diproses | lolos filter: 12
+18:38:49 [INFO]     Ketemu paper < 2021, stop pagination
+18:38:49 [INFO]    Paper 2021-2026: 12
+18:38:50 [INFO]   Delay 3.5s...
+18:38:53 [INFO] [230/259]
+18:38:53 [INFO] >> THEOPHILUS J. RIYANTO (ID: A4sme4cAAAAJ)
+18:38:53 [INFO]     Fetch cstart=0 ...
+18:38:56 [INFO]     19 baris diproses | lolos filter: 7
+18:38:56 [INFO]     Ketemu paper < 2021, stop pagination
+18:38:56 [INFO]    Paper 2021-2026: 7
+18:38:56 [INFO]   Delay 3.2s...
+18:38:59 [INFO] [231/259]
+18:38:59 [INFO] >> Thiang (ID: YtozS_AAAAAJ)
+18:38:59 [INFO]     Fetch cstart=0 ...
+18:39:16 [INFO]     40 baris diproses | lolos filter: 0
+18:39:16 [INFO]     Ketemu paper < 2021, stop pagination
+18:39:16 [INFO]    Paper 2021-2026: 0
+18:39:16 [INFO]   Delay 4.7s...
+18:39:21 [INFO] [232/259]
+18:39:21 [INFO] >> Thomas Santoso (ID: mI_u1aIAAAAJ)
+18:39:21 [INFO]     Fetch cstart=0 ...
+18:39:24 [INFO]     43 baris diproses | lolos filter: 18
+18:39:24 [INFO]     Ketemu paper < 2021, stop pagination
+18:39:24 [INFO]    Paper 2021-2026: 18
+18:39:25 [INFO]   Delay 2.9s...
+18:39:27 [INFO] [233/259]
+18:39:27 [INFO] >> Timoticin Kwanda (ID: SL3191UAAAAJ)
+18:39:27 [INFO]     Fetch cstart=0 ...
+18:39:31 [INFO]     72 baris diproses | lolos filter: 14
+18:39:31 [INFO]     Ketemu paper < 2021, stop pagination
+18:39:31 [INFO]    Paper 2021-2026: 14
+18:39:31 [INFO]   Delay 4.7s...
+18:39:35 [INFO] [234/259]
+18:39:35 [INFO] >> TITI NUR VIDYARINI (ID: JGbjsEwAAAAJ)
+18:39:35 [INFO]     Fetch cstart=0 ...
+18:39:40 [INFO]     49 baris diproses | lolos filter: 13
+18:39:40 [INFO]     Ketemu paper < 2021, stop pagination
+18:39:40 [INFO]    Paper 2021-2026: 13
+18:39:40 [INFO]   Delay 4.1s...
+18:39:44 [INFO] [235/259]
+18:39:44 [INFO] >> Togar Wiliater Soaloon Panjaitan (ID: G451QZsAAAAJ)
+18:39:44 [INFO]     Fetch cstart=0 ...
+18:39:47 [INFO]     65 baris diproses | lolos filter: 27
+18:39:47 [INFO]     Ketemu paper < 2021, stop pagination
+18:39:47 [INFO]    Paper 2021-2026: 27
+18:39:47 [INFO]   Delay 3.6s...
+18:39:51 [INFO] [236/259]
+18:39:51 [INFO] >> Tonny Stephanus Eoh (ID: R0Wt97MAAAAJ)
+18:39:51 [INFO]     Fetch cstart=0 ...
+18:39:53 [INFO]     9 baris diproses | lolos filter: 6
+18:39:53 [INFO]     Ketemu paper < 2021, stop pagination
+18:39:53 [INFO]    Paper 2021-2026: 6
+18:39:54 [INFO]   Delay 4.0s...
+18:39:58 [INFO] [237/259]
+18:39:58 [INFO] >> Vanessa Yusuf (ID: fgqwmnsAAAAJ)
+18:39:58 [INFO]     Fetch cstart=0 ...
+18:40:00 [INFO]     32 baris diproses | lolos filter: 17
+18:40:00 [INFO]     Ketemu paper < 2021, stop pagination
+18:40:00 [INFO]    Paper 2021-2026: 17
+18:40:00 [INFO]   Delay 4.3s...
+18:40:04 [INFO] [238/259]
+18:40:04 [INFO] >> Vania Ewitrawati (ID: cRh32PAAAAAJ)
+18:40:04 [INFO]     Fetch cstart=0 ...
+18:40:10 [INFO]     3 baris diproses | lolos filter: 3
+18:40:10 [INFO]    Paper 2021-2026: 3
+18:40:10 [INFO]   Delay 4.8s...
+18:40:14 [INFO] [239/259]
+18:40:14 [INFO] >> VIDO ISKANDAR (ID: 7FcA5H4AAAAJ)
+18:40:14 [INFO]     Fetch cstart=0 ...
+18:40:21 [INFO]     22 baris diproses | lolos filter: 16
+18:40:21 [INFO]     Ketemu paper < 2021, stop pagination
+18:40:21 [INFO]    Paper 2021-2026: 16
+18:40:21 [INFO]   Delay 4.8s...
+18:40:26 [INFO] [240/259]
+18:40:26 [INFO] >> Viona Evelin Salinding (ID: QtiBBXAAAAAJ)
+18:40:26 [INFO]     Fetch cstart=0 ...
+18:40:31 [INFO]     2 baris diproses | lolos filter: 1
+18:40:31 [INFO]     Ketemu paper < 2021, stop pagination
+18:40:31 [INFO]    Paper 2021-2026: 1
+18:40:31 [INFO]   Delay 2.5s...
+18:40:34 [INFO] [241/259]
+18:40:34 [INFO] >> Wahju Handojo S (ID: pe2j3ioAAAAJ)
+18:40:34 [INFO]     Fetch cstart=0 ...
+18:40:37 [INFO]     1 baris diproses | lolos filter: 0
+18:40:37 [INFO]     Ketemu paper < 2021, stop pagination
+18:40:37 [INFO]    Paper 2021-2026: 0
+18:40:37 [INFO]   Delay 3.1s...
+18:40:40 [INFO] [242/259]
+18:40:40 [INFO] >> Widjojo Suprapto (ID: mt1jeD0AAAAJ)
+18:40:40 [INFO]     Fetch cstart=0 ...
+18:40:42 [INFO]     74 baris diproses | lolos filter: 29
+18:40:42 [INFO]     Ketemu paper < 2021, stop pagination
+18:40:42 [INFO]    Paper 2021-2026: 29
+18:40:43 [INFO]   Delay 3.3s...
+18:40:46 [INFO] [243/259]
+18:40:46 [INFO] >> Willy Husada (ID: qwMqHqMAAAAJ)
+18:40:46 [INFO]     Fetch cstart=0 ...
+18:40:49 [INFO]     9 baris diproses | lolos filter: 6
+18:40:49 [INFO]     Ketemu paper < 2021, stop pagination
+18:40:49 [INFO]    Paper 2021-2026: 6
+18:40:49 [INFO]   Delay 2.7s...
+18:40:52 [INFO] [244/259]
+18:40:52 [INFO] >> Willyanto Anggono (ID: bko20fsAAAAJ)
+18:40:52 [INFO]     Fetch cstart=0 ...
+18:40:57 [INFO]     100 baris diproses | lolos filter: 38
+18:40:57 [INFO]     Ketemu paper < 2021, stop pagination
+18:40:57 [INFO]    Paper 2021-2026: 38
+18:40:57 [INFO]   Delay 4.0s...
+18:41:01 [INFO] [245/259]
+18:41:01 [INFO] >> Wilma Laura Sahetapy (ID: bOfvFdEAAAAJ)
+18:41:01 [INFO]     Fetch cstart=0 ...
+18:41:06 [INFO]     53 baris diproses | lolos filter: 30
+18:41:06 [INFO]     Ketemu paper < 2021, stop pagination
+18:41:06 [INFO]    Paper 2021-2026: 30
+18:41:06 [INFO]   Delay 2.3s...
+18:41:08 [INFO] [246/259]
+18:41:08 [INFO] >> Wong Foek Tjong (ID: anHPSV0AAAAJ)
+18:41:08 [INFO]     Fetch cstart=0 ...
+18:41:12 [INFO]     71 baris diproses | lolos filter: 18
+18:41:12 [INFO]     Ketemu paper < 2021, stop pagination
+18:41:12 [INFO]    Paper 2021-2026: 18
+18:41:12 [INFO]   Delay 3.6s...
+18:41:16 [INFO] [247/259]
+18:41:16 [INFO] >> Yenni Mangoting (ID: znguk2cAAAAJ)
+18:41:16 [INFO]     Fetch cstart=0 ...
+18:41:21 [INFO]     91 baris diproses | lolos filter: 30
+18:41:21 [INFO]     Ketemu paper < 2021, stop pagination
+18:41:21 [INFO]    Paper 2021-2026: 30
+18:41:21 [INFO]   Delay 3.8s...
+18:41:25 [INFO] [248/259]
+18:41:25 [INFO] >> YOEL WIBOWO (ID: kKmqB3sAAAAJ)
+18:41:25 [INFO]     Fetch cstart=0 ...
+18:41:29 [INFO]     12 baris diproses | lolos filter: 5
+18:41:29 [INFO]     Ketemu paper < 2021, stop pagination
+18:41:29 [INFO]    Paper 2021-2026: 5
+18:41:29 [INFO]   Delay 4.1s...
+18:41:33 [INFO] [249/259]
+18:41:33 [INFO] >> Yohan Gunawan Henuk (ID: LjdlPDIAAAAJ)
+18:41:33 [INFO]     Fetch cstart=0 ...
+18:41:36 [INFO]     8 baris diproses | lolos filter: 6
+18:41:36 [INFO]     Ketemu paper < 2021, stop pagination
+18:41:36 [INFO]    Paper 2021-2026: 6
+18:41:36 [INFO]   Delay 3.3s...
+18:41:40 [INFO] [250/259]
+18:41:40 [INFO] >> Yohanes Sondang Kunto (ID: SlpM3-wAAAAJ)
+18:41:40 [INFO]     Fetch cstart=0 ...
+18:41:45 [INFO]     25 baris diproses | lolos filter: 12
+18:41:45 [INFO]     Ketemu paper < 2021, stop pagination
+18:41:45 [INFO]    Paper 2021-2026: 12
+18:41:46 [INFO]   Delay 3.6s...
+18:41:49 [INFO] [251/259]
+18:41:49 [INFO] >> Yopi Yusuf Tanoto (ID: 7Onha88AAAAJ)
+18:41:49 [INFO]     Fetch cstart=0 ...
+18:41:52 [INFO]     44 baris diproses | lolos filter: 19
+18:41:52 [INFO]     Ketemu paper < 2021, stop pagination
+18:41:52 [INFO]    Paper 2021-2026: 19
+18:41:52 [INFO]   Delay 2.3s...
+18:41:55 [INFO] [252/259]
+18:41:55 [INFO] >> Yosinta Christie Setiabudi (ID: duH6Ga4AAAAJ)
+18:41:55 [INFO]     Fetch cstart=0 ...
+18:42:00 [INFO]     1 baris diproses | lolos filter: 1
+18:42:00 [INFO]    Paper 2021-2026: 1
+18:42:00 [INFO]   Delay 2.8s...
+18:42:03 [INFO] [253/259]
+18:42:03 [INFO] >> Yudianto Oentario (ID: 1RTWKdcAAAAJ)
+18:42:03 [INFO]     Fetch cstart=0 ...
+18:42:06 [INFO]     3 baris diproses | lolos filter: 2
+18:42:06 [INFO]     Ketemu paper < 2021, stop pagination
+18:42:06 [INFO]    Paper 2021-2026: 2
+18:42:06 [INFO]   Delay 3.7s...
+18:42:10 [INFO] [254/259]
+18:42:10 [INFO] >> Yuli Christiana Yoedo (ID: 1W5gsOoAAAAJ)
+18:42:10 [INFO]     Fetch cstart=0 ...
+18:42:13 [INFO]     49 baris diproses | lolos filter: 33
+18:42:13 [INFO]     Ketemu paper < 2021, stop pagination
+18:42:13 [INFO]    Paper 2021-2026: 33
+18:42:13 [INFO]   Delay 3.7s...
+18:42:17 [INFO] [255/259]
+18:42:17 [INFO] >> YULIA SETIA (ID: oXh3VKYAAAAJ)
+18:42:17 [INFO]     Fetch cstart=0 ...
+18:42:19 [INFO]     10 baris diproses | lolos filter: 8
+18:42:19 [INFO]     Ketemu paper < 2021, stop pagination
+18:42:19 [INFO]    Paper 2021-2026: 8
+18:42:20 [INFO]   Delay 3.5s...
+18:42:23 [INFO] [256/259]
+18:42:23 [INFO] >> Yulius Jogi Christiawan (ID: XVfZzmEAAAAJ)
+18:42:23 [INFO]     Fetch cstart=0 ...
+18:42:27 [INFO]     87 baris diproses | lolos filter: 19
+18:42:27 [INFO]     Ketemu paper < 2021, stop pagination
+18:42:27 [INFO]    Paper 2021-2026: 19
+18:42:27 [INFO]   Delay 2.8s...
+18:42:30 [INFO] [257/259]
+18:42:30 [INFO] >> Yusak Tanoto (ID: 5PLZ95AAAAAJ)
+18:42:30 [INFO]     Fetch cstart=0 ...
+18:42:33 [INFO]     73 baris diproses | lolos filter: 20
+18:42:33 [INFO]     Ketemu paper < 2021, stop pagination
+18:42:33 [INFO]    Paper 2021-2026: 20
+18:42:33 [INFO]   Delay 4.0s...
+18:42:37 [INFO] [258/259]
+18:42:37 [INFO] >> Yusita Kusumarini (ID: WKnqwksAAAAJ)
+18:42:37 [INFO]     Fetch cstart=0 ...
+18:42:40 [INFO]     66 baris diproses | lolos filter: 9
+18:42:40 [INFO]     Ketemu paper < 2021, stop pagination
+18:42:40 [INFO]    Paper 2021-2026: 9
+18:42:40 [INFO]   Delay 3.7s...
+18:42:44 [INFO] [259/259]
+18:42:44 [INFO] >> Zeplin Jiwa Husada Tarigan (ID: 0w3ZY48AAAAJ)
+18:42:44 [INFO]     Fetch cstart=0 ...
+18:42:47 [INFO]     100 baris diproses | lolos filter: 100
+18:42:49 [INFO]     Fetch cstart=100 ...
+18:42:53 [INFO]     100 baris diproses | lolos filter: 106
+18:42:53 [INFO]     Ketemu paper < 2021, stop pagination
+18:42:53 [INFO]    Paper 2021-2026: 106
+18:42:53 [INFO]   Delay 2.2s...
+18:42:56 [INFO] === Selesai ===
+18:42:56 [INFO]   Ada paper  : 59 dosen
+18:42:56 [INFO]   Kosong     : 4 dosen
+18:42:56 [INFO]   Di-skip    : 196 dosen
+18:42:56 [INFO]   Output CSV : output/scholar/papers_simple.csv
+18:42:56 [INFO]   Output JSON: output/scholar/papers_simple.json

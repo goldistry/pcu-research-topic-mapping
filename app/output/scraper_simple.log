@@ -1,0 +1,24 @@
+17:32:04 [INFO] Token  : 1488dc60***********************************
+17:32:04 [INFO] Filter : tahun 2021-2026
+17:32:04 [INFO] Dosen valid: 259 dari 259
+17:32:04 [INFO] Mode test: 2 dosen
+17:32:04 [INFO] [1/2]
+17:32:04 [INFO] >> Adelina Proboyo (ID: s53WPKYAAAAJ)
+17:32:04 [INFO]     Fetch cstart=0 ...
+17:32:17 [INFO]     15 baris diproses | lolos filter: 11
+17:32:17 [INFO]     Ketemu paper < 2021, stop pagination
+17:32:17 [INFO]    Paper 2021-2026: 11
+17:32:17 [INFO]   Delay 2.5s...
+17:32:19 [INFO] [2/2]
+17:32:19 [INFO] >> Adhityawati Kusumawardhani (ID: uDexHokAAAAJ)
+17:32:19 [INFO]     Fetch cstart=0 ...
+17:32:25 [INFO]     22 baris diproses | lolos filter: 17
+17:32:25 [INFO]     Ketemu paper < 2021, stop pagination
+17:32:25 [INFO]    Paper 2021-2026: 17
+17:32:25 [INFO]   Delay 3.5s...
+17:32:28 [INFO] === Selesai ===
+17:32:28 [INFO]   Ada paper  : 2 dosen
+17:32:28 [INFO]   Kosong     : 0 dosen
+17:32:28 [INFO]   Di-skip    : 0 dosen
+17:32:28 [INFO]   Output CSV : output/papers_simple.csv
+17:32:28 [INFO]   Output JSON: output/papers_simple.json

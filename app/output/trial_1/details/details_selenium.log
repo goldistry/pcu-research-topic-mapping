@@ -1,0 +1,438 @@
+21:09:52 [SEL] Worker Selenium START — 295 paper
+21:09:59 [SEL] [1/295] _Byz_9wAAAAJ:R3hNpaxXUhUC
+21:09:59 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=_Byz_9wAAAAJ&citation_for_view=_Byz_9wAAAAJ:R3hNpaxXUhUC
+21:10:04 [SEL]   ✓ Data Warehouse Model for Outcome-based Education Curriculum 
+21:10:04 [SEL]   Delay 14.0s...
+21:10:18 [SEL] [2/295] _Byz_9wAAAAJ:TQgYirikUcIC
+21:10:18 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=_Byz_9wAAAAJ&citation_for_view=_Byz_9wAAAAJ:TQgYirikUcIC
+21:10:23 [SEL]   ✓ A Semantic Knowledge Graph Approach to Support Outcome-Based
+21:10:23 [SEL]   Delay 12.5s...
+21:10:35 [SEL] [3/295] PdkyLoYAAAAJ:M7yex6snE4oC
+21:10:35 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PdkyLoYAAAAJ&citation_for_view=PdkyLoYAAAAJ:M7yex6snE4oC
+21:10:40 [SEL]   ✓ Comprehensive Analysis of the Quality Dimensions of MOOC Sof
+21:10:40 [SEL]   Delay 10.1s...
+21:10:50 [SEL] [4/295] PdkyLoYAAAAJ:kz9GbA2Ns4gC
+21:10:50 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PdkyLoYAAAAJ&citation_for_view=PdkyLoYAAAAJ:kz9GbA2Ns4gC
+21:10:53 [SEL]   ✓ A Comparative Analysis of Ghidra and IDA  Free: Static Artif
+21:10:53 [SEL]   Delay 14.7s...
+21:11:08 [SEL] [5/295] PdkyLoYAAAAJ:b1wdh0AR-JQC
+21:11:08 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PdkyLoYAAAAJ&citation_for_view=PdkyLoYAAAAJ:b1wdh0AR-JQC
+21:11:11 [SEL]   ✓ Strategic Recommendations in Increasing Gen Z User Engagemen
+21:11:11 [SEL]   Delay 9.0s...
+21:11:20 [SEL] [6/295] PdkyLoYAAAAJ:TIZ-Mc8IlK0C
+21:11:20 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PdkyLoYAAAAJ&citation_for_view=PdkyLoYAAAAJ:TIZ-Mc8IlK0C
+21:11:23 [SEL]   ✓ An Enhanced Mean Value Theorem with Bisection Technique to E
+21:11:23 [SEL]   Delay 12.2s...
+21:11:35 [SEL] [7/295] PdkyLoYAAAAJ:tYavs44e6CUC
+21:11:35 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PdkyLoYAAAAJ&citation_for_view=PdkyLoYAAAAJ:tYavs44e6CUC
+21:11:38 [SEL]   ✓ Peningkatan Literasi Digital Siswa SMA Melalui Pelatihan Pem
+21:11:38 [SEL]   Delay 9.3s...
+21:11:48 [SEL] [8/295] PdkyLoYAAAAJ:hMsQuOkrut0C
+21:11:48 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PdkyLoYAAAAJ&citation_for_view=PdkyLoYAAAAJ:hMsQuOkrut0C
+21:11:52 [SEL]   ✓ Analyzing the Indonesian sentiment to rohingya refugees usin
+21:11:52 [SEL]   Delay 14.1s...
+21:12:06 [SEL] [9/295] PdkyLoYAAAAJ:p__nRnzSRKYC
+21:12:06 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PdkyLoYAAAAJ&citation_for_view=PdkyLoYAAAAJ:p__nRnzSRKYC
+21:12:10 [SEL]   ✓ Pelatihan Metode Computational Thinking melalui Pemrograman 
+21:12:10 [SEL]   Delay 9.5s...
+21:12:19 [SEL] [10/295] PdkyLoYAAAAJ:gsN89kCJA0AC
+21:12:19 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PdkyLoYAAAAJ&citation_for_view=PdkyLoYAAAAJ:gsN89kCJA0AC
+21:12:23 [SEL]   ✓ Comparative Analysis of Support Vector Regression and Linear
+21:12:23 [SEL]   Delay 13.6s...
+21:12:37 [SEL] [11/295] PdkyLoYAAAAJ:4MWp96NkSFoC
+21:12:37 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PdkyLoYAAAAJ&citation_for_view=PdkyLoYAAAAJ:4MWp96NkSFoC
+21:12:40 [SEL]   ✓ Implementing Bisection Method on Forex Trading Database for 
+21:12:40 [SEL]   Delay 8.1s...
+21:12:48 [SEL] [12/295] PdkyLoYAAAAJ:ML0RJ9NH7IQC
+21:12:48 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PdkyLoYAAAAJ&citation_for_view=PdkyLoYAAAAJ:ML0RJ9NH7IQC
+21:12:52 [SEL]   ✓ Utilization of the Agora video broadcasting library to suppo
+21:12:52 [SEL]   Delay 13.0s...
+21:19:29 [SEL] Worker Selenium START — 295 paper
+21:19:36 [SEL] [1] SKIP _Byz_9wAAAAJ:R3hNpaxXUhUC
+21:19:36 [SEL] [2] SKIP _Byz_9wAAAAJ:TQgYirikUcIC
+21:19:36 [SEL] [3] SKIP PdkyLoYAAAAJ:M7yex6snE4oC
+21:19:36 [SEL] [4] SKIP PdkyLoYAAAAJ:kz9GbA2Ns4gC
+21:19:36 [SEL] [5] SKIP PdkyLoYAAAAJ:b1wdh0AR-JQC
+21:19:36 [SEL] [6] SKIP PdkyLoYAAAAJ:TIZ-Mc8IlK0C
+21:19:36 [SEL] [7] SKIP PdkyLoYAAAAJ:tYavs44e6CUC
+21:19:36 [SEL] [8] SKIP PdkyLoYAAAAJ:hMsQuOkrut0C
+21:19:36 [SEL] [9] SKIP PdkyLoYAAAAJ:p__nRnzSRKYC
+21:19:36 [SEL] [10] SKIP PdkyLoYAAAAJ:gsN89kCJA0AC
+21:19:36 [SEL] [11] SKIP PdkyLoYAAAAJ:4MWp96NkSFoC
+21:19:36 [SEL] [12] SKIP PdkyLoYAAAAJ:ML0RJ9NH7IQC
+21:19:36 [SEL] [13/295] PdkyLoYAAAAJ:Z5m8FVwuT1cC
+21:19:36 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PdkyLoYAAAAJ&citation_for_view=PdkyLoYAAAAJ:Z5m8FVwuT1cC
+21:19:43 [SEL]   ✓ Android based remote driving for real time vehicle monitorin
+21:19:43 [SEL]   Delay 12.9s...
+21:19:56 [SEL] [14/295] PdkyLoYAAAAJ:BUYA1_V_uYcC
+21:19:56 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PdkyLoYAAAAJ&citation_for_view=PdkyLoYAAAAJ:BUYA1_V_uYcC
+21:20:00 [SEL]   ✓ Improve educational marketing strategy through use of digita
+21:20:00 [SEL]   Delay 13.7s...
+21:20:14 [SEL] [15/295] PdkyLoYAAAAJ:AvfA0Oy_GE0C
+21:20:14 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PdkyLoYAAAAJ&citation_for_view=PdkyLoYAAAAJ:AvfA0Oy_GE0C
+21:20:17 [SEL]   ✓ Increasing the importance of digital technology as a technop
+21:20:17 [SEL]   Delay 9.0s...
+21:20:26 [SEL] [16/295] PdkyLoYAAAAJ:uc_IGeMz5qoC
+21:20:26 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PdkyLoYAAAAJ&citation_for_view=PdkyLoYAAAAJ:uc_IGeMz5qoC
+21:20:30 [SEL]   ✓ Deteksi Masker Wajah dengan Metode Convolutional Neural Netw
+21:20:30 [SEL]   Delay 10.0s...
+21:20:40 [SEL] [17/295] PdkyLoYAAAAJ:lmc2jWPfTJgC
+21:20:40 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PdkyLoYAAAAJ&citation_for_view=PdkyLoYAAAAJ:lmc2jWPfTJgC
+21:20:43 [SEL]   ✓ Rancang Bangun Aplikasi Panggil Tukang Berbasis Android Di D
+21:20:43 [SEL]   Delay 11.3s...
+21:20:55 [SEL] [18/295] PdkyLoYAAAAJ:MLfJN-KU85MC
+21:20:55 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PdkyLoYAAAAJ&citation_for_view=PdkyLoYAAAAJ:MLfJN-KU85MC
+21:20:59 [SEL]   ✓ Simulasi Aplikasi untuk mendeteksi dan mencegah Serangan DDo
+21:20:59 [SEL]   Delay 12.3s...
+21:21:11 [SEL] [19/295] PdkyLoYAAAAJ:0KyAp5RtaNEC
+21:21:11 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PdkyLoYAAAAJ&citation_for_view=PdkyLoYAAAAJ:0KyAp5RtaNEC
+21:21:16 [SEL]   ✓ Implementasi dan Analisa Snort dan Suricata Sebagai IDS dan 
+21:21:16 [SEL]   Delay 8.8s...
+21:21:25 [SEL] [20/295] PdkyLoYAAAAJ:t7zJ5fGR-2UC
+21:21:25 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PdkyLoYAAAAJ&citation_for_view=PdkyLoYAAAAJ:t7zJ5fGR-2UC
+21:21:28 [SEL]   ✓ Implementasi internet of things pada sistem cathodic protect
+21:21:28 [SEL]   Delay 13.3s...
+21:21:42 [SEL] [21/295] PdkyLoYAAAAJ:evX43VCCuoAC
+21:21:42 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PdkyLoYAAAAJ&citation_for_view=PdkyLoYAAAAJ:evX43VCCuoAC
+21:21:45 [SEL]   ✓ Custom Built of Smart Computing Platform for Supporting Opti
+21:21:45 [SEL]   Delay 14.4s...
+21:22:00 [SEL] [22/295] PdkyLoYAAAAJ:j8SEvjWlNXcC
+21:22:00 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PdkyLoYAAAAJ&citation_for_view=PdkyLoYAAAAJ:j8SEvjWlNXcC
+21:22:03 [SEL]   ✓ Penerapan Microservices dan Amazon Elastic Container Service
+21:22:03 [SEL]   Delay 13.7s...
+21:22:16 [SEL] [23/295] PdkyLoYAAAAJ:35r97b3x0nAC
+21:22:16 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PdkyLoYAAAAJ&citation_for_view=PdkyLoYAAAAJ:35r97b3x0nAC
+21:22:21 [SEL]   ✓ Pembuatan Konfigurasi SSL yang Aman untuk Diimplementasikan 
+21:22:21 [SEL]   Delay 11.9s...
+21:22:33 [SEL] [24/295] PdkyLoYAAAAJ:kzcrU_BdoSEC
+21:22:33 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PdkyLoYAAAAJ&citation_for_view=PdkyLoYAAAAJ:kzcrU_BdoSEC
+21:22:37 [SEL]   ✓ Penerapan Convolutional Neural Network untuk Klasifikasi Kan
+21:22:37 [SEL]   Delay 14.9s...
+21:22:52 [SEL] [25/295] PdkyLoYAAAAJ:W5xh706n7nkC
+21:22:52 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=PdkyLoYAAAAJ&citation_for_view=PdkyLoYAAAAJ:W5xh706n7nkC
+21:22:56 [SEL]   ✓ Sistem Keamanan pada Kendaraan Bermotor Roda Dua dengan Ardu
+21:22:56 [SEL]   Delay 8.2s...
+21:23:04 [SEL] [26/295] -UEzfB0AAAAJ:V_vSwabWVtYC
+21:23:04 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:V_vSwabWVtYC
+21:23:10 [SEL]   ✓ Optimizing Web-Based Accounting Systems Using the MOORA Mult
+21:23:10 [SEL]   Delay 13.7s...
+21:23:23 [SEL] [27/295] -UEzfB0AAAAJ:PQEM9vzQD9gC
+21:23:23 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:PQEM9vzQD9gC
+21:23:27 [SEL]   ✓ Items ranking algorithm for museums selection
+21:23:27 [SEL]   Delay 12.9s...
+21:23:40 [SEL] [28/295] -UEzfB0AAAAJ:RXiHnyRawswC
+21:23:40 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:RXiHnyRawswC
+21:23:43 [SEL]   ✓ Perancangan Sistem Informasi Berbasis Web Pendataan Stok Hel
+21:23:43 [SEL]   Delay 11.3s...
+21:23:55 [SEL] [29/295] -UEzfB0AAAAJ:Azgs6IHzeyYC
+21:23:55 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:Azgs6IHzeyYC
+21:23:58 [SEL]   ✓ Koi varieties identification based zero parameter simple lin
+21:23:58 [SEL]   Delay 9.2s...
+21:24:07 [SEL] [30/295] -UEzfB0AAAAJ:XDrR66g3YHsC
+21:24:07 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:XDrR66g3YHsC
+21:24:11 [SEL]   ✓ Study of decaffeination and business risk feasibility: Arabi
+21:24:11 [SEL]   Delay 8.6s...
+21:24:19 [SEL] [31/295] -UEzfB0AAAAJ:9shLKfS_uJEC
+21:24:19 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:9shLKfS_uJEC
+21:24:23 [SEL]   ✓ Analysis of spoilage change over improvements on decorator m
+21:24:23 [SEL]   Delay 12.8s...
+21:24:36 [SEL] [32/295] -UEzfB0AAAAJ:Ej9njvOgR2oC
+21:24:36 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:Ej9njvOgR2oC
+21:24:39 [SEL]   ✓ UI/UX design of UMKM entrepreneurship e-catalog website in K
+21:24:39 [SEL]   Delay 8.3s...
+21:24:48 [SEL] [33/295] -UEzfB0AAAAJ:vVJNg6_NJEsC
+21:24:48 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:vVJNg6_NJEsC
+21:24:52 [SEL]   ✓ UI/UX design of AlterOmah architect consultation booking app
+21:24:52 [SEL]   Delay 9.9s...
+21:25:02 [SEL] [34/295] -UEzfB0AAAAJ:yeL6HyUMUGUC
+21:25:02 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:yeL6HyUMUGUC
+21:25:07 [SEL]   ✓ Pengaruh Gender, Penghargaan Finansial Dan Pertimbangan Pasa
+21:25:07 [SEL]   Delay 8.9s...
+21:25:16 [SEL] [35/295] -UEzfB0AAAAJ:xm0LlTxljI0C
+21:25:16 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:xm0LlTxljI0C
+21:25:21 [SEL]   ✓ Gold Price Administration and Prediction Application using M
+21:25:21 [SEL]   Delay 15.0s...
+21:25:36 [SEL] [36/295] -UEzfB0AAAAJ:3A3nxV7CjKIC
+21:25:36 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:3A3nxV7CjKIC
+21:25:38 [SEL]   ✓ Kontribusi Minat Belajar Siswa Terhadap Prestasi Siswa Jurus
+21:25:38 [SEL]   Delay 14.8s...
+21:25:53 [SEL] [37/295] -UEzfB0AAAAJ:Vno172sVVMwC
+21:25:53 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:Vno172sVVMwC
+21:25:57 [SEL]   ✓ Meningkatkan Kemampuan Menulis Teks Narasi dengan Media Gamb
+21:25:57 [SEL]   Delay 10.9s...
+21:26:08 [SEL] [38/295] -UEzfB0AAAAJ:R22Rs3tN8aoC
+21:26:08 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:R22Rs3tN8aoC
+21:26:13 [SEL]   ✓ Analisis Kebijakan Hukum Pajak Nasional Dalam Program Pengun
+21:26:13 [SEL]   Delay 9.3s...
+21:26:22 [SEL] [39/295] -UEzfB0AAAAJ:q0uBw5dMOAkC
+21:26:22 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:q0uBw5dMOAkC
+21:26:25 [SEL]   ✓ Klasifikasi golongan darah dengan image processing Canny edg
+21:26:25 [SEL]   Delay 12.4s...
+21:26:38 [SEL] [40/295] -UEzfB0AAAAJ:e84hm74t-eoC
+21:26:38 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:e84hm74t-eoC
+21:26:41 [SEL]   ✓ Keanekaragaman Ikan dan Tumbuhan Air Tawar di Sumber Gentong
+21:26:41 [SEL]   Delay 9.4s...
+21:26:51 [SEL] [41/295] -UEzfB0AAAAJ:txeM2kYbVNMC
+21:26:51 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:txeM2kYbVNMC
+21:26:54 [SEL]   ✓ Uji Penetrasi Injeksi SQL terhadap Celah Keamanan Database W
+21:26:54 [SEL]   Delay 12.6s...
+21:27:06 [SEL] [42/295] -UEzfB0AAAAJ:rbGdIwl2e6cC
+21:27:06 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:rbGdIwl2e6cC
+21:27:10 [SEL]   ✓ Penerapan dan Mitigasi Teknik Slowloris dalam Serangan Distr
+21:27:10 [SEL]   Delay 10.4s...
+21:27:20 [SEL] [43/295] -UEzfB0AAAAJ:I858iXPj1OkC
+21:27:20 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:I858iXPj1OkC
+21:27:24 [SEL]   ✓ Seawall stability at port in Subang area West Java
+21:27:24 [SEL]   Delay 9.9s...
+21:27:34 [SEL] [44/295] -UEzfB0AAAAJ:GYcXSSpN504C
+21:27:34 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:GYcXSSpN504C
+21:27:37 [SEL]   ✓ THE EFFECT OF PIN LENGTH AND COMPRESSIVE FORCE IN DOUBLE SID
+21:27:37 [SEL]   Delay 11.5s...
+21:27:48 [SEL] [45/295] -UEzfB0AAAAJ:TGkaJS32XoUC
+21:27:48 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:TGkaJS32XoUC
+21:27:52 [SEL]   ✓ Design and Implementation of Line Follower Robot for Automat
+21:27:52 [SEL]   Delay 11.5s...
+21:28:04 [SEL] [46/295] -UEzfB0AAAAJ:aDl3D7KC1E4C
+21:28:04 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:aDl3D7KC1E4C
+21:28:09 [SEL]   ✓ PREDIKSI TINGKAT PERKAWINAN ANAK BERBASIS FUZZY UNTUK MEMINI
+21:28:09 [SEL]   Delay 14.0s...
+21:28:23 [SEL] [47/295] -UEzfB0AAAAJ:g8uWPOAv7ggC
+21:28:23 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:g8uWPOAv7ggC
+21:28:26 [SEL]   ✓ SURVEI BAHAN BAKU KEBUTUHAN PENYEDIA MAKANAN SEBAGAI ACUAN H
+21:28:26 [SEL]   Delay 12.3s...
+21:28:39 [SEL] [48/295] -UEzfB0AAAAJ:7Frjd3zlGBUC
+21:28:39 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:7Frjd3zlGBUC
+21:28:42 [SEL]   ✓ Buku Referensi ANALISIS DATA STATISTIK PANDUAN KOMPREHENSIF 
+21:28:42 [SEL]   Delay 9.1s...
+21:28:51 [SEL] [49/295] -UEzfB0AAAAJ:lg2tdxc6qMwC
+21:28:51 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:lg2tdxc6qMwC
+21:28:54 [SEL]   ✓ Comparison and analysis of the artificial neural network met
+21:28:54 [SEL]   Delay 9.7s...
+21:29:04 [SEL] [50/295] -UEzfB0AAAAJ:rCNdntzdTkkC
+21:29:04 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:rCNdntzdTkkC
+21:29:07 [SEL]   ✓ Preliminary Analysis of ROV AF-150114 Movement Using CFD Met
+21:29:07 [SEL]   Delay 13.9s...
+21:29:21 [SEL] [51/295] -UEzfB0AAAAJ:KS-xo-ZNxMsC
+21:29:21 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:KS-xo-ZNxMsC
+21:29:24 [SEL]   ✓ Identification of student misconception about dynamic fluid
+21:29:24 [SEL]   Delay 13.9s...
+21:29:38 [SEL] [52/295] -UEzfB0AAAAJ:kUhpeDhEZMUC
+21:29:38 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:kUhpeDhEZMUC
+21:29:42 [SEL]   ✓ PENGEMBANGAN WEBSITE BERBASIS PROBLEM BASED LEARNING SEBAGAI
+21:29:42 [SEL]   Delay 14.1s...
+21:29:56 [SEL] [53/295] -UEzfB0AAAAJ:n3vGvpFsckwC
+21:29:56 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:n3vGvpFsckwC
+21:29:59 [SEL]   ✓ Data traffic synchronization application in electronic map
+21:29:59 [SEL]   Delay 13.3s...
+21:30:12 [SEL] [54/295] -UEzfB0AAAAJ:9DLIHnF0jcYC
+21:30:12 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:9DLIHnF0jcYC
+21:30:15 [SEL]   ✓ Customer clustering using K-means clustering: Supporting cus
+21:30:15 [SEL]   Delay 10.7s...
+21:30:25 [SEL] [55/295] -UEzfB0AAAAJ:lbI08cpqPnQC
+21:30:25 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:lbI08cpqPnQC
+21:30:30 [SEL]   ✓ Technological perspective on innovation, development and cha
+21:30:30 [SEL]   Delay 10.8s...
+21:30:40 [SEL] [56/295] -UEzfB0AAAAJ:Vr2j17o0sqMC
+21:30:40 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:Vr2j17o0sqMC
+21:30:44 [SEL]   ✓ Comparison for Handwritten Character Recognition and Handwri
+21:30:44 [SEL]   Delay 12.6s...
+21:30:57 [SEL] [57/295] -UEzfB0AAAAJ:X4-KO54GjGYC
+21:30:57 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:X4-KO54GjGYC
+21:31:01 [SEL]   ✓ Jurnal Publikasi Teknik Informatika Perancangan Sistem Infor
+21:31:01 [SEL]   Delay 13.5s...
+21:31:15 [SEL] [58/295] -UEzfB0AAAAJ:vnF2_uLGgtgC
+21:31:15 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:vnF2_uLGgtgC
+21:31:18 [SEL]   ✓ Temperature and Humidity Monitoring System Environmental Cat
+21:31:18 [SEL]   Delay 13.1s...
+21:31:31 [SEL] [59/295] -UEzfB0AAAAJ:QsKbpXNoaWkC
+21:31:31 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:QsKbpXNoaWkC
+21:31:34 [SEL]   ✓ Manajemen Bisnis Dalam Era Digital Pendekatan Teoritis Dan P
+21:31:34 [SEL]   Delay 13.5s...
+21:31:48 [SEL] [60/295] -UEzfB0AAAAJ:rLGzs9wiiwIC
+21:31:48 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:rLGzs9wiiwIC
+21:31:50 [SEL]   ✓ Analisis Kinerja Exhaust Gas Heat Exchanger Dengan Menggunak
+21:31:50 [SEL]   Delay 9.1s...
+21:31:59 [SEL] [61/295] -UEzfB0AAAAJ:EaFouW7jFu4C
+21:31:59 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:EaFouW7jFu4C
+21:32:04 [SEL]   ✓ Penerapan metode simple additive weighting (saw) dalam menen
+21:32:04 [SEL]   Delay 14.3s...
+21:32:18 [SEL] [62/295] -UEzfB0AAAAJ:L24QuVWYgZ0C
+21:32:18 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:L24QuVWYgZ0C
+21:32:22 [SEL]   ✓ Sistem Pakar Deteksi Penyakit Ikan Lohan Menggunakan Metode 
+21:32:22 [SEL]   Delay 13.2s...
+21:32:36 [SEL] [63/295] -UEzfB0AAAAJ:W2uZP3ddy8sC
+21:32:36 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:W2uZP3ddy8sC
+21:32:39 [SEL]   ✓ Penerapan manajemen risiko teknologi informasi pada perusaha
+21:32:39 [SEL]   Delay 13.8s...
+21:32:53 [SEL] [64/295] -UEzfB0AAAAJ:R-LXmdHK_14C
+21:32:53 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:R-LXmdHK_14C
+21:32:58 [SEL]   ✓ Citizen Journalism Practice: Contributor as Spy Agent: Case 
+21:32:58 [SEL]   Delay 8.8s...
+21:33:06 [SEL] [65/295] -UEzfB0AAAAJ:sfnaS5RM6jYC
+21:33:06 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:sfnaS5RM6jYC
+21:33:11 [SEL]   ✓ Aplikasi Monitoring Pada Tanaman Aglaonema menggunakan IoT
+21:33:11 [SEL]   Delay 11.5s...
+21:33:22 [SEL] [66/295] -UEzfB0AAAAJ:m92CDrhVnKEC
+21:33:22 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:m92CDrhVnKEC
+21:33:27 [SEL]   ✓ Prediksi Harga Saham Yang Bersifat Siklikal Di Indonesia Men
+21:33:27 [SEL]   Delay 8.7s...
+21:33:35 [SEL] [67/295] -UEzfB0AAAAJ:wSy_KLzO7YEC
+21:33:35 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:wSy_KLzO7YEC
+21:33:38 [SEL]   ✓ Aplikasi Monitoring Kelembapan Tanah, Suhu, Kadar PH Tanah S
+21:33:38 [SEL]   Delay 10.2s...
+21:33:48 [SEL] [68/295] -UEzfB0AAAAJ:yY3RG6sOEgwC
+21:33:48 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:yY3RG6sOEgwC
+21:33:53 [SEL]   ✓ Evaluasi Tata Kelola Teknologi Informasi Dengan Framework CO
+21:33:53 [SEL]   Delay 13.1s...
+21:34:06 [SEL] [69/295] -UEzfB0AAAAJ:2l5NCbZemmgC
+21:34:06 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:2l5NCbZemmgC
+21:34:10 [SEL]   ✓ Application of Citizen Journalism Based On Information Techn
+21:34:10 [SEL]   Delay 14.7s...
+21:34:25 [SEL] [70/295] -UEzfB0AAAAJ:ifOnle78iJkC
+21:34:25 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:ifOnle78iJkC
+21:34:29 [SEL]   ✓ Relevansi Pendidikan Islam Persfektif Prof. Dr. H. Mahmud Yu
+21:34:29 [SEL]   Delay 13.3s...
+21:34:42 [SEL] [71/295] -UEzfB0AAAAJ:WWeOtg8bX_EC
+21:34:42 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:WWeOtg8bX_EC
+21:34:45 [SEL]   ✓ Optimalisasi Media Online untuk Mendukung Kinerja Layanan Pe
+21:34:45 [SEL]   Delay 10.2s...
+21:34:56 [SEL] [72/295] -UEzfB0AAAAJ:wLxue7F8ec0C
+21:34:56 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:wLxue7F8ec0C
+21:34:58 [SEL]   ✓ Sistem Pendukung Keputusan Pelatihan Karyawan Dengan Metode 
+21:34:58 [SEL]   Delay 14.6s...
+21:35:13 [SEL] [73/295] -UEzfB0AAAAJ:VRfTbSk87rEC
+21:35:13 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:VRfTbSk87rEC
+21:35:18 [SEL]   ✓ Kebijakan Kepala Sekolah Dalam Menginternalisasi Nilai-Nilai
+21:35:18 [SEL]   Delay 11.5s...
+21:35:29 [SEL] [74/295] -UEzfB0AAAAJ:as0KMg8qHbkC
+21:35:29 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:as0KMg8qHbkC
+21:35:33 [SEL]   ✓ Implementasi Manajemen Peserta Didik Dalam Peningkatan Mutu 
+21:35:33 [SEL]   Delay 8.1s...
+21:35:41 [SEL] [75/295] -UEzfB0AAAAJ:xyvS_IvSCKsC
+21:35:41 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:xyvS_IvSCKsC
+21:35:45 [SEL]   ✓ DINAMIKA POPULASI KUTU PUTIH (Ferrisia virgata Cockerell) PA
+21:35:45 [SEL]   Delay 10.7s...
+21:35:56 [SEL] [76/295] -UEzfB0AAAAJ:N4u4nq0IxgcC
+21:35:56 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:N4u4nq0IxgcC
+21:35:59 [SEL]   ✓ ANALISA DAN PERANCANGAN SISTEM INFORMASI PENGOLAHAN DATA PAS
+21:35:59 [SEL]   Delay 12.0s...
+21:36:11 [SEL] [77/295] -UEzfB0AAAAJ:FsLZdJ3BAzkC
+21:36:11 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:FsLZdJ3BAzkC
+21:36:16 [SEL]   ✓ Application of yeasts isolated from fermented cocoa beans fo
+21:36:16 [SEL]   Delay 12.2s...
+21:36:28 [SEL] [78/295] -UEzfB0AAAAJ:uUvzmPk0f8oC
+21:36:28 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:uUvzmPk0f8oC
+21:36:32 [SEL]   ✓ Peran tata kelola perusahaan Dan tanggung jawab sosial perus
+21:36:32 [SEL]   Delay 9.1s...
+21:36:41 [SEL] [79/295] -UEzfB0AAAAJ:JWITY9-sCbMC
+21:36:41 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:JWITY9-sCbMC
+21:36:45 [SEL]   ✓ Rancang Bangun Aplikasi Bimbingan Skripsi Online Mahasiswa B
+21:36:45 [SEL]   Delay 14.2s...
+21:36:59 [SEL] [80/295] -UEzfB0AAAAJ:jmjb1lOE9QIC
+21:36:59 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:jmjb1lOE9QIC
+21:37:03 [SEL]   ✓ Penerapan Segmentasi Pelanggan dengan Menggunakan Metode K-M
+21:37:03 [SEL]   Delay 11.2s...
+21:37:14 [SEL] [81/295] -UEzfB0AAAAJ:pQTOvowfQioC
+21:37:14 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:pQTOvowfQioC
+21:37:17 [SEL]   ✓ Aplikasi Human Resource Information System dengan Fitur Sist
+21:37:17 [SEL]   Delay 12.7s...
+21:37:29 [SEL] [82/295] -UEzfB0AAAAJ:c_xDhezhKKUC
+21:37:29 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:c_xDhezhKKUC
+21:37:33 [SEL]   ✓ Aplikasi Segmentasi Pelanggan menggunakan Algoritma RFM/P da
+21:37:33 [SEL]   Delay 11.0s...
+21:37:44 [SEL] [83/295] -UEzfB0AAAAJ:nPT8s1NX_-sC
+21:37:44 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:nPT8s1NX_-sC
+21:37:47 [SEL]   ✓ Game Real-Time Strategy Conquest War Berbasis Web Menggunaka
+21:37:47 [SEL]   Delay 12.8s...
+21:38:00 [SEL] [84/295] -UEzfB0AAAAJ:hQUaER0FWQ4C
+21:38:00 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:hQUaER0FWQ4C
+21:38:04 [SEL]   ✓ Sistem Informasi Simpan Pinjam Koperasi Citra Abadi
+21:38:04 [SEL]   Delay 14.7s...
+21:38:18 [SEL] [85/295] -UEzfB0AAAAJ:oPLKW5k6eA4C
+21:38:18 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=-UEzfB0AAAAJ&citation_for_view=-UEzfB0AAAAJ:oPLKW5k6eA4C
+21:38:21 [SEL]   ✓ Implementasi Website Kelas Untuk Pengerjaan Proyek Mata Kuli
+21:38:21 [SEL]   Delay 10.0s...
+21:38:31 [SEL] [86/295] KUbgSxQAAAAJ:HIFyuExEbWQC
+21:38:31 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KUbgSxQAAAAJ&citation_for_view=KUbgSxQAAAAJ:HIFyuExEbWQC
+21:38:36 [SEL]   ✓ Goal Programming and Monte Carlo Simulation for Optimizing I
+21:38:36 [SEL]   Delay 8.8s...
+21:38:45 [SEL] [87/295] KUbgSxQAAAAJ:IUKN3-7HHlwC
+21:38:45 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KUbgSxQAAAAJ&citation_for_view=KUbgSxQAAAAJ:IUKN3-7HHlwC
+21:38:47 [SEL]   ✓ Integrating Real-Time IoT Based Monitoring and Dashboard Des
+21:38:47 [SEL]   Delay 12.0s...
+21:38:59 [SEL] [88/295] KUbgSxQAAAAJ:9c2xU6iGI7YC
+21:38:59 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KUbgSxQAAAAJ&citation_for_view=KUbgSxQAAAAJ:9c2xU6iGI7YC
+21:39:05 [SEL]   ✓ Optimizing Inventory Control through Hybrid ABC-VED Segmenta
+21:39:05 [SEL]   Delay 10.0s...
+21:39:15 [SEL] [89/295] KUbgSxQAAAAJ:LO7wyVUgiFcC
+21:39:15 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KUbgSxQAAAAJ&citation_for_view=KUbgSxQAAAAJ:LO7wyVUgiFcC
+21:39:19 [SEL]   ✓ Items ranking algorithm for museums selection
+21:39:19 [SEL]   Delay 13.5s...
+21:39:32 [SEL] [90/295] KUbgSxQAAAAJ:6ZxmRoH8BuwC
+21:39:32 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KUbgSxQAAAAJ&citation_for_view=KUbgSxQAAAAJ:6ZxmRoH8BuwC
+21:39:37 [SEL]   ✓ Implementing a Smart Farm Layer Management System Using Micr
+21:39:37 [SEL]   Delay 12.9s...
+21:39:50 [SEL] [91/295] KUbgSxQAAAAJ:umqufdRvDiIC
+21:39:50 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KUbgSxQAAAAJ&citation_for_view=KUbgSxQAAAAJ:umqufdRvDiIC
+21:39:54 [SEL]   ✓ Pelatihan Strategi Promosi Melalui Media Sosial Instagram pa
+21:39:54 [SEL]   Delay 11.0s...
+21:40:05 [SEL] [92/295] KUbgSxQAAAAJ:4hFrxpcac9AC
+21:40:05 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KUbgSxQAAAAJ&citation_for_view=KUbgSxQAAAAJ:4hFrxpcac9AC
+21:40:10 [SEL]   ✓ Customer loyalty segmentation in online store using LRFM and
+21:40:10 [SEL]   Delay 8.1s...
+21:40:18 [SEL] [93/295] KUbgSxQAAAAJ:HtEfBTGE9r8C
+21:40:18 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KUbgSxQAAAAJ&citation_for_view=KUbgSxQAAAAJ:HtEfBTGE9r8C
+21:40:20 [SEL]   ✓ Optimizing travel distance for picking order problem using s
+21:40:20 [SEL]   Delay 9.5s...
+21:40:30 [SEL] [94/295] KUbgSxQAAAAJ:NXb4pA-qfm4C
+21:40:30 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KUbgSxQAAAAJ&citation_for_view=KUbgSxQAAAAJ:NXb4pA-qfm4C
+21:40:33 [SEL]   ✓ Inventory models for multi items stock-dependent demand and 
+21:40:33 [SEL]   Delay 9.2s...
+21:40:42 [SEL] [95/295] KUbgSxQAAAAJ:0izLItjtcgwC
+21:40:42 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KUbgSxQAAAAJ&citation_for_view=KUbgSxQAAAAJ:0izLItjtcgwC
+21:40:45 [SEL]   ✓ Driver-Passenger matching problem on online transportation u
+21:40:45 [SEL]   Delay 14.5s...
+21:41:00 [SEL] [96/295] KUbgSxQAAAAJ:OTTXONDVkokC
+21:41:00 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KUbgSxQAAAAJ&citation_for_view=KUbgSxQAAAAJ:OTTXONDVkokC
+21:41:04 [SEL]   ✓ DNS System Security: Implementing DNSSEC to Protect Against 
+21:41:04 [SEL]   Delay 9.4s...
+21:41:13 [SEL] [97/295] KUbgSxQAAAAJ:kh2fBNsKQNwC
+21:41:13 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KUbgSxQAAAAJ&citation_for_view=KUbgSxQAAAAJ:kh2fBNsKQNwC
+21:41:17 [SEL]   ✓ A multi layer recency frequency monetary method for customer
+21:41:17 [SEL]   Delay 13.6s...
+21:41:30 [SEL] [98/295] KUbgSxQAAAAJ:IRz6iEL74y4C
+21:41:30 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KUbgSxQAAAAJ&citation_for_view=KUbgSxQAAAAJ:IRz6iEL74y4C
+21:41:33 [SEL]   ✓ Recency Frequency Monetary Method
+21:41:33 [SEL]   Delay 8.5s...
+21:41:41 [SEL] [99/295] KUbgSxQAAAAJ:anf4URPfarAC
+21:41:41 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KUbgSxQAAAAJ&citation_for_view=KUbgSxQAAAAJ:anf4URPfarAC
+21:41:44 [SEL]   ✓ Classification of Potential Blood Donors Using Artificial Ne
+21:41:44 [SEL]   Delay 14.7s...
+21:41:59 [SEL] [100/295] KUbgSxQAAAAJ:_FM0Bhl9EiAC
+21:41:59 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KUbgSxQAAAAJ&citation_for_view=KUbgSxQAAAAJ:_FM0Bhl9EiAC
+21:42:02 [SEL]   ✓ Blood bags demand forecasting using ARIMA
+21:42:02 [SEL]   Delay 12.7s...
+21:42:15 [SEL] [101/295] KUbgSxQAAAAJ:GtLg2Ama23sC
+21:42:15 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KUbgSxQAAAAJ&citation_for_view=KUbgSxQAAAAJ:GtLg2Ama23sC
+21:42:19 [SEL]   ✓ Blood bag request tracking application: A case study of PMI 
+21:42:19 [SEL]   Delay 8.6s...
+21:42:28 [SEL] [102/295] KUbgSxQAAAAJ:9pM33mqn1YgC
+21:42:28 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KUbgSxQAAAAJ&citation_for_view=KUbgSxQAAAAJ:9pM33mqn1YgC
+21:42:32 [SEL]   ✓ Saving Lives with Data: How Blood Supply Chain Optimization 
+21:42:32 [SEL]   Delay 11.3s...
+21:42:43 [SEL] [103/295] KUbgSxQAAAAJ:4vMrXwiscB8C
+21:42:43 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KUbgSxQAAAAJ&citation_for_view=KUbgSxQAAAAJ:4vMrXwiscB8C
+21:42:47 [SEL]   ✓ Demand Supply Matching Model Pada Permasalahan On-Demand Rid
+21:42:47 [SEL]   Delay 9.7s...
+21:42:57 [SEL] [104/295] KUbgSxQAAAAJ:Ri6SYOTghG4C
+21:42:57 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KUbgSxQAAAAJ&citation_for_view=KUbgSxQAAAAJ:Ri6SYOTghG4C
+21:43:01 [SEL]   ✓ Predicting potential blood donors who can attend blood donat
+21:43:01 [SEL]   Delay 12.6s...
+21:43:13 [SEL] [105/295] KUbgSxQAAAAJ:YohjEiUPhakC
+21:43:13 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KUbgSxQAAAAJ&citation_for_view=KUbgSxQAAAAJ:YohjEiUPhakC
+21:43:18 [SEL]   ✓ Job assignment problem on online transportation order using 
+21:43:18 [SEL]   Delay 11.7s...
+21:43:29 [SEL] [106/295] KUbgSxQAAAAJ:FAceZFleit8C
+21:43:29 [SEL]   GET https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KUbgSxQAAAAJ&citation_for_view=KUbgSxQAAAAJ:FAceZFleit8C
+21:43:33 [SEL]   CAPTCHA! Berhenti Selenium.
+21:43:34 [SEL] Selenium selesai. 93 paper diproses.

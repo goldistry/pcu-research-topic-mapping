@@ -1,0 +1,27 @@
+=======================================================
+PERBANDINGAN PAPER SCHOLAR vs OPENALEX — UK PETRA
+=======================================================
+Dijalankan  : 2026-05-15 11:34:24
+Threshold   : 85
+
+INPUT
+  Scholar total  :   3696 paper (2021-2026)
+  OpenAlex total :   2547 paper (2021-2026)
+
+HASIL MATCHING
+  Ada di KEDUANYA        :   1744  (47.2% dari Scholar)
+    → punya abstract     :   1744  (100.0%)
+  Hanya di Scholar       :   1952  (52.8% dari Scholar)
+  Hanya di OpenAlex      :    878  (34.5% dari OpenAlex)
+
+OUTPUT FILES
+  output/comparison/in_both.csv
+  output/comparison/only_in_scholar.csv
+  output/comparison/only_in_openalex.csv
+
+INTERPRETASI UNTUK PROPOSAL
+  Dataset utama BERTopic  → in_both.csv + only_in_openalex.csv
+  (paper dengan abstract dari OpenAlex, punya DOI, bisa di-cross-validate)
+  Paper only_in_scholar   → umumnya jurnal lokal/konferensi lokal tanpa DOI,
+  tidak masuk corpus BERTopic tapi bisa di-acknowledge di bagian EDA.
+=======================================================

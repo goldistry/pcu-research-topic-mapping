@@ -1,0 +1,132 @@
+20:58:21 [INFO] patching driver executable C:\Users\Jessica Chandra\appdata\roaming\undetected_chromedriver\undetected_chromedriver.exe
+20:58:26 [INFO] Filter jurusan  : ['Artificial Intelligence', 'Business Information System', 'Data Science and Analytics', 'Informatics']
+  Sebelum filter: 259 dosen
+  Setelah filter: 16 dosen
+20:58:26 [INFO] Total yang akan diproses: 16 dosen (Filter Tahun >= 2021)
+20:58:26 [INFO] [1/16] Adi Wibowo | ID: _Byz_9wAAAAJ
+20:58:26 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=_Byz_9wAAAAJ&view_op=list_works&sortby=pubdate
+20:58:33 [INFO]   Mencapai publikasi tahun 2014 (< 2021), berhenti klik 'Show more'.
+20:58:33 [INFO]   Total klik show more: 0
+20:58:33 [INFO]   Baris paper ditemukan: 20
+20:58:33 [INFO]   Berhasil diekstrak (>= 2021): 2 paper
+20:58:33 [INFO]   Delay 12.6s...
+20:58:46 [INFO] [2/16] Agustinus Noertjahyana | ID: PdkyLoYAAAAJ
+20:58:46 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=PdkyLoYAAAAJ&view_op=list_works&sortby=pubdate
+20:58:51 [INFO]   Klik 'Show more' #1
+20:58:57 [INFO]   Mencapai publikasi tahun 2014 (< 2021), berhenti klik 'Show more'.
+20:58:57 [INFO]   Total klik show more: 1
+20:58:57 [INFO]   Baris paper ditemukan: 100
+20:58:59 [INFO]   Berhasil diekstrak (>= 2021): 23 paper
+20:58:59 [INFO]   Delay 13.3s...
+20:59:12 [INFO] [3/16] Alexander Setiawan | ID: -UEzfB0AAAAJ
+20:59:12 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=-UEzfB0AAAAJ&view_op=list_works&sortby=pubdate
+20:59:16 [INFO]   Klik 'Show more' #1
+20:59:22 [INFO]   Mencapai publikasi tahun 2019 (< 2021), berhenti klik 'Show more'.
+20:59:22 [INFO]   Total klik show more: 1
+20:59:22 [INFO]   Baris paper ditemukan: 100
+20:59:25 [INFO]   Berhasil diekstrak (>= 2021): 60 paper
+20:59:25 [INFO]   Delay 11.8s...
+20:59:37 [INFO] [4/16] Andreas Handojo | ID: KUbgSxQAAAAJ
+20:59:37 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=KUbgSxQAAAAJ&view_op=list_works&sortby=pubdate
+20:59:41 [INFO]   Klik 'Show more' #1
+20:59:46 [INFO]   Mencapai publikasi tahun 2015 (< 2021), berhenti klik 'Show more'.
+20:59:46 [INFO]   Total klik show more: 1
+20:59:46 [INFO]   Baris paper ditemukan: 100
+20:59:48 [INFO]   Berhasil diekstrak (>= 2021): 30 paper
+20:59:48 [INFO]   Delay 12.2s...
+21:00:00 [INFO] [5/16] Alvin Nathaniel T | ID: gzSkmAcAAAAJ
+21:00:00 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=gzSkmAcAAAAJ&view_op=list_works&sortby=pubdate
+21:00:05 [INFO]   Mencapai publikasi tahun 2018 (< 2021), berhenti klik 'Show more'.
+21:00:05 [INFO]   Total klik show more: 0
+21:00:05 [INFO]   Baris paper ditemukan: 16
+21:00:05 [INFO]   Berhasil diekstrak (>= 2021): 5 paper
+21:00:05 [INFO]   Delay 12.4s...
+21:00:17 [INFO] [6/16] Djoni Haryadi Setiabudi | ID: K8Ze1_QAAAAJ
+21:00:17 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=K8Ze1_QAAAAJ&view_op=list_works&sortby=pubdate
+21:00:23 [INFO]   Mencapai publikasi tahun 2020 (< 2021), berhenti klik 'Show more'.
+21:00:23 [INFO]   Total klik show more: 0
+21:00:23 [INFO]   Baris paper ditemukan: 20
+21:00:23 [INFO]   Berhasil diekstrak (>= 2021): 18 paper
+21:00:23 [INFO]   Delay 13.1s...
+21:00:37 [INFO] [7/16] Gregorius Satia Budhi | ID: a6-Tvz8AAAAJ
+21:00:37 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=a6-Tvz8AAAAJ&view_op=list_works&sortby=pubdate
+21:00:41 [INFO]   Klik 'Show more' #1
+21:00:46 [INFO]   Mencapai publikasi tahun 2013 (< 2021), berhenti klik 'Show more'.
+21:00:46 [INFO]   Total klik show more: 1
+21:00:46 [INFO]   Baris paper ditemukan: 100
+21:00:48 [INFO]   Berhasil diekstrak (>= 2021): 21 paper
+21:00:48 [INFO]   Delay 8.1s...
+21:00:56 [INFO] [8/16] Hans Juwiantho | ID: ai27V-kAAAAJ
+21:00:56 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=ai27V-kAAAAJ&view_op=list_works&sortby=pubdate
+21:01:03 [INFO]   Mencapai publikasi tahun 2006 (< 2021), berhenti klik 'Show more'.
+21:01:03 [INFO]   Total klik show more: 0
+21:01:03 [INFO]   Baris paper ditemukan: 14
+21:01:03 [INFO]   Berhasil diekstrak (>= 2021): 11 paper
+21:01:03 [INFO]   Delay 13.3s...
+21:01:16 [INFO] [9/16] Henry Novianus Palit | ID: _OJyrKoAAAAJ
+21:01:16 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=_OJyrKoAAAAJ&view_op=list_works&sortby=pubdate
+21:01:21 [INFO]   Mencapai publikasi tahun 2020 (< 2021), berhenti klik 'Show more'.
+21:01:21 [INFO]   Total klik show more: 0
+21:01:21 [INFO]   Baris paper ditemukan: 20
+21:01:22 [INFO]   Berhasil diekstrak (>= 2021): 19 paper
+21:01:22 [INFO]   Delay 8.6s...
+21:01:30 [INFO] [10/16] Justinus Andjarwirawan | ID: WBIAGksAAAAJ
+21:01:30 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=WBIAGksAAAAJ&view_op=list_works&sortby=pubdate
+21:01:35 [INFO]   Mencapai publikasi tahun 2020 (< 2021), berhenti klik 'Show more'.
+21:01:35 [INFO]   Total klik show more: 0
+21:01:35 [INFO]   Baris paper ditemukan: 20
+21:01:36 [INFO]   Berhasil diekstrak (>= 2021): 11 paper
+21:01:36 [INFO]   Delay 12.4s...
+21:01:48 [INFO] [11/16] Leo Willyanto Santoso | ID: D_IVIJMAAAAJ
+21:01:48 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=D_IVIJMAAAAJ&view_op=list_works&sortby=pubdate
+21:01:56 [INFO]   Klik 'Show more' #1
+21:02:01 [INFO]   Mencapai publikasi tahun 2014 (< 2021), berhenti klik 'Show more'.
+21:02:01 [INFO]   Total klik show more: 1
+21:02:01 [INFO]   Baris paper ditemukan: 100
+21:02:04 [INFO]   Berhasil diekstrak (>= 2021): 32 paper
+21:02:04 [INFO]   Delay 9.3s...
+21:02:13 [INFO] [12/16] Lily Puspa Dewi | ID: fCacnq4AAAAJ
+21:02:13 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=fCacnq4AAAAJ&view_op=list_works&sortby=pubdate
+21:02:17 [INFO]   Klik 'Show more' #1
+21:02:23 [INFO]   Mencapai publikasi tahun 2015 (< 2021), berhenti klik 'Show more'.
+21:02:23 [INFO]   Total klik show more: 1
+21:02:23 [INFO]   Baris paper ditemukan: 100
+21:02:25 [INFO]   Berhasil diekstrak (>= 2021): 22 paper
+21:02:25 [INFO]   Delay 10.7s...
+21:02:36 [INFO] [13/16] Rolly Intan | ID: SxWNSSoAAAAJ
+21:02:36 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=SxWNSSoAAAAJ&view_op=list_works&sortby=pubdate
+21:02:40 [INFO]   Mencapai publikasi tahun 2019 (< 2021), berhenti klik 'Show more'.
+21:02:40 [INFO]   Total klik show more: 0
+21:02:40 [INFO]   Baris paper ditemukan: 20
+21:02:41 [INFO]   Berhasil diekstrak (>= 2021): 11 paper
+21:02:41 [INFO]   Delay 9.8s...
+21:02:51 [INFO] [14/16] Rudy Adipranata | ID: Niw1SQ0AAAAJ
+21:02:51 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=Niw1SQ0AAAAJ&view_op=list_works&sortby=pubdate
+21:02:56 [INFO]   Mencapai publikasi tahun 2017 (< 2021), berhenti klik 'Show more'.
+21:02:56 [INFO]   Total klik show more: 0
+21:02:56 [INFO]   Baris paper ditemukan: 20
+21:02:57 [INFO]   Berhasil diekstrak (>= 2021): 8 paper
+21:02:57 [INFO]   Delay 8.6s...
+21:03:05 [INFO] [15/16] Silvia Rostianingsih | ID: timN0XcAAAAJ
+21:03:05 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=timN0XcAAAAJ&view_op=list_works&sortby=pubdate
+21:03:09 [INFO]   Mencapai publikasi tahun 2020 (< 2021), berhenti klik 'Show more'.
+21:03:09 [INFO]   Total klik show more: 0
+21:03:09 [INFO]   Baris paper ditemukan: 20
+21:03:10 [INFO]   Berhasil diekstrak (>= 2021): 14 paper
+21:03:10 [INFO]   Delay 14.7s...
+21:03:24 [INFO] [16/16] Stephanus A. Ananda | ID: YUTXWNUAAAAJ
+21:03:24 [INFO]   Buka: https://scholar.google.com/citations?hl=en&user=YUTXWNUAAAAJ&view_op=list_works&sortby=pubdate
+21:03:28 [INFO]   Mencapai publikasi tahun 2002 (< 2021), berhenti klik 'Show more'.
+21:03:28 [INFO]   Total klik show more: 0
+21:03:28 [INFO]   Baris paper ditemukan: 18
+21:03:28 [INFO]   Berhasil diekstrak (>= 2021): 8 paper
+21:03:28 [INFO]   Delay 14.8s...
+21:03:44 [INFO] 
+=== Selesai ===
+21:03:44 [INFO]   Batas Tahun Terendah : 2021
+21:03:44 [INFO]   Filter jurusan       : ['Artificial Intelligence', 'Business Information System', 'Data Science and Analytics', 'Informatics']
+21:03:44 [INFO]   Di-skip (filter)     : 243
+21:03:44 [INFO]   Di-skip (chkpt)      : 0
+21:03:44 [INFO]   Dosen diproses       : 16
+21:03:44 [INFO]   Total paper_id       : 295
+21:03:44 [INFO]   CSV                  : output/trial_1/paper_ids.csv

@@ -1,0 +1,16 @@
+16:27:32 [INFO] Token: f9c5e722***********************************
+16:27:32 [INFO] === DEBUG MODE ===
+16:27:32 [INFO] Test nama : 'Adi Santosa'
+16:27:32 [INFO] Token     : f9c5e722***********************************
+16:27:32 [INFO] 
+[Test 1] Search author URL: https://scholar.google.com/citations?hl=en&view_op=search_authors&mauthors=Adi%20Santosa%20petra
+16:27:32 [INFO] API URL: http://api.scrape.do/?token=f9c5e722***&url=https%3A//scholar.google.com/citations%3Fhl%3Den%26view_op%3Dsearch_authors%26mauthors%3DAdi%2520Santosa%2520petra&super=true
+16:27:32 [INFO] Mengirim request...
+16:27:40 [INFO] Status : 200 | Length: 1214975 chars
+16:27:40 [INFO] HTML disimpan: output/debug_response.html
+16:27:40 [INFO] <title>: Google Scholar Citations
+16:27:40 [WARNING] 
+HALAMAN LOGIN TERDETEKSI
+16:27:40 [WARNING]   Google Scholar meminta sign-in.
+16:27:40 [WARNING]   Kemungkinan free tier Scrape.do tidak cukup untuk bypass ini.
+16:27:40 [WARNING]   Solusi: upgrade ke Hobby plan ($29/bulan) atau pakai SerpAPI.
